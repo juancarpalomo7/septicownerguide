@@ -1,0 +1,10 @@
+<form class="calc" data-calc="frequency" aria-labelledby="cf-h">
+  <h2 id="cf-h">How often should you pump? Calculator</h2>
+  <p class="calc-sub">Based on the university extension table used by state agencies.</p>
+  <div class="calc-grid">
+    <div><label for="Tcf-t">Tank size</label><select id="Tcf-t" name="tank"><option value="500">500 gallons</option><option value="750">750 gallons</option><option value="1000" selected>1,000 gallons</option><option value="1250">1,250 gallons</option><option value="1500">1,500 gallons</option><option value="2000">2,000 gallons</option><option value="2500">2,500 gallons</option></select></div>
+    <div><label for="cf-p">People living in the home</label><select id="cf-p" name="people"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option></select></div>
+  </div>
+  <p><label class="check"><input type="checkbox" name="disposal"> We use a garbage disposal</label></p>
+  <div class="calc-out" aria-live="polite"></div>
+</form>

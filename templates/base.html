@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ site.domain }}{{ path }}">
+{% if noindex %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">{% endif %}
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ site.domain }}{{ path }}">
+<meta property="og:image" content="{{ site.domain }}{{ og_image }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2f5d50">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/outfit-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v={{ v }}">
+{% for s in schema %}<script type="application/ld+json">{{ s | tojson }}</script>
+{% endfor %}
+{% if site.adsense_client %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense_client }}" crossorigin="anonymous"></script>{% endif %}
+{% if site.ga4_id %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga4_id }}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','{{ site.ga4_id }}');</script>{% endif %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="{{ site.name }} home"><span class="logo-mark" aria-hidden="true">SO</span>{{ site.name }}</a>
+    <nav class="nav" aria-label="Main">
+      <a href="/septic-tank-installation-cost/"{% if path == '/septic-tank-installation-cost/' %} aria-current="page"{% endif %}>Install cost</a>
+      <a href="/septic-tank-pumping-cost/"{% if path == '/septic-tank-pumping-cost/' %} aria-current="page"{% endif %}>Pumping</a>
+      <a class="hide-sm" href="/septic-tank-size-calculator/"{% if path == '/septic-tank-size-calculator/' %} aria-current="page"{% endif %}>Tank size</a>
+      <a class="hide-sm" href="/septic-inspection-cost/"{% if path == '/septic-inspection-cost/' %} aria-current="page"{% endif %}>Inspection</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">SO</span>{{ site.name }}</a>
+        <p>{{ site.tagline }}. Every cost range on this site lists where it comes from.</p>
+      </div>
+      <div>
+        <h2>Cost guides &amp; calculators</h2>
+        <ul>{% for g in guides %}<li><a href="{{ g.url }}">{{ g.crumb or g.h1 }}</a></li>{% endfor %}</ul>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul>
+          <li><a href="/about/">About &amp; methodology</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/privacy-policy/">Privacy policy</a></li>
+          <li><a href="/terms/">Terms of use</a></li>
+          <li><a href="/disclaimer/">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal-note">© {{ site.year }} {{ site.name }}. Independent homeowner resource. Costs are national estimates for planning, not quotes; local prices, permits and soil conditions vary. Always follow your state and county health department rules and use a licensed septic professional.</p>
+  </div>
+</footer>
+<script src="/calc.js?v={{ v }}" defer></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<form class="calc" data-calc="size" aria-labelledby="cs-h">
+  <h2 id="cs-h">Septic tank size calculator</h2>
+  <p class="calc-sub">Septic tanks are sized by bedrooms, not by how many people live in the house today.</p>
+  <div class="calc-grid">
+    <div><label for="cs-b">Bedrooms</label><select id="cs-b" name="beds"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div>
+    <div><label for="cs-st">State rule</label><select id="cs-st" name="state"><option value="typical" selected>Typical rule (not listed below)</option><option value="GA">Georgia</option><option value="MN">Minnesota</option><option value="MS">Mississippi</option><option value="NE">Nebraska</option><option value="NV">Nevada</option><option value="NH">New Hampshire</option><option value="PA">Pennsylvania</option><option value="SD">South Dakota</option><option value="TN">Tennessee</option><option value="WA">Washington</option></select></div>
+  </div>
+  <p><label class="check"><input type="checkbox" name="disposal"> Garbage disposal in the kitchen</label>
+  <label class="check"><input type="checkbox" name="whirlpool"> Whirlpool or large soaking tub</label></p>
+  <div class="calc-out" aria-live="polite"></div>
+</form>

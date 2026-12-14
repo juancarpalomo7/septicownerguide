@@ -1,0 +1,780 @@
+[
+ {
+  "key": "home",
+  "type": "guide",
+  "slug": "",
+  "priority": "1.0",
+  "title": "Septic System Costs, Sizing & Maintenance Guide (2026)",
+  "description": "Free septic cost calculators and guides: installation, pumping, inspection, drain field and tank size, with sourced 2026 price ranges for US homeowners.",
+  "h1": "Septic system costs, sizing and maintenance",
+  "og_title": "Septic costs, made clear",
+  "og_lines": [
+   "Installation, pumping & inspection",
+   "Tank size by state rules",
+   "Sourced 2026 price ranges"
+  ],
+  "lead": "Plan your septic budget with real numbers. Every price range here lists its sources, and the calculators adjust them for your home, system and region.",
+  "calc": "install",
+  "sources": [
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   },
+   {
+    "name": "This Old House — Septic Tank Installation Cost",
+    "url": "https://www.thisoldhouse.com/plumbing/septic-tank-installation"
+   },
+   {
+    "name": "U.S. EPA — How to Care for Your Septic System",
+    "url": "https://www.epa.gov/septic/how-care-your-septic-system"
+   },
+   {
+    "name": "This Old House — Cost to Pump a Septic Tank",
+    "url": "https://www.thisoldhouse.com/plumbing/cost-to-pump-septic-tank"
+   },
+   {
+    "name": "HomeGuide — Drain / Leach Field Replacement Cost",
+    "url": "https://homeguide.com/costs/drain-leach-field-replacement-cost"
+   },
+   {
+    "name": "HomeAdvisor — Perc Test Cost",
+    "url": "https://www.homeadvisor.com/cost/architects-and-engineers/perc-soil-test/"
+   },
+   {
+    "name": "HomeAdvisor — Septic Inspection Cost",
+    "url": "https://www.homeadvisor.com/cost/plumbing/septic-inspection-cost/"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How much does a septic system cost?",
+    "a": "A conventional system for a typical home usually costs about $3,500 to $12,500 installed. National averages from large cost surveys sit between roughly $6,000 and $8,000. Aerobic and mound systems often cost $10,000 to $20,000 or more."
+   },
+   {
+    "q": "How often should a septic tank be pumped?",
+    "a": "The EPA says household tanks are typically pumped every three to five years and inspected at least every three years. Large households or small tanks may need pumping every one or two years."
+   },
+   {
+    "q": "What size septic tank do I need?",
+    "a": "Most codes require about 1,000 gallons for a home with up to three bedrooms, plus roughly 250 gallons for each additional bedroom. Some states are stricter; check our tank size calculator."
+   }
+  ]
+ },
+ {
+  "key": "install",
+  "type": "guide",
+  "slug": "septic-tank-installation-cost",
+  "crumb": "Septic installation cost",
+  "priority": "0.9",
+  "title": "Septic Tank Installation Cost (2026): Calculator & Prices",
+  "description": "A new septic system costs about $3,500–$12,500 installed. Compare 2026 prices by system type, tank size and region, and estimate yours with our calculator.",
+  "h1": "Septic tank installation cost in 2026",
+  "og_title": "Septic installation cost",
+  "og_lines": [
+   "Typical: $3,500 – $12,500",
+   "Aerobic / mound: $10,000+",
+   "Free cost calculator"
+  ],
+  "card": "New system prices by type, size and region, plus a calculator.",
+  "answer": "<p>A conventional septic system typically costs <strong>$3,500 to $12,500</strong> installed, with national averages between about <strong>$6,000 and $8,000</strong>. Alternative systems such as aerobic units and mounds usually run <strong>$10,000 to $20,000</strong> or more. Soil, system type, tank size and local labor rates drive the difference.</p>",
+  "calc": "install",
+  "related": [
+   "size",
+   "perc",
+   "alt",
+   "pumping"
+  ],
+  "sources": [
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   },
+   {
+    "name": "HomeAdvisor — Septic System Installation Cost",
+    "url": "https://www.homeadvisor.com/cost/plumbing/install-a-septic-tank/"
+   },
+   {
+    "name": "This Old House — Septic Tank Installation Cost",
+    "url": "https://www.thisoldhouse.com/plumbing/septic-tank-installation"
+   },
+   {
+    "name": "Bob Vila — Septic Tank Cost",
+    "url": "https://www.bobvila.com/articles/septic-tank-cost/"
+   },
+   {
+    "name": "Fixr — Cost to Install a Septic Tank System",
+    "url": "https://www.fixr.com/costs/install-septic-tank-system"
+   },
+   {
+    "name": "LawnStarter — Septic Tank Price",
+    "url": "https://www.lawnstarter.com/blog/cost/septic-tank-price/"
+   },
+   {
+    "name": "HomeGuide — Engineered Septic System Cost",
+    "url": "https://homeguide.com/costs/engineered-septic-system-cost"
+   },
+   {
+    "name": "HomeAdvisor — Perc Test Cost",
+    "url": "https://www.homeadvisor.com/cost/architects-and-engineers/perc-soil-test/"
+   },
+   {
+    "name": "CostToBuildHouse — Septic Tank Installation Cost (RSMeans-based regional notes)",
+    "url": "https://www.costtobuildhouse.com/costs/septic-tank-installation"
+   },
+   {
+    "name": "U.S. EPA — How to Care for Your Septic System",
+    "url": "https://www.epa.gov/septic/how-care-your-septic-system"
+   },
+   {
+    "name": "This Old House — Cost to Pump a Septic Tank",
+    "url": "https://www.thisoldhouse.com/plumbing/cost-to-pump-septic-tank"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How much does a 1,000-gallon septic tank cost installed?",
+    "a": "The tank alone usually costs about $900 to $1,500. A complete system with a 1,000-gallon tank and a conventional drain field typically costs $3,500 to $12,500 installed, depending on soil and site."
+   },
+   {
+    "q": "What is the cheapest type of septic system?",
+    "a": "A conventional gravity (anaerobic) system is usually the cheapest, at about $3,000 to $8,000, but it needs deep, permeable soil and room for a drain field."
+   },
+   {
+    "q": "Do I need a permit to install a septic system?",
+    "a": "Yes. Nearly every county requires a permit, a soil or perc test and an inspection before the system is covered. Check with your county or state health department."
+   },
+   {
+    "q": "How long does septic installation take?",
+    "a": "The construction itself often takes a few days to a week for a conventional system. Soil testing, design and permit approval usually take longer, sometimes several weeks."
+   },
+   {
+    "q": "Can I install a septic system myself?",
+    "a": "Most states require a licensed installer, and all require permits and inspections. Even where owner installation is allowed, mistakes can cause early drain field failure."
+   }
+  ]
+ },
+ {
+  "key": "pumping",
+  "type": "guide",
+  "slug": "septic-tank-pumping-cost",
+  "crumb": "Septic pumping cost",
+  "priority": "0.9",
+  "title": "Septic Tank Pumping Cost (2026): Prices by Tank Size",
+  "description": "Septic pumping costs about $290–$560 for most homes, averaging $420–$490. See 2026 prices by tank size, what adds to the bill and how often to pump.",
+  "h1": "Septic tank pumping cost in 2026",
+  "og_title": "Septic pumping cost",
+  "og_lines": [
+   "Most homes: $290 – $560",
+   "About $0.23–$0.40 per gallon",
+   "Every 3–5 years (EPA)"
+  ],
+  "card": "What pumping costs by tank size and what adds to the bill.",
+  "answer": "<p>Pumping a typical residential septic tank costs about <strong>$290 to $560</strong>, and national averages are around <strong>$420 to $490</strong>. Pumpers charge roughly <strong>$0.23 to $0.40 per gallon</strong>, so a 1,000-gallon tank is usually $230 to $400 before extras such as digging up a buried lid.</p>",
+  "calc": "pumping",
+  "related": [
+   "frequency",
+   "inspection",
+   "drainfield",
+   "size"
+  ],
+  "sources": [
+   {
+    "name": "HomeAdvisor — Septic Tank Pumping Cost",
+    "url": "https://www.homeadvisor.com/cost/plumbing/clean-septic-tank/"
+   },
+   {
+    "name": "Angi — Septic Tank Pumping Cost",
+    "url": "https://www.angi.com/articles/how-much-does-septic-tank-pumping-cost.htm"
+   },
+   {
+    "name": "This Old House — Cost to Pump a Septic Tank",
+    "url": "https://www.thisoldhouse.com/plumbing/cost-to-pump-septic-tank"
+   },
+   {
+    "name": "Homeyou — Septic Tank Pumping Cost (2026)",
+    "url": "https://www.homeyou.com/septic-tank-pumping-cost"
+   },
+   {
+    "name": "Homeyou — Septic Tank Cleaning Cost (2026)",
+    "url": "https://www.homeyou.com/septic-tank-cleaning-cost"
+   },
+   {
+    "name": "U.S. EPA — How to Care for Your Septic System",
+    "url": "https://www.epa.gov/septic/how-care-your-septic-system"
+   },
+   {
+    "name": "HomeGuide — Drain / Leach Field Replacement Cost",
+    "url": "https://homeguide.com/costs/drain-leach-field-replacement-cost"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How much does it cost to pump a 1,000-gallon septic tank?",
+    "a": "At typical rates of $0.23 to $0.40 per gallon, about $230 to $400. Many companies charge closer to the national average of $420 to $490 once travel, disposal fees and access are included."
+   },
+   {
+    "q": "How often should I pump my septic tank?",
+    "a": "The EPA says household tanks are typically pumped every three to five years. Larger households or smaller tanks need it more often; use our pumping frequency calculator."
+   },
+   {
+    "q": "Is septic pumping the same as cleaning?",
+    "a": "Not quite. Pumping removes liquid, scum and most sludge. Cleaning usually means a more thorough job that breaks up and removes hardened sludge, and it costs more."
+   },
+   {
+    "q": "Why is my septic pumping quote higher than average?",
+    "a": "Common reasons are a buried lid that must be dug up, a large or two-compartment tank, a long drive from the disposal site, an emergency call-out, or a tank that hasn't been pumped in many years."
+   }
+  ]
+ },
+ {
+  "key": "frequency",
+  "type": "guide",
+  "slug": "how-often-to-pump-septic-tank",
+  "crumb": "How often to pump",
+  "priority": "0.8",
+  "title": "How Often to Pump a Septic Tank: Calculator & Table",
+  "description": "How often should you pump your septic tank? Use our calculator and the extension-service table by tank size and household size, plus EPA guidance.",
+  "h1": "How often should you pump a septic tank?",
+  "og_title": "How often to pump a septic tank",
+  "og_lines": [
+   "Typical: every 3–5 years",
+   "Depends on tank size & people",
+   "Free frequency calculator"
+  ],
+  "card": "Pumping interval by tank size and household size.",
+  "answer": "<p>Most households need to pump every <strong>3 to 5 years</strong> (EPA), but the right interval depends on tank size and the number of people. A family of four on a 1,000-gallon tank needs pumping about every <strong>2.6 years</strong>; two people on the same tank can go about <strong>5.9 years</strong>.</p>",
+  "calc": "frequency",
+  "related": [
+   "pumping",
+   "size",
+   "inspection",
+   "drainfield"
+  ],
+  "sources": [
+   {
+    "name": "U.S. EPA — How to Care for Your Septic System",
+    "url": "https://www.epa.gov/septic/how-care-your-septic-system"
+   },
+   {
+    "name": "Ohio State University Extension — AEX-740 (pumping frequency table)",
+    "url": "https://ohioline.osu.edu/factsheet/aex-740-0"
+   },
+   {
+    "name": "Oregon State University Extension — EC 1343 Septic Tank Maintenance",
+    "url": "https://extension.oregonstate.edu/pub/ec-1343"
+   },
+   {
+    "name": "Penn State Extension — Septic Tank Pumping",
+    "url": "https://extension.psu.edu/septic-tank-pumping"
+   },
+   {
+    "name": "This Old House — Cost to Pump a Septic Tank",
+    "url": "https://www.thisoldhouse.com/plumbing/cost-to-pump-septic-tank"
+   },
+   {
+    "name": "HomeGuide — Drain / Leach Field Replacement Cost",
+    "url": "https://homeguide.com/costs/drain-leach-field-replacement-cost"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How often should a family of 4 pump a 1,000-gallon tank?",
+    "a": "About every 2.6 years, according to the extension-service table. With a garbage disposal, plan for sooner."
+   },
+   {
+    "q": "Can you pump a septic tank too often?",
+    "a": "Pumping more often than needed doesn't harm the system, but it costs money. Measuring the sludge layer at each inspection tells you whether you can safely stretch the interval."
+   },
+   {
+    "q": "What happens if you never pump your septic tank?",
+    "a": "Sludge builds up until solids flow out into the drain field and clog the soil. That usually means backups and a drain field replacement that can cost $3,000 to $15,000 or more."
+   },
+   {
+    "q": "Does a garbage disposal mean more pumping?",
+    "a": "Yes. The standard tables assume no disposal. Food waste adds solids, so pump sooner and have the sludge level checked."
+   }
+  ]
+ },
+ {
+  "key": "size",
+  "type": "guide",
+  "slug": "septic-tank-size-calculator",
+  "crumb": "Septic tank size calculator",
+  "priority": "0.8",
+  "title": "Septic Tank Size Calculator: Size by Bedrooms & State",
+  "description": "What size septic tank do you need? Calculate the minimum by bedrooms using real state codes (GA, MN, MS, NE, NV, NH, PA, SD, TN, WA) and common rules.",
+  "h1": "Septic tank size calculator",
+  "og_title": "Septic tank size calculator",
+  "og_lines": [
+   "1,000 gal for up to 3 bedrooms",
+   "+250 gal per extra bedroom",
+   "State rules included"
+  ],
+  "card": "Minimum tank size by bedrooms, with real state rules.",
+  "answer": "<p>Most codes require a <strong>1,000-gallon</strong> septic tank for a home with up to <strong>three bedrooms</strong>, plus about <strong>250 gallons</strong> for each extra bedroom. Some states differ: New Hampshire starts at 1,250 gallons, while Tennessee and Washington allow 900 gallons for three bedrooms.</p>",
+  "calc": "size",
+  "related": [
+   "install",
+   "frequency",
+   "pumping",
+   "replacement"
+  ],
+  "sources": [
+   {
+    "name": "University of Nebraska–Lincoln Water — Septic Tank Design",
+    "url": "https://water.unl.edu/article/wastewater/septic-tank-design/"
+   },
+   {
+    "name": "Penn State Extension — Septic Tank Pumping",
+    "url": "https://extension.psu.edu/septic-tank-pumping"
+   },
+   {
+    "name": "Washington WAC 246-272A-0232 — Septic tank sizing",
+    "url": "https://app.leg.wa.gov/wac/default.aspx?cite=246-272A-0232"
+   },
+   {
+    "name": "Tennessee Rule 0400-48-01-.08",
+    "url": "https://regulations.justia.com/states/tennessee/title-0400/subtitle-0400-48/chapter-0400-48-01/section-0400-48-01-08"
+   },
+   {
+    "name": "Nevada NAC 444.8306 — Capacity of septic tank",
+    "url": "https://www.law.cornell.edu/regulations/nevada/NAC-444-8306"
+   },
+   {
+    "name": "Minnesota Rule 7080.1930 — Septic tank capacity",
+    "url": "https://www.revisor.mn.gov/rules/7080.1930/"
+   },
+   {
+    "name": "New Hampshire Env-Wq 1010.01 — Septic tanks",
+    "url": "https://regulations.justia.com/states/new-hampshire/env/subtitle-env-wq/chapter-env-wq-1000/part-env-wq-1010/section-env-wq-1010-01"
+   },
+   {
+    "name": "Mississippi 15 Miss. Code R. 18-77-5.1.9 — Septic tank sizing",
+    "url": "https://www.law.cornell.edu/regulations/mississippi/15-Miss-Code-R-SS-18-77-5-1-9"
+   },
+   {
+    "name": "South Dakota ARSD 74:53:01:25 — Minimum capacities for septic tanks",
+    "url": "https://sdlegislature.gov/Rules/Administrative/74:53:01:25"
+   },
+   {
+    "name": "Georgia DPH — On-site Sewage Manual (septic tank capacity)",
+    "url": "https://dph.georgia.gov/environmental-health/onsite-sewage-management"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What size septic tank do I need for a 3-bedroom house?",
+    "a": "Usually 1,000 gallons. A few states allow 900 gallons (Tennessee, Washington, Pennsylvania's table) and New Hampshire requires 1,250 gallons."
+   },
+   {
+    "q": "What size septic tank for a 4-bedroom house?",
+    "a": "Commonly 1,250 gallons, though codes range from 1,000 gallons (Tennessee, Washington, Georgia) to 1,500 gallons (Minnesota)."
+   },
+   {
+    "q": "Is septic tank size based on bathrooms or people?",
+    "a": "Neither. Codes use bedrooms, because bedrooms indicate how many people a house can hold over its lifetime."
+   },
+   {
+    "q": "Is a bigger septic tank better?",
+    "a": "Within reason, yes. A larger tank gives more settling time and longer between pump-outs, and the extra cost is usually small compared with the whole system."
+   }
+  ]
+ },
+ {
+  "key": "inspection",
+  "type": "guide",
+  "slug": "septic-inspection-cost",
+  "crumb": "Septic inspection cost",
+  "priority": "0.8",
+  "title": "Septic Inspection Cost (2026): Types, Prices & Checklist",
+  "description": "A septic inspection usually costs $150–$700 depending on type. Compare routine, full, pre-sale and camera inspections, and what a good report includes.",
+  "h1": "Septic inspection cost in 2026",
+  "og_title": "Septic inspection cost",
+  "og_lines": [
+   "Routine: $150 – $450",
+   "Pre-sale: $400 – $700",
+   "Camera: up to about $900"
+  ],
+  "card": "Inspection prices by type, and what to ask for when buying.",
+  "answer": "<p>A septic inspection typically costs <strong>$150 to $450</strong> for a routine check, <strong>$400 to $700</strong> for a real estate inspection, and up to about <strong>$900</strong> with a camera survey of the lines. Pumping during the inspection adds about $230 to $400 for a 1,000-gallon tank.</p>",
+  "calc": "inspection",
+  "related": [
+   "pumping",
+   "drainfield",
+   "replacement",
+   "frequency"
+  ],
+  "sources": [
+   {
+    "name": "HomeServe — Septic Inspection Cost (HomeGuide data)",
+    "url": "https://www.homeserve.com/blog/cost-guide/septic-inspection-cost"
+   },
+   {
+    "name": "Clever Real Estate — Septic Tank Inspection Cost",
+    "url": "https://listwithclever.com/real-estate-blog/septic-inspections/"
+   },
+   {
+    "name": "HomeAdvisor — Septic Inspection Cost",
+    "url": "https://www.homeadvisor.com/cost/plumbing/septic-inspection-cost/"
+   },
+   {
+    "name": "Thumbtack — Septic Inspection Cost",
+    "url": "https://www.thumbtack.com/p/septic-inspection-cost"
+   },
+   {
+    "name": "U.S. EPA — How to Care for Your Septic System",
+    "url": "https://www.epa.gov/septic/how-care-your-septic-system"
+   },
+   {
+    "name": "This Old House — Cost to Pump a Septic Tank",
+    "url": "https://www.thisoldhouse.com/plumbing/cost-to-pump-septic-tank"
+   },
+   {
+    "name": "HomeGuide — Drain / Leach Field Replacement Cost",
+    "url": "https://homeguide.com/costs/drain-leach-field-replacement-cost"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How often should a septic system be inspected?",
+    "a": "The EPA recommends at least every three years for a typical household system, and generally once a year for systems with pumps, float switches or other mechanical parts."
+   },
+   {
+    "q": "Does a home inspection include the septic system?",
+    "a": "Usually not. Buyers should order a separate septic inspection, ideally with the tank pumped so the inspector can see its condition."
+   },
+   {
+    "q": "Who pays for a septic inspection when buying a house?",
+    "a": "Usually the buyer, as part of due diligence, though it can be negotiated and some states require sellers to provide one."
+   },
+   {
+    "q": "How long does a septic inspection take?",
+    "a": "A routine inspection often takes an hour or two. A full inspection with pumping, a flow test or a camera survey can take half a day."
+   }
+  ]
+ },
+ {
+  "key": "drainfield",
+  "type": "guide",
+  "slug": "drain-field-replacement-cost",
+  "crumb": "Drain field replacement cost",
+  "priority": "0.8",
+  "title": "Drain Field Replacement Cost (2026): Leach Field Prices",
+  "description": "Replacing a septic drain field costs about $3,000–$15,000; repairs run $1,000–$5,000. See 2026 prices by type, failure signs and ways to save.",
+  "h1": "Drain field replacement cost in 2026",
+  "og_title": "Drain field replacement cost",
+  "og_lines": [
+   "Replacement: $3,000 – $15,000",
+   "Repair: $1,000 – $5,000",
+   "Mound field: $10,000+"
+  ],
+  "card": "Leach field replacement and repair costs, and failure signs.",
+  "answer": "<p>Replacing a conventional septic drain field usually costs <strong>$3,000 to $15,000</strong>, with averages around <strong>$7,000 to $7,900</strong>. Repairs or rejuvenation cost about <strong>$1,000 to $5,000</strong>, while engineered and mound fields run <strong>$8,000 to $20,000</strong>.</p>",
+  "calc": "drainfield",
+  "related": [
+   "replacement",
+   "inspection",
+   "pumping",
+   "alt"
+  ],
+  "sources": [
+   {
+    "name": "HomeGuide — Drain / Leach Field Replacement Cost",
+    "url": "https://homeguide.com/costs/drain-leach-field-replacement-cost"
+   },
+   {
+    "name": "Angi — Cost to Replace a Septic Tank and Drain Field",
+    "url": "https://www.angi.com/articles/how-much-new-drain-fields-foot.htm"
+   },
+   {
+    "name": "HomeGuide — Septic Tank Replacement Cost (drain field work table)",
+    "url": "https://homeguide.com/costs/septic-tank-replacement-cost-washington-dc"
+   },
+   {
+    "name": "HomeGuide — Septic Tank Repair Cost",
+    "url": "https://www.homeguide.com/costs/septic-tank-repair-cost"
+   },
+   {
+    "name": "This Old House — Cost to Pump a Septic Tank",
+    "url": "https://www.thisoldhouse.com/plumbing/cost-to-pump-septic-tank"
+   },
+   {
+    "name": "U.S. EPA — How to Care for Your Septic System",
+    "url": "https://www.epa.gov/septic/how-care-your-septic-system"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How much does it cost to replace a leach field?",
+    "a": "Typically $3,000 to $15,000 for a conventional field. Engineered or mound fields cost more, about $8,000 to $20,000."
+   },
+   {
+    "q": "Can a failing drain field be repaired?",
+    "a": "Sometimes. Pumping the tank, reducing water use, fixing the distribution box, jetting lines or adding an effluent filter can restore a field, usually for $1,000 to $5,000."
+   },
+   {
+    "q": "How long does a drain field last?",
+    "a": "A well-maintained conventional field commonly lasts 20 to 30 years or more. Skipping pumping and overloading it with water shorten its life."
+   },
+   {
+    "q": "Does homeowners insurance cover drain field replacement?",
+    "a": "Usually not when the cause is age, wear or lack of maintenance. Sudden damage from a covered event may be covered; check your policy."
+   }
+  ]
+ },
+ {
+  "key": "replacement",
+  "type": "guide",
+  "slug": "septic-tank-replacement-cost",
+  "crumb": "Septic replacement cost",
+  "priority": "0.8",
+  "title": "Septic Tank Replacement Cost (2026): Tank, Field & Repairs",
+  "description": "Septic tank replacement costs about $2,400–$5,500 for the tank alone, or $5,000–$12,000 with a drain field. Compare repairs and what a failed system needs.",
+  "h1": "Septic tank replacement cost in 2026",
+  "og_title": "Septic replacement cost",
+  "og_lines": [
+   "Tank only: $2,400 – $5,500",
+   "Tank + field: $5,000 – $12,000",
+   "Repairs from $250"
+  ],
+  "card": "Tank-only vs. full-system replacement, and common repairs.",
+  "answer": "<p>Replacing just the septic tank usually costs about <strong>$2,400 to $5,500</strong> installed. Replacing the tank and drain field together typically costs <strong>$5,000 to $12,000</strong>, and can reach <strong>$20,000</strong> or more when a code upgrade to an engineered system is required.</p>",
+  "calc": "install",
+  "related": [
+   "drainfield",
+   "install",
+   "inspection",
+   "alt"
+  ],
+  "sources": [
+   {
+    "name": "HomeAdvisor — Septic System Installation Cost",
+    "url": "https://www.homeadvisor.com/cost/plumbing/install-a-septic-tank/"
+   },
+   {
+    "name": "Angi — Cost to Replace a Septic Tank and Drain Field",
+    "url": "https://www.angi.com/articles/how-much-new-drain-fields-foot.htm"
+   },
+   {
+    "name": "HomeGuide — Septic Tank Repair Cost",
+    "url": "https://www.homeguide.com/costs/septic-tank-repair-cost"
+   },
+   {
+    "name": "Fixr — Septic Tank Repair Cost",
+    "url": "https://www.fixr.com/costs/septic-tank-repair"
+   },
+   {
+    "name": "CostToBuildHouse — Septic Tank Installation Cost (RSMeans-based regional notes)",
+    "url": "https://www.costtobuildhouse.com/costs/septic-tank-installation"
+   },
+   {
+    "name": "Ohio State University Extension — AEX-740 (system life and maintenance)",
+    "url": "https://ohioline.osu.edu/factsheet/aex-740-0"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How do I know if my septic tank needs replacing?",
+    "a": "Signs include cracks, a collapsed or rusted tank, groundwater leaking in, or baffles that can't be repaired. Most backups are caused by an overdue pump-out or a failing drain field instead, so get an inspection first."
+   },
+   {
+    "q": "Is it cheaper to repair or replace a septic system?",
+    "a": "Repair almost always is. Typical repairs cost $600 to $3,000, while a full tank and field replacement usually costs $5,000 to $12,000 or more."
+   },
+   {
+    "q": "How long do septic tanks last?",
+    "a": "Ohio State Extension estimates around 20 years for a well-maintained system; concrete tanks often last longer, while steel tanks typically fail sooner."
+   },
+   {
+    "q": "Do I need a permit to replace a septic tank?",
+    "a": "Yes, in nearly all counties. Replacement usually requires a permit, a design and an inspection, and may trigger current code requirements."
+   }
+  ]
+ },
+ {
+  "key": "perc",
+  "type": "guide",
+  "slug": "perc-test-cost",
+  "crumb": "Perc test cost",
+  "priority": "0.7",
+  "title": "Perc Test Cost (2026): Prices by Lot Size & What to Expect",
+  "description": "A perc test costs about $750–$1,900 with an engineer's report, or $150–$900 for basic testing by lot size. Learn how it works and what failing means.",
+  "h1": "Perc test cost in 2026",
+  "og_title": "Perc test cost",
+  "og_lines": [
+   "With report: $750 – $1,900",
+   "Basic: $150 – $900 by lot",
+   "Average about $1,300"
+  ],
+  "card": "What a soil percolation test costs and how it works.",
+  "answer": "<p>A perc test averages about <strong>$1,300</strong>, with most homeowners paying <strong>$750 to $1,900</strong> for a test and professional report. Basic hole tests on small lots can cost <strong>$150 to $900</strong> depending on lot size and the number of holes.</p>",
+  "calc": "perc",
+  "related": [
+   "install",
+   "alt",
+   "size",
+   "drainfield"
+  ],
+  "sources": [
+   {
+    "name": "HomeAdvisor — Perc Test Cost",
+    "url": "https://www.homeadvisor.com/cost/architects-and-engineers/perc-soil-test/"
+   },
+   {
+    "name": "Fixr — Perc Test Cost",
+    "url": "https://www.fixr.com/costs/perc-test"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Who pays for a perc test?",
+    "a": "Usually the buyer or the person who wants to build, before buying land or applying for a septic permit. It can be negotiated in a land contract."
+   },
+   {
+    "q": "What happens if land fails a perc test?",
+    "a": "You may still be able to build with an engineered system such as a mound or aerobic unit, which costs more. Sometimes a different test location on the lot passes."
+   },
+   {
+    "q": "How long does a perc test take?",
+    "a": "The field work usually takes a day or two including pre-soaking. Getting the report and county review can take longer."
+   },
+   {
+    "q": "Do perc test results expire?",
+    "a": "In some counties, yes. Ask your health department how long results remain valid."
+   }
+  ]
+ },
+ {
+  "key": "alt",
+  "type": "guide",
+  "slug": "aerobic-and-mound-septic-system-cost",
+  "crumb": "Aerobic & mound system cost",
+  "priority": "0.7",
+  "title": "Aerobic & Mound Septic System Cost (2026): Full Comparison",
+  "description": "Aerobic septic systems and mound systems cost about $10,000–$20,000, and up to $40,000–$50,000 on hard sites. Compare costs, upkeep and which you need.",
+  "h1": "Aerobic and mound septic system cost",
+  "og_title": "Aerobic & mound system cost",
+  "og_lines": [
+   "Aerobic: $10,000 – $20,000+",
+   "Mound: $10,000 – $20,000+",
+   "Hard sites: much more"
+  ],
+  "card": "Engineered systems compared: price, upkeep and when you need one.",
+  "answer": "<p>Aerobic treatment units and mound systems usually cost <strong>$10,000 to $20,000</strong> installed according to Angi and HomeAdvisor, but complete installs on difficult sites or in expensive areas can reach <strong>$20,000 to $50,000</strong> (HomeGuide). Aerobic units also cost about <strong>$114 a year</strong> in electricity plus annual service.</p>",
+  "calc": "install",
+  "calc_system": "aerobic",
+  "related": [
+   "install",
+   "perc",
+   "drainfield",
+   "size"
+  ],
+  "sources": [
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   },
+   {
+    "name": "HomeAdvisor — Septic System Installation Cost",
+    "url": "https://www.homeadvisor.com/cost/plumbing/install-a-septic-tank/"
+   },
+   {
+    "name": "Angi — Alternative Septic Systems",
+    "url": "https://www.angi.com/articles/alternative-septic-systems.htm"
+   },
+   {
+    "name": "HomeGuide — Engineered Septic System Cost",
+    "url": "https://homeguide.com/costs/engineered-septic-system-cost"
+   },
+   {
+    "name": "ThePricer — Aerobic and Anaerobic Septic System Costs (2026)",
+    "url": "https://www.thepricer.org/aerobic-and-anaerobic-septic-system-costs/"
+   },
+   {
+    "name": "Fine Homebuilding forum — Mound system cost (homeowner report)",
+    "url": "https://www.finehomebuilding.com/forum/mound-system-cost-and-installation-issues"
+   },
+   {
+    "name": "U.S. EPA — How to Care for Your Septic System",
+    "url": "https://www.epa.gov/septic/how-care-your-septic-system"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Why are aerobic septic systems so expensive?",
+    "a": "They include an aeration chamber, air pump, controls and often spray or drip dispersal, plus electrical work and design. They also need regular service."
+   },
+   {
+    "q": "How long do mound septic systems last?",
+    "a": "Angi reports 20 to 40 years with good maintenance, including regular tank pumping and pump checks."
+   },
+   {
+    "q": "Do aerobic systems need a maintenance contract?",
+    "a": "Many states require one, and the EPA says systems with mechanical parts generally need inspection once a year."
+   },
+   {
+    "q": "Is a mound or aerobic system cheaper to run?",
+    "a": "Mounds usually cost less to run because the dosing pump runs intermittently, while an aerator runs continuously and needs annual service. Installation cost depends on your site."
+   }
+  ]
+ },
+ {
+  "key": "about",
+  "type": "legal",
+  "slug": "about",
+  "h1": "About Septic Owner Guide & our methodology",
+  "crumb": "About",
+  "title": "About & Methodology | Septic Owner Guide",
+  "description": "How Septic Owner Guide researches septic costs and rules: sources, calculator assumptions and update policy.",
+  "priority": "0.4",
+  "related": [
+   "install",
+   "pumping",
+   "size"
+  ]
+ },
+ {
+  "key": "contact",
+  "type": "legal",
+  "slug": "contact",
+  "h1": "Contact",
+  "title": "Contact | Septic Owner Guide",
+  "description": "Contact Septic Owner Guide."
+ },
+ {
+  "key": "privacy",
+  "type": "legal",
+  "slug": "privacy-policy",
+  "h1": "Privacy policy",
+  "title": "Privacy Policy | Septic Owner Guide",
+  "description": "Privacy policy for septicownerguide.com."
+ },
+ {
+  "key": "terms",
+  "type": "legal",
+  "slug": "terms",
+  "h1": "Terms of use",
+  "title": "Terms of Use | Septic Owner Guide",
+  "description": "Terms of use for septicownerguide.com."
+ },
+ {
+  "key": "disclaimer",
+  "type": "legal",
+  "slug": "disclaimer",
+  "h1": "Disclaimer",
+  "title": "Disclaimer | Septic Owner Guide",
+  "description": "Disclaimer for septicownerguide.com cost estimates and calculators."
+ }
+]

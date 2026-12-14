@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="wrap narrow">
+  <header class="page-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › {{ p.h1 }}</nav>
+    <h1>{{ p.h1 }}</h1>
+  </header>
+</div>
+<div class="wrap narrow prose">{{ body | safe }}</div>
+{% if related %}<div class="wrap narrow"><nav class="related"><h2>Guides</h2><div class="cards">{% for r in related %}<a class="card" href="{{ r.url }}"><strong>{{ r.crumb or r.h1 }}</strong><span>{{ r.card }}</span></a>{% endfor %}</div></nav></div>{% endif %}
+{% endblock %}

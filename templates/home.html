@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="wrap narrow">
+    <p class="kicker">For homeowners on a septic system</p>
+    <h1>{{ p.h1 }}</h1>
+    <p class="lead">{{ p.lead }}</p>
+  </div>
+</section>
+<div class="wrap narrow">{% include "calcs/" ~ p.calc ~ ".html" %}</div>
+<div class="wrap">
+  <h2 class="section-title">Cost guides and calculators</h2>
+  <div class="cards cards-3">{% for g in guides %}<a class="card" href="{{ g.url }}"><strong>{{ g.crumb or g.h1 }}</strong><span>{{ g.card }}</span></a>{% endfor %}</div>
+</div>
+<div class="wrap narrow">{% include "_ad.html" %}</div>
+<div class="wrap narrow prose">{{ body | safe }}</div>
+{% if p.faqs %}<div class="wrap narrow"><section class="faq"><h2>Frequently asked questions</h2>{% for f in p.faqs %}<details><summary>{{ f.q }}</summary><div class="faq-a">{{ f.a | safe }}</div></details>{% endfor %}</section></div>{% endif %}
+<div class="wrap narrow"><section class="sources" id="sources"><h2>Sources</h2><ol>{% for s in p.sources %}<li><a href="{{ s.url }}" rel="nofollow noopener" target="_blank">{{ s.name }}</a>{% if s.note %} — {{ s.note }}{% endif %}</li>{% endfor %}</ol></section></div>
+{% endblock %}

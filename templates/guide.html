@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+<article>
+<div class="wrap narrow">
+  <header class="page-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › {{ p.crumb or p.h1 }}</nav>
+    <h1>{{ p.h1 }}</h1>
+    <div class="meta-line"><span>Updated {{ site.updated }}</span><span>{{ p.sources|length }} sources cited</span><a href="#sources">How we got these numbers</a></div>
+  </header>
+  {% if p.answer %}<div class="answer-box" role="note"><p class="answer-label">Quick answer</p>{{ p.answer | safe }}</div>{% endif %}
+</div>
+{% if p.calc %}<div class="wrap narrow">{% include "calcs/" ~ p.calc ~ ".html" %}</div>{% endif %}
+<div class="wrap narrow">{% include "_ad.html" %}</div>
+<div class="wrap narrow prose">
+{{ body | safe }}
+</div>
+{% if p.faqs %}
+<div class="wrap narrow">
+  {% include "_ad.html" %}
+  <section class="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">Frequently asked questions</h2>
+    {% for f in p.faqs %}<details><summary>{{ f.q }}</summary><div class="faq-a">{{ f.a | safe }}</div></details>{% endfor %}
+  </section>
+</div>
+{% endif %}
+<div class="wrap narrow">
+  <section class="sources" id="sources" aria-labelledby="src-h">
+    <h2 id="src-h">Sources</h2>
+    <p class="small">Cost ranges are national figures published by the sources below (checked {{ site.updated }}). Where sources disagree we show the spread instead of picking one number. Rules are from official state codes and university extension services.</p>
+    <ol>{% for s in p.sources %}<li><a href="{{ s.url }}" rel="nofollow noopener" target="_blank">{{ s.name }}</a>{% if s.note %} — {{ s.note }}{% endif %}</li>{% endfor %}</ol>
+  </section>
+  {% if related %}
+  <nav class="related" aria-label="Related guides">
+    <h2>Related guides</h2>
+    <div class="cards">{% for r in related %}<a class="card" href="{{ r.url }}"><strong>{{ r.crumb or r.h1 }}</strong><span>{{ r.card }}</span></a>{% endfor %}</div>
+  </nav>
+  {% endif %}
+</div>
+</article>
+{% endblock %}

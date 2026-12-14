@@ -1,0 +1,12 @@
+<form class="calc" data-calc="install" aria-labelledby="ci-h">
+  <h2 id="ci-h">Septic system cost calculator</h2>
+  <p class="calc-sub">Pick your home size, system type and site. The estimate updates as you change options.</p>
+  <div class="calc-grid">
+    <div><label for="Bci-b">Bedrooms</label><select id="Bci-b" name="beds"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></div>
+    <div><label for="ci-s">System type</label><select id="ci-s" name="system"><option value="conventional"{% if (p.calc_system or "conventional") == "conventional" %} selected{% endif %}>Conventional gravity</option><option value="chamber"{% if (p.calc_system or "conventional") == "chamber" %} selected{% endif %}>Chamber</option><option value="drip"{% if (p.calc_system or "conventional") == "drip" %} selected{% endif %}>Drip distribution</option><option value="sand"{% if (p.calc_system or "conventional") == "sand" %} selected{% endif %}>Sand filter</option><option value="aerobic"{% if (p.calc_system or "conventional") == "aerobic" %} selected{% endif %}>Aerobic (ATU)</option><option value="mound"{% if (p.calc_system or "conventional") == "mound" %} selected{% endif %}>Mound</option></select></div>
+    <div><label for="ci-site">Site conditions</label><select id="ci-site" name="site"><option value="easy">Easy: flat, open, good soil</option><option value="average" selected>Average</option><option value="hard">Difficult: rock, slope, tight access</option></select></div>
+    <div><label for="Rci-r">Region</label><select id="Rci-r" name="region"><option value="south">South (TX, FL, GA, AL, MS…)</option><option value="midwest" selected>Midwest / Plains</option><option value="west">Mountain West / Northwest</option><option value="northeast">Northeast / Mid-Atlantic</option><option value="high">High-cost (CA, NY metro, MA, NJ, HI)</option></select></div>
+  </div>
+  <p><label class="check"><input type="checkbox" name="perc" checked> Include a perc / soil test (needed for most new permits)</label></p>
+  <div class="calc-out" aria-live="polite"></div>
+</form>
