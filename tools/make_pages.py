@@ -136,7 +136,7 @@ P = [
   og_lines=["1,000 gal for up to 3 bedrooms", "+250 gal per extra bedroom", "State rules included"],
   card="Minimum tank size by bedrooms, with real state rules.",
   answer="<p>Most codes require a <strong>1,000-gallon</strong> septic tank for a home with up to <strong>three bedrooms</strong>, plus about <strong>250 gallons</strong> for each extra bedroom. Some states differ: New Hampshire starts at 1,250 gallons, while Tennessee allows 900 gallons for three bedrooms.</p>",
-  calc="size", related=["install", "frequency", "pumping", "replacement"],
+  calc="size", related=["tanksizes", "install", "frequency", "pumping"],
   sources=src("unl", "psu_pump", "wa", "tn", "nv", "mn", "nh", "ms", "sd", "ga", "az", "ca", "co", "fl_008", "il", "md", "ny", "nc", "oh", "sc", "tx", "va", "angi_sys"),
   faqs=[
    {"q": "What size septic tank do I need for a 3-bedroom house?", "a": "Usually 1,000 gallons. A few states allow 900 gallons (Tennessee, Virginia, Pennsylvania's table) and New Hampshire requires 1,250 gallons."},
@@ -192,7 +192,7 @@ P = [
   og_lines=["With report: $750 – $1,900", "Basic: $150 – $900 by lot", "Average about $1,300"],
   card="What a soil percolation test costs and how it works.",
   answer="<p>A perc test averages about <strong>$1,300</strong>, with most homeowners paying <strong>$750 to $1,900</strong> for a test and professional report. Basic hole tests on small lots can cost <strong>$150 to $900</strong> depending on lot size and the number of holes.</p>",
-  calc="perc", related=["install", "alt", "size", "drainfield"],
+  calc="perc", related=["perctest", "install", "alt", "drainfield"],
   sources=src("ha_perc", "fixr_perc", "angi_sys"),
   faqs=[
    {"q": "Who pays for a perc test?", "a": "Usually the buyer or the person who wants to build, before buying land or applying for a septic permit. It can be negotiated in a land contract."},

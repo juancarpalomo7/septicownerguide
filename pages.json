@@ -334,10 +334,10 @@
   "answer": "<p>Most codes require a <strong>1,000-gallon</strong> septic tank for a home with up to <strong>three bedrooms</strong>, plus about <strong>250 gallons</strong> for each extra bedroom. Some states differ: New Hampshire starts at 1,250 gallons, while Tennessee allows 900 gallons for three bedrooms.</p>",
   "calc": "size",
   "related": [
+   "tanksizes",
    "install",
    "frequency",
-   "pumping",
-   "replacement"
+   "pumping"
   ],
   "sources": [
    {
@@ -694,9 +694,9 @@
   "answer": "<p>A perc test averages about <strong>$1,300</strong>, with most homeowners paying <strong>$750 to $1,900</strong> for a test and professional report. Basic hole tests on small lots can cost <strong>$150 to $900</strong> depending on lot size and the number of holes.</p>",
   "calc": "perc",
   "related": [
+   "perctest",
    "install",
    "alt",
-   "size",
    "drainfield"
   ],
   "sources": [
