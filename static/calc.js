@@ -91,6 +91,17 @@
       '<p class="calc-note">Minimums from state codes and extension guidance (see sources). Your county health department has the final say and may require more, two compartments or an effluent filter.</p>');
   }
 
+  /* ---------- Tank volume from measurements ---------- */
+  function tankvol(f) {
+    var L = num(f, 'len'), W = num(f, 'wid'), D = num(f, 'dep'), round = val(f, 'shape') === 'round';
+    var cuft = round ? Math.PI * Math.pow(L / 24, 2) * (D / 12) : (L / 12) * (W / 12) * (D / 12);
+    var g = cuft * 7.48, std = [500, 750, 900, 1000, 1250, 1500, 2000, 2500, 3000];
+    var near = std.reduce(function (a, b) { return Math.abs(b - g) < Math.abs(a - g) ? b : a; });
+    out(f, '<p>Approximate liquid capacity:</p><p class="calc-big">' + gal(g) + '</p>' +
+      '<p>Closest standard size: <strong>' + gal(near) + '</strong>. That is ' + Math.round(cuft) + ' cubic feet of liquid at 7.48 gallons per cubic foot.</p>' +
+      '<p class="calc-note">Use inside dimensions and liquid depth only; the air space above the outlet does not count. Your pumping company can confirm the size from the gallons removed.</p>');
+  }
+
   /* ---------- Drain field size (Nebraska Title 124 table, UNL Water) ---------- */
   var PERC_SQFT = { a: { r: '5–10', s: 165 }, b: { r: '11–20', s: 210 }, c: { r: '21–30', s: 250 }, d: { r: '31–40', s: 275 }, e: { r: '41–50', s: 330 }, f: { r: '51–60', s: 350 } };
   function dfsize(f) {
@@ -177,7 +188,7 @@
       '<p class="calc-note">Hole-count pricing from Fixr; full-service range ($750–$1,900) from HomeAdvisor. Some counties perform the test themselves for a set fee.</p>');
   }
 
-  var RUN = { dfsize: dfsize, install: install, size: size, frequency: frequency, pumping: pumping, drainfield: drainfield, inspection: inspection, perc: perc };
+  var RUN = { tankvol: tankvol, dfsize: dfsize, install: install, size: size, frequency: frequency, pumping: pumping, drainfield: drainfield, inspection: inspection, perc: perc };
   function init() {
     document.querySelectorAll('form.calc[data-calc]').forEach(function (f) {
       var fn = RUN[f.getAttribute('data-calc')];

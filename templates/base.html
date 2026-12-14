@@ -34,6 +34,7 @@
     <nav class="nav" aria-label="Main">
       {% for label, href in [("Install cost", "/septic-tank-installation-cost/"), ("Pumping", "/septic-tank-pumping-cost/"), ("Tank size", "/septic-tank-size-calculator/"), ("By state", "/states/"), ("Calculators", "/calculators/")] %}<a href="{{ href }}"{% if path == href %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}
     </nav>
+    <a class="btn btn-cta hide-sm" href="/septic-tank-size-calculator/">Size my tank</a>
   </div>
 </header>
 <main id="main">

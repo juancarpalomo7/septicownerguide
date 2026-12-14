@@ -1,12 +1,12 @@
 {% extends "base.html" %}
 {% block content %}
 <article>
-<div class="wrap narrow">
-  <header class="page-head">
+<header class="page-hero"><div class="wrap narrow">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › {% if p.section %}<a href="{{ p.section[1] }}">{{ p.section[0] }}</a> › {% endif %}{{ p.crumb or p.h1 }}</nav>
     <h1>{{ p.h1 }}</h1>
     {% include "_byline.html" %}
-  </header>
+</div></header>
+<div class="wrap narrow">
   {% if p.answer %}<div class="answer-box" role="note"><p class="answer-label">Quick answer</p>{{ p.answer | safe }}</div>{% endif %}
 </div>
 {% if p.calc %}<div class="wrap narrow">{% include "calcs/" ~ p.calc ~ ".html" %}</div>{% endif %}

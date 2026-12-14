@@ -1,12 +1,12 @@
 {% extends "base.html" %}
 {% block content %}
 <article>
-<div class="wrap narrow">
-  <header class="page-head">
+<header class="page-hero"><div class="wrap narrow">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/states/">Septic rules by state</a> › {{ st.name }}</nav>
     <h1>{{ p.h1 }}</h1>
     {% include "_byline.html" %}
-  </header>
+</div></header>
+<div class="wrap narrow">
   <div class="answer-box" role="note"><p class="answer-label">Quick answer</p><p>{{ st.answer | safe }}</p></div>
   <dl class="keyfacts">
     <div><dt>Who regulates</dt><dd>{{ st.agency }}{% if st.phone %} · <a href="tel:{{ st.phone | replace('(', '') | replace(')', '') | replace(' ', '-') }}">{{ st.phone }}</a>{% endif %}</dd></div>

@@ -35,21 +35,24 @@ def font(path, size):
 
 def og_image(p):
     W, H = 1200, 630
-    im = Image.new("RGB", (W, H), "#f7f4ec")
+    import numpy as np
+    xx, yy = np.meshgrid(np.linspace(0, 1, W), np.linspace(0, 1, H))
+    grad = Image.fromarray((np.clip(xx * 0.7 + yy * 0.3, 0, 1) * 255).astype("uint8"), "L")
+    top = Image.new("RGB", (W, H), "#13806c")
+    im = Image.composite(top, Image.new("RGB", (W, H), "#082f2a"), grad)
     d = ImageDraw.Draw(im)
-    d.rectangle([0, 0, W - 1, H - 1], outline="#e2dac6", width=4)
-    d.rounded_rectangle([60, 60, 132, 132], radius=16, fill="#2f5d50")
-    d.text((96, 96), "SO", font=font(FONT_B, 32), fill="#ffffff", anchor="mm")
-    d.text((150, 74), site["name"], font=font(FONT_B, 40), fill="#1b2421")
+    d.rounded_rectangle([60, 56, 128, 124], radius=16, fill="#f2a93b")
+    d.text((94, 90), "SO", font=font(FONT_B, 30), fill="#2b1d05", anchor="mm")
+    d.text((146, 70), site["name"], font=font(FONT_B, 38), fill="#ffffff")
     title = p.get("og_title") or p["h1"]
-    size = 64 if len(title) < 30 else 54
-    d.text((60, 190), title, font=font(FONT_B, size), fill="#2f5d50")
-    y = 300
+    size = 66 if len(title) < 26 else (56 if len(title) < 34 else 48)
+    d.text((60, 190), title, font=font(FONT_B, size), fill="#ffffff")
+    y = 310
     for line in p.get("og_lines", [])[:3]:
-        d.rounded_rectangle([60, y + 6, 74, y + 20], radius=4, fill="#b07a2a")
-        d.text((92, y - 8), line, font=font(FONT_B, 38), fill="#1b2421")
+        d.rounded_rectangle([60, y + 8, 76, y + 24], radius=4, fill="#f2a93b")
+        d.text((96, y - 6), line, font=font(FONT_B, 38), fill="#e4f1ed")
         y += 70
-    d.text((60, 572), f"Sourced data · Updated {p.get('updated_human', site['updated'])}", font=font(FONT_R, 26), fill="#56605c")
+    d.text((60, 568), f"Sourced data · Updated {p.get('updated_human', site['updated'])}", font=font(FONT_R, 26), fill="#a9d3c7")
     os.makedirs(os.path.join(DIST, "img"), exist_ok=True)
     im.save(os.path.join(DIST, "img", f"{p['key']}.png"))
 
@@ -88,7 +91,7 @@ SIZE_RULES = [("typical", "Typical rule (state not listed)"), ("AZ", "Arizona"),
               ("SC", "South Carolina"), ("SD", "South Dakota"), ("TN", "Tennessee"), ("TX", "Texas"), ("VA", "Virginia"), ("WA", "Washington")]
 CALC_TITLES = {"install": "Septic system cost calculator", "size": "Septic tank size calculator", "dfsize": "Drain field size calculator",
                "frequency": "Pumping frequency calculator", "pumping": "Pumping cost calculator", "inspection": "Inspection cost calculator",
-               "drainfield": "Drain field cost calculator", "perc": "Perc test cost calculator", "alt": "Aerobic & mound cost calculator"}
+               "drainfield": "Drain field cost calculator", "perc": "Perc test cost calculator", "alt": "Aerobic & mound cost calculator", "tanksizes": "Septic tank volume calculator"}
 
 
 def validate(p, body):
@@ -116,7 +119,8 @@ def main():
             x["official"] = is_official(x["url"])
     guides = [p for p in pages if p["type"] == "guide"]
     state_pages = [p for p in pages if p["type"] == "state"]
-    calc_pages = [dict(p, calc_title=CALC_TITLES[p["key"]]) for p in pages if p["key"] in CALC_TITLES]
+    ICONS = {"install": "$", "size": "gal", "dfsize": "ft²", "frequency": "yrs", "pumping": "$", "inspection": "✓", "drainfield": "$", "perc": "min", "alt": "$", "tanksizes": "ft³"}
+    calc_pages = [dict(p, calc_title=CALC_TITLES[p["key"]], icon=ICONS[p["key"]]) for p in pages if p["key"] in CALC_TITLES]
     order = list(CALC_TITLES)
     calc_pages.sort(key=lambda c: order.index(c["key"]))
     by_code = {p["state_code"]: p for p in state_pages}
@@ -125,12 +129,14 @@ def main():
     all_states = []
     for code, (name, agency, phone) in sorted(SD.AGENCIES.items(), key=lambda kv: kv[1][0]):
         sp = by_code.get(code)
-        all_states.append(dict(name=name, agency=agency, phone=phone, url=sp["url"] if sp else None, min3=(sp["st"]["min3"].split(" (")[0].replace("gallons", "gal") if sp else MIN3_RULE.get(code))))
-    common = dict(site=site, v=V, guides=guides, size_rules=SIZE_RULES, size_codes=[c for c, _ in SIZE_RULES], calc_pages=calc_pages,
+        all_states.append(dict(code=code, name=name, agency=agency, phone=phone, url=sp["url"] if sp else None, min3=(sp["st"]["min3"].split(" (")[0].replace("gallons", "gal") if sp else MIN3_RULE.get(code))))
+    featured = [by_key[k] for k in ["install", "howitworks", "maintenance", "failure", "types", "buying", "drainfield", "alt", "replacement"] if k in by_key]
+    common = dict(site=site, v=V, guides=guides, featured=featured, size_rules=SIZE_RULES, size_codes=[c for c, _ in SIZE_RULES], calc_pages=calc_pages,
                   all_states=all_states)
     sitemap = []
     org = {"@type": "Organization", "name": site["name"], "url": site["domain"] + "/"}
-    author = ({"@type": "Person", "name": site["author"]["name"], "url": site["domain"] + "/about/#" + site["author"]["id"]}
+    author = ({"@type": "Person", "name": site["author"]["name"], "url": site["domain"] + "/about/#" + site["author"]["id"],
+               "jobTitle": site["author"].get("role"), "sameAs": site["author"].get("sameAs", [])}
               if site.get("author") else dict(org, url=site["domain"] + "/about/"))
     for p in pages:
         path = os.path.join(ROOT, "content", f"{p['key']}.html")

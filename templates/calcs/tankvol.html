@@ -1,0 +1,11 @@
+<form class="calc" data-calc="tankvol" aria-labelledby="cv-h">
+  <h2 id="cv-h">Septic tank volume calculator</h2>
+  <p class="calc-sub">Measure inside the tank. Use the liquid depth: from the floor to the bottom of the outlet pipe.</p>
+  <div class="calc-grid">
+    <div><label for="cv-s">Tank shape</label><select id="cv-s" name="shape"><option value="rect" selected>Rectangular</option><option value="round">Round (cylinder, standing)</option></select></div>
+    <div><label for="cv-l">Length or diameter (inches)</label><input id="cv-l" name="len" type="number" min="12" max="400" value="96" inputmode="numeric"></div>
+    <div><label for="cv-w">Width (inches, rectangular only)</label><input id="cv-w" name="wid" type="number" min="12" max="200" value="54" inputmode="numeric"></div>
+    <div><label for="cv-d">Liquid depth (inches)</label><input id="cv-d" name="dep" type="number" min="12" max="120" value="45" inputmode="numeric"></div>
+  </div>
+  <div class="calc-out" aria-live="polite"></div>
+</form>

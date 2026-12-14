@@ -12,3 +12,9 @@
 - 4 original SVG diagrams (/img/*.svg) placed in guides and state pages.
 - Tech: per-page published/updated dates (schema + sitemap lastmod), home = WebSite/Organization only, og:type website on home, no canonical on 404, nofollow only on non-official sources, _headers cache rules, PNG publisher logo, breadcrumbs with hubs, full mobile nav (scrollable).
 - Pending: named author/reviewer (ask Juancar), AdSense CMP + ads.txt when approved, more states in batches (only after verifying each code), maintenance + failure-signs guides, state cost data.
+
+## 2026-12-14 (b) — Competitor ranked keywords + redesign
+- DataForSEO ranked_keywords septiccalculator.com (US): 1,219 kws, ETV ~3,526. 78% of traffic = /calculator/cost (installation cost cluster, 60,500/mo variants, pos 2–7). Home: tank sizing/dimensions (2,900). /calculator/drainfield: "how deep is a leach field", "leach field design". /guides/soil-testing: "what is a perc test" (3,600). Septic basics: "parts of septic system" (1,600). Troubleshooting (880, CPC $24). Pump schedule (720). State pages: almost no traffic. Data: /home/claude/niche/sc_ranked.json.
+- Added: /septic-tank-sizes/ (+ tank volume calculator), /what-is-a-perc-test/, /septic-system-maintenance/, /signs-of-septic-system-failure/ (troubleshooting), /buying-a-house-with-a-septic-system/, /septic-system-faq/. Drain field page: "how deep" section. Retitled how-it-works (parts), failure (troubleshooting), frequency (pumping schedule), install H1 (tank & system).
+- Author: Juancar Palomo (Person schema, byline, About bio, sameAs juancarpalomo.com).
+- Redesign v2: teal gradient hero with calculator card, sticky header + CTA, calculator grid, guide cards with OG thumbnails, 50-state grid, page-hero bands, new OG images.

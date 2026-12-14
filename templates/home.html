@@ -1,19 +1,46 @@
 {% extends "base.html" %}
 {% block content %}
-<section class="hero">
-  <div class="wrap narrow">
-    <p class="kicker">For homeowners on a septic system</p>
-    <h1>{{ p.h1 }}</h1>
-    <p class="lead">{{ p.lead }}</p>
+<section class="home-hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="pill">Free calculators · State rules cited · Updated {{ p.updated_human }}</p>
+      <h1>{{ p.h1 }}</h1>
+      <p class="lead">{{ p.lead }}</p>
+      <div class="hero-links">
+        <span>Popular:</span>
+        <a href="/septic-tank-installation-cost/">Installation cost</a>
+        <a href="/drain-field-size-calculator/">Drain field size</a>
+        <a href="/how-often-to-pump-septic-tank/">Pumping schedule</a>
+        <a href="/states/">Rules by state</a>
+      </div>
+    </div>
+    <div class="hero-card">{% include "calcs/size.html" %}</div>
   </div>
 </section>
-<div class="wrap narrow">{% include "calcs/" ~ p.calc ~ ".html" %}</div>
-<div class="wrap">
-  <h2 class="section-title">Cost guides and calculators</h2>
-  <div class="cards cards-3">{% for g in guides %}<a class="card" href="{{ g.url }}"><strong>{{ g.crumb or g.h1 }}</strong><span>{{ g.card }}</span></a>{% endfor %}</div>
-</div>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head"><h2>Septic calculators <span>for every decision</span></h2><p>Size it, price it and plan the upkeep. Each tool shows its assumptions and sources.</p></div>
+    <div class="tool-grid">{% for c in calc_pages %}<a class="tool" href="{{ c.url }}"><span class="tool-icon" aria-hidden="true">{{ c.icon }}</span><strong>{{ c.calc_title }}</strong><span>{{ c.card }}</span></a>{% endfor %}</div>
+  </div>
+</section>
+
+<section class="band band-alt">
+  <div class="wrap">
+    <div class="section-head"><h2>Guides <span>in plain English</span></h2><p>How septic systems work, what they cost and how to keep them working, with the numbers sourced.</p></div>
+    <div class="guide-grid">{% for g in featured %}<a class="guide-card" href="{{ g.url }}"><img src="/img/{{ g.key }}.png" width="1200" height="630" loading="lazy" alt=""><div><strong>{{ g.crumb or g.h1 }}</strong><span>{{ g.card }}</span><em>Updated {{ g.updated_human }}</em></div></a>{% endfor %}</div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head"><h2>Septic codes change <span>at every state line</span></h2><p>Tank sizes, permits and inspections differ by state. Pick yours.</p></div>
+    {% include "_stategrid.html" %}
+  </div>
+</section>
+
 <div class="wrap narrow">{% include "_ad.html" %}</div>
 <div class="wrap narrow prose">{{ body | safe }}</div>
 {% if p.faqs %}<div class="wrap narrow"><section class="faq"><h2>Frequently asked questions</h2>{% for f in p.faqs %}<details><summary>{{ f.q }}</summary><div class="faq-a">{{ f.a | safe }}</div></details>{% endfor %}</section></div>{% endif %}
-<div class="wrap narrow"><section class="sources" id="sources"><h2>Sources</h2><ol>{% for s in p.sources %}<li><a href="{{ s.url }}"{% if not s.official %} rel="nofollow"{% endif %} target="_blank">{{ s.name }}</a>{% if s.note %} — {{ s.note }}{% endif %}</li>{% endfor %}</ol></section></div>
+<div class="wrap narrow"><section class="sources" id="sources"><h2>Sources</h2><ol>{% for s in p.sources %}<li><a href="{{ s.url }}"{% if not s.official %} rel="nofollow"{% endif %} target="_blank">{{ s.name }}</a></li>{% endfor %}</ol></section></div>
 {% endblock %}

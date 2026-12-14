@@ -3,7 +3,7 @@
 > Honest septic system costs, sizing and maintenance for homeowners. Cost ranges are compiled from published national cost surveys and state rules, with sources on every page.
 
 ## Guides
-- [Septic tank installation cost in 2026](https://septicownerguide.com/septic-tank-installation-cost/): A new septic system costs about $3,500–$12,500 installed. Compare 2026 prices by system type, tank size and region, and estimate yours with our calculator.
+- [Septic tank & system installation cost in 2026](https://septicownerguide.com/septic-tank-installation-cost/): A new septic system costs about $3,500–$12,500 installed. Compare 2026 prices by system type, tank size and region, and estimate yours with our calculator.
 - [Septic tank pumping cost in 2026](https://septicownerguide.com/septic-tank-pumping-cost/): Septic pumping costs about $290–$560 for most homes, averaging $420–$490. See 2026 prices by tank size, what adds to the bill and how often to pump.
 - [How often should you pump a septic tank?](https://septicownerguide.com/how-often-to-pump-septic-tank/): How often should you pump your septic tank? Use our calculator and the extension-service table by tank size and household size, plus EPA guidance.
 - [Septic tank size calculator](https://septicownerguide.com/septic-tank-size-calculator/): What size septic tank do you need? Calculate the minimum by bedrooms with the actual rules of 22 state codes, from Arizona to Washington, plus the common rule.
@@ -15,6 +15,12 @@
 - [Drain field size calculator](https://septicownerguide.com/drain-field-size-calculator/): How big a drain field do you need? Calculate leach field square footage and trench length from bedrooms and perc rate, with the state table behind it.
 - [How does a septic system work?](https://septicownerguide.com/how-does-a-septic-system-work/): How a septic system works, step by step: what happens in the tank, how the drain field and soil treat wastewater, and how to keep it working. With diagrams.
 - [Types of septic systems compared](https://septicownerguide.com/septic-system-types/): Compare the main types of septic systems: conventional, chamber, drip, sand filter, aerobic and mound. Where each works, what it costs and the upkeep.
+- [Septic system maintenance: the complete checklist](https://septicownerguide.com/septic-system-maintenance/): Septic system maintenance made simple: inspection and pumping schedule, when to pump, water-saving tips, what never to flush and how to protect the drain field.
+- [Septic system troubleshooting: signs of failure and fixes](https://septicownerguide.com/signs-of-septic-system-failure/): Signs of a failing septic system and what they mean: backups, slow drains, odors, wet spots and lush grass. What to do right now and what repairs usually cost.
+- [Buying a house with a septic system](https://septicownerguide.com/buying-a-house-with-a-septic-system/): Buying a house with a septic system? What a septic inspection checks and costs, questions to ask the seller, red flags, and how to negotiate repairs.
+- [Septic system FAQ](https://septicownerguide.com/septic-system-faq/): Quick answers to the most common septic system questions: costs, tank size, pumping and inspection schedules, garbage disposals, failure signs and permits.
+- [Septic tank sizes and dimensions](https://septicownerguide.com/septic-tank-sizes/): Standard septic tank sizes from 750 to 2,000 gallons, which size fits how many bedrooms, real tank dimensions and how to measure a tank's capacity yourself.
+- [What is a perc test?](https://septicownerguide.com/what-is-a-perc-test/): What a perc test is, how a percolation test for a septic system is done step by step, what the results in minutes per inch mean, and what happens if you fail.
 
 ## Septic rules by state
 - [North Carolina septic tank requirements and costs](https://septicownerguide.com/states/north-carolina/): North Carolina septic rules in plain English: minimum tank size by bedrooms under 15A NCAC 18E .0801, who issues permits, contacts and typical system costs.

@@ -14,7 +14,7 @@
    "Sourced 2026 price ranges"
   ],
   "lead": "Plan your septic budget with real numbers. Every price range here lists its sources, and the calculators adjust them for your home, system and region.",
-  "calc": "install",
+  "calc": "size",
   "sources": [
    {
     "name": "Angi — How Much Does a Septic System Cost?",
@@ -43,6 +43,10 @@
    {
     "name": "HomeAdvisor — Septic Inspection Cost",
     "url": "https://www.homeadvisor.com/cost/plumbing/septic-inspection-cost/"
+   },
+   {
+    "name": "University of Nebraska–Lincoln Water — Septic Tank Design",
+    "url": "https://water.unl.edu/article/wastewater/septic-tank-design/"
    }
   ],
   "faqs": [
@@ -70,7 +74,7 @@
   "priority": "0.9",
   "title": "Septic Tank Installation Cost (2026): Calculator & Prices",
   "description": "A new septic system costs about $3,500–$12,500 installed. Compare 2026 prices by system type, tank size and region, and estimate yours with our calculator.",
-  "h1": "Septic tank installation cost in 2026",
+  "h1": "Septic tank & system installation cost in 2026",
   "og_title": "Septic installation cost",
   "og_lines": [
    "Typical: $3,500 – $12,500",
@@ -242,7 +246,7 @@
    "Calculators",
    "/calculators/"
   ],
-  "title": "How Often to Pump a Septic Tank: Calculator & Table",
+  "title": "How Often to Pump a Septic Tank: Pumping Schedule Calculator",
   "description": "How often should you pump your septic tank? Use our calculator and the extension-service table by tank size and household size, plus EPA guidance.",
   "h1": "How often should you pump a septic tank?",
   "og_title": "How often to pump a septic tank",
@@ -305,7 +309,7 @@
    }
   ],
   "published": "2026-12-11",
-  "updated": "2026-12-11"
+  "updated": "2026-12-14"
  },
  {
   "key": "size",
@@ -844,6 +848,22 @@
     "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-62-6-008"
    },
    {
+    "name": "Ohio State University Extension — AEX-743 Septic Tank: Soil Treatment System",
+    "url": "https://ohioline.osu.edu/factsheet/aex-743"
+   },
+   {
+    "name": "University of Nebraska–Lincoln — G1479 Traditional Drainfields for Effluent Treatment",
+    "url": "https://extensionpubs.unl.edu/publication/g1479/2008/pdf/view/g1479-2008.pdf"
+   },
+   {
+    "name": "Tenn. Comp. R. & Regs. 0400-48-01-.07 — Conventional disposal fields",
+    "url": "https://regulations.justia.com/states/tennessee/title-0400/subtitle-0400-48/chapter-0400-48-01/section-0400-48-01-07"
+   },
+   {
+    "name": "LSU AgCenter — Wastewater installers: absorption trench",
+    "url": "https://faculty.lsu.edu/hayes/files/septic_series/absoprtiontrench.pdf"
+   },
+   {
     "name": "HomeGuide — Drain / Leach Field Replacement Cost",
     "url": "https://homeguide.com/costs/drain-leach-field-replacement-cost"
    },
@@ -879,7 +899,7 @@
   "slug": "how-does-a-septic-system-work",
   "crumb": "How a septic system works",
   "priority": "0.7",
-  "title": "How Does a Septic System Work? Diagram & Plain Answers",
+  "title": "How a Septic System Works: Parts, Diagram & Step by Step",
   "description": "How a septic system works, step by step: what happens in the tank, how the drain field and soil treat wastewater, and how to keep it working. With diagrams.",
   "h1": "How does a septic system work?",
   "og_title": "How a septic system works",
@@ -994,6 +1014,409 @@
   "updated": "2026-12-14"
  },
  {
+  "key": "maintenance",
+  "type": "guide",
+  "slug": "septic-system-maintenance",
+  "crumb": "Septic maintenance",
+  "priority": "0.8",
+  "title": "Septic System Maintenance: Schedule, Checklist & Do's",
+  "description": "Septic system maintenance made simple: inspection and pumping schedule, when to pump, water-saving tips, what never to flush and how to protect the drain field.",
+  "h1": "Septic system maintenance: the complete checklist",
+  "og_title": "Septic maintenance checklist",
+  "og_lines": [
+   "Inspect every 3 years (EPA)",
+   "Pump every 3–5 years",
+   "What never to flush"
+  ],
+  "card": "Schedule, water use, what not to flush and drain field care.",
+  "answer": "<p>Have a typical septic system <strong>inspected at least every 3 years</strong> and the tank <strong>pumped every 3 to 5 years</strong>; systems with pumps or aerators need a yearly check (EPA). Between visits, fix leaks, spread out laundry, flush only toilet paper and keep vehicles and runoff off the drain field.</p>",
+  "related": [
+   "frequency",
+   "pumping",
+   "inspection",
+   "failure"
+  ],
+  "sources": [
+   {
+    "name": "U.S. EPA — How to Care for Your Septic System",
+    "url": "https://www.epa.gov/septic/how-care-your-septic-system"
+   },
+   {
+    "name": "U.S. EPA — A Homeowner's Guide to Septic Systems (SepticSmart)",
+    "url": "https://www.epa.gov/sites/default/files/2015-06/documents/septicsmart_longhomeownerguide_english508.pdf"
+   },
+   {
+    "name": "U.S. EPA — Frequent Questions on Septic Systems",
+    "url": "https://www.epa.gov/septic/frequent-questions-septic-systems"
+   },
+   {
+    "name": "Ohio State University Extension — AEX-740 (pumping frequency table)",
+    "url": "https://ohioline.osu.edu/factsheet/aex-740-0"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is the most important septic maintenance?",
+    "a": "Regular pumping before sludge reaches the outlet, plus an inspection at least every three years. Both are far cheaper than a new drain field."
+   },
+   {
+    "q": "When should a septic tank be pumped?",
+    "a": "When the scum layer is within 6 inches of the outlet, the sludge is within 12 inches, or together they fill more than 25% of the liquid depth (EPA). For most homes that is every 3 to 5 years."
+   },
+   {
+    "q": "Is it OK to use bleach with a septic system?",
+    "a": "Normal household amounts of cleaners are fine; large volumes of toxic cleaners, solvents and chemicals should never go down the drain."
+   },
+   {
+    "q": "Can I drive over my drain field?",
+    "a": "No. Vehicles compact the soil and crush pipes. Keep anything heavier than a lawn mower off the field."
+   }
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "failure",
+  "type": "guide",
+  "slug": "signs-of-septic-system-failure",
+  "crumb": "Signs of septic failure",
+  "priority": "0.8",
+  "title": "Septic System Troubleshooting: Signs of Failure & Fixes",
+  "description": "Signs of a failing septic system and what they mean: backups, slow drains, odors, wet spots and lush grass. What to do right now and what repairs usually cost.",
+  "h1": "Septic system troubleshooting: signs of failure and fixes",
+  "og_title": "Signs of septic failure",
+  "og_lines": [
+   "Backups, odors, wet spots",
+   "What each sign means",
+   "Repair costs"
+  ],
+  "card": "Warning signs, likely causes, first steps and repair costs.",
+  "answer": "<p>The main warning signs are <strong>sewage backing up</strong> into drains, <strong>slow or gurgling drains</strong>, <strong>wet spots or odors</strong> over the tank or drain field, and <strong>bright green, spongy grass</strong> on the field even in dry weather (EPA). Cut water use and call for pumping and an inspection.</p>",
+  "related": [
+   "drainfield",
+   "replacement",
+   "inspection",
+   "maintenance"
+  ],
+  "sources": [
+   {
+    "name": "U.S. EPA — Resolving Septic System Malfunctions",
+    "url": "https://www.epa.gov/septic/resolving-septic-system-malfunctions"
+   },
+   {
+    "name": "U.S. EPA — Frequent Questions on Septic Systems",
+    "url": "https://www.epa.gov/septic/frequent-questions-septic-systems"
+   },
+   {
+    "name": "U.S. EPA — A Homeowner's Guide to Septic Systems (SepticSmart)",
+    "url": "https://www.epa.gov/sites/default/files/2015-06/documents/septicsmart_longhomeownerguide_english508.pdf"
+   },
+   {
+    "name": "HomeGuide — Septic Tank Repair Cost",
+    "url": "https://www.homeguide.com/costs/septic-tank-repair-cost"
+   },
+   {
+    "name": "HomeGuide — Drain / Leach Field Replacement Cost",
+    "url": "https://homeguide.com/costs/drain-leach-field-replacement-cost"
+   },
+   {
+    "name": "HomeAdvisor — Septic Inspection Cost",
+    "url": "https://www.homeadvisor.com/cost/plumbing/septic-inspection-cost/"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Why is grass greener over my septic field?",
+    "a": "Lush, spongy grass over the field, especially in dry weather, can mean effluent is rising too close to the surface: a sign the field is overloaded or failing."
+   },
+   {
+    "q": "Can a failing septic system fix itself?",
+    "a": "Rarely. Resting the field by cutting water use can help a little, but the cause (a full tank, clogged field or broken pipe) needs a professional diagnosis."
+   },
+   {
+    "q": "Is a septic backup an emergency?",
+    "a": "Yes if sewage is in the house or on the ground: stop using water, keep people and pets away and call a septic service."
+   },
+   {
+    "q": "How do I know if it's the tank or the drain field?",
+    "a": "If pumping fixes the problem, it was the tank. If backups or wet spots return soon after pumping, the drain field is usually the issue."
+   }
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "buying",
+  "type": "guide",
+  "slug": "buying-a-house-with-a-septic-system",
+  "crumb": "Buying a house with septic",
+  "priority": "0.7",
+  "title": "Buying a House With a Septic System: Inspection & Red Flags",
+  "description": "Buying a house with a septic system? What a septic inspection checks and costs, questions to ask the seller, red flags, and how to negotiate repairs.",
+  "h1": "Buying a house with a septic system",
+  "og_title": "Buying a house with septic",
+  "og_lines": [
+   "Inspection: $400 – $700",
+   "Questions for the seller",
+   "Red flags to watch"
+  ],
+  "card": "Inspection, seller questions, red flags and negotiating repairs.",
+  "answer": "<p>Order a <strong>separate septic inspection</strong> before closing, ideally with the tank pumped; a real estate septic inspection usually costs <strong>$400 to $700</strong>. Ask for pumping records and the permit, and be cautious with systems older than <strong>25 to 30 years</strong>, which the EPA says are near the end of their life.</p>",
+  "related": [
+   "inspection",
+   "failure",
+   "maintenance",
+   "replacement"
+  ],
+  "sources": [
+   {
+    "name": "U.S. EPA — New Homebuyer's Guide to Septic Systems",
+    "url": "https://www.epa.gov/sites/default/files/2017-08/documents/170803-homebuyerssepticguide_508c.pdf"
+   },
+   {
+    "name": "U.S. EPA — Frequent Questions on Septic Systems",
+    "url": "https://www.epa.gov/septic/frequent-questions-septic-systems"
+   },
+   {
+    "name": "HomeServe — Septic Inspection Cost (HomeGuide data)",
+    "url": "https://www.homeserve.com/blog/cost-guide/septic-inspection-cost"
+   },
+   {
+    "name": "Clever Real Estate — Septic Tank Inspection Cost",
+    "url": "https://listwithclever.com/real-estate-blog/septic-inspections/"
+   },
+   {
+    "name": "HomeGuide — Septic Tank Repair Cost",
+    "url": "https://www.homeguide.com/costs/septic-tank-repair-cost"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is it bad to buy a house with a septic system?",
+    "a": "No. Millions of homes use septic systems. A recent inspection, good records and a system sized for the home's bedrooms make it a low-risk purchase."
+   },
+   {
+    "q": "Who pays for the septic inspection?",
+    "a": "Usually the buyer, though it can be negotiated, and some states and counties require the seller to provide one."
+   },
+   {
+    "q": "Does a home inspection include the septic system?",
+    "a": "Usually not. Order a dedicated septic inspection."
+   }
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "faq",
+  "type": "guide",
+  "slug": "septic-system-faq",
+  "crumb": "Septic FAQ",
+  "priority": "0.6",
+  "title": "Septic System FAQ: Costs, Sizing, Pumping & Problems",
+  "description": "Quick answers to the most common septic system questions: costs, tank size, pumping and inspection schedules, garbage disposals, failure signs and permits.",
+  "h1": "Septic system FAQ",
+  "og_title": "Septic system FAQ",
+  "og_lines": [
+   "Costs & sizing",
+   "Pumping & inspections",
+   "Problems & permits"
+  ],
+  "card": "Short answers to the most common septic questions.",
+  "answer": "<p>Most homes pump every <strong>3 to 5 years</strong>, inspect at least every <strong>3 years</strong>, need about a <strong>1,000-gallon</strong> tank for three bedrooms, and pay <strong>$3,500 to $12,500</strong> for a new conventional system. Details and sources for each answer are linked below.</p>",
+  "related": [
+   "maintenance",
+   "install",
+   "size",
+   "failure"
+  ],
+  "sources": [
+   {
+    "name": "U.S. EPA — How to Care for Your Septic System",
+    "url": "https://www.epa.gov/septic/how-care-your-septic-system"
+   },
+   {
+    "name": "U.S. EPA — Frequent Questions on Septic Systems",
+    "url": "https://www.epa.gov/septic/frequent-questions-septic-systems"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   },
+   {
+    "name": "HomeAdvisor — Septic Tank Pumping Cost",
+    "url": "https://www.homeadvisor.com/cost/plumbing/clean-septic-tank/"
+   },
+   {
+    "name": "HomeServe — Septic Inspection Cost (HomeGuide data)",
+    "url": "https://www.homeserve.com/blog/cost-guide/septic-inspection-cost"
+   },
+   {
+    "name": "HomeGuide — Drain / Leach Field Replacement Cost",
+    "url": "https://homeguide.com/costs/drain-leach-field-replacement-cost"
+   },
+   {
+    "name": "HomeAdvisor — Perc Test Cost",
+    "url": "https://www.homeadvisor.com/cost/architects-and-engineers/perc-soil-test/"
+   },
+   {
+    "name": "University of Nebraska–Lincoln Water — Drainfield Size & Design",
+    "url": "https://water.unl.edu/article/wastewater/drainfield-size-design"
+   }
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "tanksizes",
+  "type": "guide",
+  "slug": "septic-tank-sizes",
+  "crumb": "Septic tank sizes & dimensions",
+  "priority": "0.8",
+  "section": [
+   "Calculators",
+   "/calculators/"
+  ],
+  "title": "Septic Tank Sizes & Dimensions: Gallons, Bedrooms & Measuring",
+  "description": "Standard septic tank sizes from 750 to 2,000 gallons, which size fits how many bedrooms, real tank dimensions and how to measure a tank's capacity yourself.",
+  "h1": "Septic tank sizes and dimensions",
+  "og_title": "Septic tank sizes & dimensions",
+  "og_lines": [
+   "750 – 2,000 gallon tanks",
+   "1,000 gal ≈ 8 ft × 5.5 ft × 5 ft",
+   "Volume calculator"
+  ],
+  "card": "Standard tank sizes, real dimensions and how to measure capacity.",
+  "answer": "<p>Most homes use a <strong>1,000-gallon</strong> septic tank (up to three bedrooms under the common rule), with <strong>1,250, 1,500 and 2,000 gallons</strong> for larger homes. A typical 1,000-gallon concrete tank measures roughly <strong>8 to 8.5 ft long, 5 to 6.5 ft wide and about 5 ft tall</strong>. Capacity = inside length × width × liquid depth (ft) × 7.48.</p>",
+  "calc": "tankvol",
+  "related": [
+   "size",
+   "install",
+   "frequency",
+   "replacement"
+  ],
+  "sources": [
+   {
+    "name": "American Concrete — 1000 Regular septic tank spec sheet",
+    "url": "https://americanconcrete.com/septic-systems/1000-regular.html"
+   },
+   {
+    "name": "Jensen Precast — JS 1000 septic tank specifications",
+    "url": "https://jensenprecast.com/products/septic-tank-js-1000-gal-24e-24e-pedestrian-rated-tuf-tite-lid"
+   },
+   {
+    "name": "Precast Systems Inc. (Darwin, MN) — 1000-gallon tank spec sheet",
+    "url": "https://irp.cdn-website.com/37d721de/files/uploaded/1000+HD.pdf"
+   },
+   {
+    "name": "Ferguson — Norwesco 1000-gallon polyethylene septic tank specifications",
+    "url": "https://m.ferguson.com/product/norwesco-1000-gal-compression-septic-tank-n41721/_/R-2024667"
+   },
+   {
+    "name": "American Concrete — 1000 Lowboy H-20 spec sheet",
+    "url": "https://americanconcrete.com/septic-systems/septic-tanks/1000-lowboy-h-20.html"
+   },
+   {
+    "name": "Angi — How Much Does a Septic Tank Cost? (tank price by size)",
+    "url": "https://www.angi.com/articles/how-much-does-septic-tank-cost.htm"
+   },
+   {
+    "name": "Ariz. Admin. Code R18-9-A314 — Septic tank design",
+    "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R18-9-A314"
+   },
+   {
+    "name": "10 NYCRR Appendix 75-A.6 — Septic tanks (New York)",
+    "url": "https://regs.health.ny.gov/node/45071"
+   },
+   {
+    "name": "Ohio State University Extension — AEX-740 (pumping frequency table)",
+    "url": "https://ohioline.osu.edu/factsheet/aex-740-0"
+   },
+   {
+    "name": "University of Nebraska–Lincoln Water — Septic Tank Design",
+    "url": "https://water.unl.edu/article/wastewater/septic-tank-design/"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How many gallons is a standard septic tank?",
+    "a": "1,000 gallons is the most common residential size. Codes in many states require it for homes with up to three bedrooms."
+   },
+   {
+    "q": "A 1,000-gallon septic tank is for how many bedrooms?",
+    "a": "Usually up to three bedrooms; Georgia, North Carolina, South Carolina and Washington allow it for up to four, while Ohio requires 1,500 gallons for three."
+   },
+   {
+    "q": "What are the dimensions of a 1,000-gallon septic tank?",
+    "a": "Published concrete tanks run about 98 to 102 inches long, 64 to 78 inches wide and 58 to 69 inches tall; low-profile tanks are longer and shorter."
+   },
+   {
+    "q": "How do I find out what size my septic tank is?",
+    "a": "Check the county permit or as-built drawing, old pumping receipts, or measure the inside: length × width × liquid depth in feet × 7.48."
+   }
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "perctest",
+  "type": "guide",
+  "slug": "what-is-a-perc-test",
+  "crumb": "What is a perc test",
+  "priority": "0.7",
+  "title": "What Is a Perc Test? How Septic Soil Testing Works",
+  "description": "What a perc test is, how a percolation test for a septic system is done step by step, what the results in minutes per inch mean, and what happens if you fail.",
+  "h1": "What is a perc test?",
+  "og_title": "What is a perc test?",
+  "og_lines": [
+   "Minutes per inch, explained",
+   "Step-by-step procedure",
+   "What a fail means"
+  ],
+  "card": "How septic soil percolation testing works and what results mean.",
+  "answer": "<p>A <strong>perc (percolation) test</strong> measures how fast water drains into the soil where a septic drain field would go, in <strong>minutes per inch</strong>. Holes are dug and presoaked, then the drop in water level is timed. Soil roughly between <strong>5 and 60 minutes per inch</strong> can take a conventional drain field; slower soil needs a bigger field or an engineered system.</p>",
+  "related": [
+   "perc",
+   "dfsize",
+   "alt",
+   "install"
+  ],
+  "sources": [
+   {
+    "name": "25 Pa. Code § 73.15 — Percolation tests",
+    "url": "https://law.cornell.edu/regulations/pennsylvania/25-Pa-Code-SS-73-15"
+   },
+   {
+    "name": "University of Nebraska–Lincoln Water — Drainfield Size & Design",
+    "url": "https://water.unl.edu/article/wastewater/drainfield-size-design"
+   },
+   {
+    "name": "HomeAdvisor — Perc Test Cost",
+    "url": "https://www.homeadvisor.com/cost/architects-and-engineers/perc-soil-test/"
+   },
+   {
+    "name": "U.S. EPA — Types of Septic Systems",
+    "url": "https://www.epa.gov/septic/types-septic-systems"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is a good perc test result?",
+    "a": "Roughly 5 to 60 minutes per inch works for a conventional drain field in many states; faster rates need a liner and slower rates usually need an engineered system."
+   },
+   {
+    "q": "How long does a perc test take?",
+    "a": "The field work takes one to two days because the holes are presoaked for 8 to 24 hours before the timed readings."
+   },
+   {
+    "q": "Can I do my own perc test?",
+    "a": "For a permit, the test usually must be done or witnessed by a licensed engineer, soil evaluator or the county."
+   }
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
   "key": "calculators",
   "type": "hub",
   "slug": "calculators",
@@ -1081,7 +1504,7 @@
    "size"
   ],
   "published": "2026-12-11",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "sources": []
  },
  {
