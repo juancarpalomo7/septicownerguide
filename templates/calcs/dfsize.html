@@ -1,0 +1,10 @@
+<form class="calc" data-calc="dfsize" aria-labelledby="cf-h">
+  <h2 id="cf-h">Drain field size calculator</h2>
+  <p class="calc-sub">Enter your bedrooms and the percolation rate from your soil test. Slower soil needs a bigger field.</p>
+  <div class="calc-grid">
+    <div><label for="cf-b">Bedrooms</label><select id="cf-b" name="beds"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option></select></div>
+    <div><label for="cf-p">Perc rate (minutes per inch)</label><select id="cf-p" name="perc"><option value="a">5–10 (fast: sandy)</option><option value="b">11–20</option><option value="c" selected>21–30 (moderate: loam)</option><option value="d">31–40</option><option value="e">41–50</option><option value="f">51–60 (slow: clay loam)</option></select></div>
+    <div><label for="cf-w">Trench width</label><select id="cf-w" name="width"><option value="2">2 ft</option><option value="3" selected>3 ft</option></select></div>
+  </div>
+  <div class="calc-out" aria-live="polite"></div>
+</form>

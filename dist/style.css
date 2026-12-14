@@ -20,7 +20,7 @@ h3{font-size:1.2rem;margin:1.4em 0 .4em}
 .nav{display:flex;gap:6px;flex-wrap:wrap}
 .nav a{padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem}
 .nav a:hover,.nav a[aria-current]{background:var(--soft);color:var(--accent-2)}
-@media(max-width:560px){.hide-sm{display:none}.nav a{padding:6px 8px;font-size:.9rem}}
+@media(max-width:560px){.nav{flex-wrap:nowrap;overflow-x:auto;width:100%;margin:0 -8px;padding-bottom:6px;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}.nav a{padding:6px 10px;font-size:.9rem;white-space:nowrap}}
 .hero{padding:42px 0 10px}
 .kicker{color:var(--warm);font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.8rem;margin:0}
 .lead{font-size:1.15rem;color:var(--muted)}
@@ -69,3 +69,17 @@ caption{caption-side:bottom;font-size:.85rem;color:var(--muted);text-align:left;
 .foot-grid ul{list-style:none;padding:0;margin:0}.foot-grid li{margin:4px 0}
 .legal-note{font-size:.82rem;color:#a9b5b0;margin-top:22px}
 @media print{.site-header,.site-footer,.ad-slot,.related,.nav{display:none}body{background:#fff}}
+
+.keyfacts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 8px;padding:0}
+.keyfacts div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px}
+.keyfacts dt{font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:700}
+.keyfacts dd{margin:4px 0 0;font-weight:600}
+@media(max-width:560px){.keyfacts{grid-template-columns:1fr}}
+.figure{margin:28px 0}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+.figure figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
+.facts li{margin-bottom:10px}.cite{font-size:.8rem;text-decoration:none;vertical-align:super}
+.state-links{display:flex;flex-wrap:wrap;gap:8px}.state-links a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;font-weight:600}
+.states-table td,.states-table th{font-size:.92rem}
+.ad-slot{min-height:280px}
+@media(min-width:768px){.ad-slot{min-height:120px}}
+.nowrap{white-space:nowrap}

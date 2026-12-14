@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ title }}</title>
 <meta name="description" content="{{ description }}">
-<link rel="canonical" href="{{ site.domain }}{{ path }}">
+{% if not noindex %}<link rel="canonical" href="{{ site.domain }}{{ path }}">{% endif %}
 {% if noindex %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">{% endif %}
-<meta property="og:type" content="article">
+<meta property="og:type" content="{{ og_type or 'article' }}">
 <meta property="og:site_name" content="{{ site.name }}">
 <meta property="og:title" content="{{ title }}">
 <meta property="og:description" content="{{ description }}">
@@ -32,10 +32,7 @@
   <div class="wrap">
     <a class="logo" href="/" aria-label="{{ site.name }} home"><span class="logo-mark" aria-hidden="true">SO</span>{{ site.name }}</a>
     <nav class="nav" aria-label="Main">
-      <a href="/septic-tank-installation-cost/"{% if path == '/septic-tank-installation-cost/' %} aria-current="page"{% endif %}>Install cost</a>
-      <a href="/septic-tank-pumping-cost/"{% if path == '/septic-tank-pumping-cost/' %} aria-current="page"{% endif %}>Pumping</a>
-      <a class="hide-sm" href="/septic-tank-size-calculator/"{% if path == '/septic-tank-size-calculator/' %} aria-current="page"{% endif %}>Tank size</a>
-      <a class="hide-sm" href="/septic-inspection-cost/"{% if path == '/septic-inspection-cost/' %} aria-current="page"{% endif %}>Inspection</a>
+      {% for label, href in [("Install cost", "/septic-tank-installation-cost/"), ("Pumping", "/septic-tank-pumping-cost/"), ("Tank size", "/septic-tank-size-calculator/"), ("By state", "/states/"), ("Calculators", "/calculators/")] %}<a href="{{ href }}"{% if path == href %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}
     </nav>
   </div>
 </header>
@@ -56,6 +53,8 @@
       <div>
         <h2>Site</h2>
         <ul>
+          <li><a href="/states/">Septic rules by state</a></li>
+          <li><a href="/calculators/">All calculators</a></li>
           <li><a href="/about/">About &amp; methodology</a></li>
           <li><a href="/contact/">Contact</a></li>
           <li><a href="/privacy-policy/">Privacy policy</a></li>

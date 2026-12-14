@@ -1,7 +1,7 @@
 [
  {
   "key": "home",
-  "type": "guide",
+  "type": "home",
   "slug": "",
   "priority": "1.0",
   "title": "Septic System Costs, Sizing & Maintenance Guide (2026)",
@@ -58,7 +58,9 @@
     "q": "What size septic tank do I need?",
     "a": "Most codes require about 1,000 gallons for a home with up to three bedrooms, plus roughly 250 gallons for each additional bedroom. Some states are stricter; check our tank size calculator."
    }
-  ]
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-14"
  },
  {
   "key": "install",
@@ -151,7 +153,9 @@
     "q": "Can I install a septic system myself?",
     "a": "Most states require a licensed installer, and all require permits and inspections. Even where owner installation is allowed, mistakes can cause early drain field failure."
    }
-  ]
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-14"
  },
  {
   "key": "pumping",
@@ -224,7 +228,9 @@
     "q": "Why is my septic pumping quote higher than average?",
     "a": "Common reasons are a buried lid that must be dug up, a large or two-compartment tank, a long drive from the disposal site, an emergency call-out, or a tank that hasn't been pumped in many years."
    }
-  ]
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-14"
  },
  {
   "key": "frequency",
@@ -232,6 +238,10 @@
   "slug": "how-often-to-pump-septic-tank",
   "crumb": "How often to pump",
   "priority": "0.8",
+  "section": [
+   "Calculators",
+   "/calculators/"
+  ],
   "title": "How Often to Pump a Septic Tank: Calculator & Table",
   "description": "How often should you pump your septic tank? Use our calculator and the extension-service table by tank size and household size, plus EPA guidance.",
   "h1": "How often should you pump a septic tank?",
@@ -293,7 +303,9 @@
     "q": "Does a garbage disposal mean more pumping?",
     "a": "Yes. The standard tables assume no disposal. Food waste adds solids, so pump sooner and have the sludge level checked."
    }
-  ]
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-11"
  },
  {
   "key": "size",
@@ -301,8 +313,12 @@
   "slug": "septic-tank-size-calculator",
   "crumb": "Septic tank size calculator",
   "priority": "0.8",
+  "section": [
+   "Calculators",
+   "/calculators/"
+  ],
   "title": "Septic Tank Size Calculator: Size by Bedrooms & State",
-  "description": "What size septic tank do you need? Calculate the minimum by bedrooms using real state codes (GA, MN, MS, NE, NV, NH, PA, SD, TN, WA) and common rules.",
+  "description": "What size septic tank do you need? Calculate the minimum by bedrooms with the actual rules of 22 state codes, from Arizona to Washington, plus the common rule.",
   "h1": "Septic tank size calculator",
   "og_title": "Septic tank size calculator",
   "og_lines": [
@@ -311,7 +327,7 @@
    "State rules included"
   ],
   "card": "Minimum tank size by bedrooms, with real state rules.",
-  "answer": "<p>Most codes require a <strong>1,000-gallon</strong> septic tank for a home with up to <strong>three bedrooms</strong>, plus about <strong>250 gallons</strong> for each extra bedroom. Some states differ: New Hampshire starts at 1,250 gallons, while Tennessee and Washington allow 900 gallons for three bedrooms.</p>",
+  "answer": "<p>Most codes require a <strong>1,000-gallon</strong> septic tank for a home with up to <strong>three bedrooms</strong>, plus about <strong>250 gallons</strong> for each extra bedroom. Some states differ: New Hampshire starts at 1,250 gallons, while Tennessee allows 900 gallons for three bedrooms.</p>",
   "calc": "size",
   "related": [
    "install",
@@ -361,6 +377,54 @@
     "url": "https://dph.georgia.gov/environmental-health/onsite-sewage-management"
    },
    {
+    "name": "Ariz. Admin. Code R18-9-A314 — Septic tank design",
+    "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R18-9-A314"
+   },
+   {
+    "name": "California Plumbing Code, Appendix H — Table H 201.1(1) capacity of septic tanks",
+    "url": "https://gocodebook.com/library/us/ca/ca-plumbing-code/e/2022/appendix-h-private-sewage-disposal-systems"
+   },
+   {
+    "name": "Colorado Regulation 43, 5 CCR 1002-43.9 — Table 9-1",
+    "url": "https://regulations.justia.com/states/colorado/1000/1002/rule-5-ccr-1002-43/section-5-ccr-1002-43-9"
+   },
+   {
+    "name": "Fla. Admin. Code R. 62-6.008 — System size determinations (drain field loading rates)",
+    "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-62-6-008"
+   },
+   {
+    "name": "77 Ill. Adm. Code 905, Illustration F — Minimum septic tank volumes",
+    "url": "https://www.ilga.gov/commission/jcar/admincode/077/07700905zz9996afR.html"
+   },
+   {
+    "name": "COMAR 26.04.02.05 — Septic tank capacity (Maryland)",
+    "url": "https://dsd.maryland.gov/regulations/Pages/26.04.02.05.aspx"
+   },
+   {
+    "name": "10 NYCRR Appendix 75-A.6 — Septic tanks (New York)",
+    "url": "https://regs.health.ny.gov/node/45071"
+   },
+   {
+    "name": "15A NCAC 18E — Wastewater treatment and dispersal (North Carolina)",
+    "url": "https://ehs.dph.ncdhhs.gov/oswp/docs/15A-NCAC-18E.pdf"
+   },
+   {
+    "name": "Ohio Admin. Code 3701-29-12 — Tanks",
+    "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-29-12"
+   },
+   {
+    "name": "S.C. Code Regs. 61-56.201 — Septic tanks",
+    "url": "https://www.law.cornell.edu/regulations/south-carolina/R-61-56.201"
+   },
+   {
+    "name": "30 Tex. Admin. Code § 285.91 — Septic tank sizing tables",
+    "url": "https://www.law.cornell.edu/regulations/texas/30-Tex-Admin-Code-SS-285-91"
+   },
+   {
+    "name": "12VAC5-610-815 — Septic tank design (Virginia)",
+    "url": "https://law.lis.virginia.gov/admincode/title12/agency5/chapter610/section815/"
+   },
+   {
     "name": "Angi — How Much Does a Septic System Cost?",
     "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
    }
@@ -368,7 +432,7 @@
   "faqs": [
    {
     "q": "What size septic tank do I need for a 3-bedroom house?",
-    "a": "Usually 1,000 gallons. A few states allow 900 gallons (Tennessee, Washington, Pennsylvania's table) and New Hampshire requires 1,250 gallons."
+    "a": "Usually 1,000 gallons. A few states allow 900 gallons (Tennessee, Virginia, Pennsylvania's table) and New Hampshire requires 1,250 gallons."
    },
    {
     "q": "What size septic tank for a 4-bedroom house?",
@@ -382,7 +446,9 @@
     "q": "Is a bigger septic tank better?",
     "a": "Within reason, yes. A larger tank gives more settling time and longer between pump-outs, and the extra cost is usually small compared with the whole system."
    }
-  ]
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-14"
  },
  {
   "key": "inspection",
@@ -455,7 +521,9 @@
     "q": "How long does a septic inspection take?",
     "a": "A routine inspection often takes an hour or two. A full inspection with pumping, a flow test or a camera survey can take half a day."
    }
-  ]
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-11"
  },
  {
   "key": "drainfield",
@@ -524,7 +592,9 @@
     "q": "Does homeowners insurance cover drain field replacement?",
     "a": "Usually not when the cause is age, wear or lack of maintenance. Sudden damage from a covered event may be covered; check your policy."
    }
-  ]
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-14"
  },
  {
   "key": "replacement",
@@ -597,7 +667,9 @@
     "q": "Do I need a permit to replace a septic tank?",
     "a": "Yes, in nearly all counties. Replacement usually requires a permit, a design and an inspection, and may trigger current code requirements."
    }
-  ]
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-11"
  },
  {
   "key": "perc",
@@ -654,7 +726,9 @@
     "q": "Do perc test results expire?",
     "a": "In some counties, yes. Ask your health department how long results remain valid."
    }
-  ]
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-11"
  },
  {
   "key": "alt",
@@ -728,7 +802,269 @@
     "q": "Is a mound or aerobic system cheaper to run?",
     "a": "Mounds usually cost less to run because the dosing pump runs intermittently, while an aerator runs continuously and needs annual service. Installation cost depends on your site."
    }
-  ]
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "dfsize",
+  "type": "guide",
+  "slug": "drain-field-size-calculator",
+  "crumb": "Drain field size calculator",
+  "priority": "0.8",
+  "section": [
+   "Calculators",
+   "/calculators/"
+  ],
+  "title": "Drain Field Size Calculator: Leach Field Size by Perc Rate",
+  "description": "How big a drain field do you need? Calculate leach field square footage and trench length from bedrooms and perc rate, with the state table behind it.",
+  "h1": "Drain field size calculator",
+  "og_title": "Drain field size calculator",
+  "og_lines": [
+   "Sq ft by bedrooms & perc rate",
+   "Trench length in feet",
+   "State loading tables"
+  ],
+  "card": "Leach field square footage from bedrooms and soil perc rate.",
+  "answer": "<p>A three-bedroom home typically needs about <strong>500 to 1,050 sq ft</strong> of drain field trench, depending on the soil. Under Nebraska's table that is 165 sq ft per bedroom in fast soil (5–10 minutes per inch) and up to <strong>350 sq ft per bedroom</strong> in slow soil (51–60 minutes per inch).</p>",
+  "calc": "dfsize",
+  "related": [
+   "drainfield",
+   "perc",
+   "size",
+   "install"
+  ],
+  "sources": [
+   {
+    "name": "University of Nebraska–Lincoln Water — Drainfield Size & Design",
+    "url": "https://water.unl.edu/article/wastewater/drainfield-size-design"
+   },
+   {
+    "name": "Fla. Admin. Code R. 62-6.008 — System size determinations (drain field loading rates)",
+    "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-62-6-008"
+   },
+   {
+    "name": "HomeGuide — Drain / Leach Field Replacement Cost",
+    "url": "https://homeguide.com/costs/drain-leach-field-replacement-cost"
+   },
+   {
+    "name": "U.S. EPA — How Your Septic System Works",
+    "url": "https://www.epa.gov/septic/how-your-septic-system-works"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How big is a drain field for a 3-bedroom house?",
+    "a": "Usually 500 to 1,050 sq ft of trench bottom. Fast sandy soil needs the least; slow clay loam the most. At 25 minutes per inch, Nebraska's table gives 750 sq ft."
+   },
+   {
+    "q": "How many feet of leach line do I need?",
+    "a": "Divide the trench area by the trench width. 750 sq ft in 3-ft-wide trenches is 250 linear feet; in 2-ft trenches, 375 feet."
+   },
+   {
+    "q": "Can I make a drain field smaller?",
+    "a": "Sometimes. Some states allow a smaller field with gravelless chambers or with pretreated effluent from an aerobic unit. Your designer and county decide."
+   },
+   {
+    "q": "What if my perc test is too slow?",
+    "a": "Soils slower than about 60 minutes per inch usually can't take a standard field. You may need a mound, drip or aerobic system designed by an engineer."
+   }
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "howitworks",
+  "type": "guide",
+  "slug": "how-does-a-septic-system-work",
+  "crumb": "How a septic system works",
+  "priority": "0.7",
+  "title": "How Does a Septic System Work? Diagram & Plain Answers",
+  "description": "How a septic system works, step by step: what happens in the tank, how the drain field and soil treat wastewater, and how to keep it working. With diagrams.",
+  "h1": "How does a septic system work?",
+  "og_title": "How a septic system works",
+  "og_lines": [
+   "Tank separates the solids",
+   "Drain field & soil treat the rest",
+   "Diagrams included"
+  ],
+  "card": "The tank, the drain field and the soil, explained with diagrams.",
+  "answer": "<p>Wastewater flows into a buried <strong>septic tank</strong>, where solids sink as sludge and grease floats as scum. The clearer liquid in the middle, called effluent, flows out to a <strong>drain field</strong> of trenches, and the <strong>soil</strong> filters and treats it before it reaches groundwater (EPA).</p>",
+  "related": [
+   "types",
+   "frequency",
+   "size",
+   "drainfield"
+  ],
+  "sources": [
+   {
+    "name": "U.S. EPA — How Your Septic System Works",
+    "url": "https://www.epa.gov/septic/how-your-septic-system-works"
+   },
+   {
+    "name": "U.S. EPA — How to Care for Your Septic System",
+    "url": "https://www.epa.gov/septic/how-care-your-septic-system"
+   },
+   {
+    "name": "U.S. EPA — Types of Septic Systems",
+    "url": "https://www.epa.gov/septic/types-septic-systems"
+   },
+   {
+    "name": "University of Nebraska–Lincoln Water — Septic Tank Design",
+    "url": "https://water.unl.edu/article/wastewater/septic-tank-design/"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Where does the waste go in a septic tank?",
+    "a": "Heavy solids settle to the bottom as sludge and are partly digested by bacteria; grease floats as scum. Both stay in the tank until it is pumped. Only the liquid goes to the drain field."
+   },
+   {
+    "q": "Does a septic tank need electricity?",
+    "a": "A conventional gravity system doesn't. Systems with pumps, mounds, drip lines or aerobic units do."
+   },
+   {
+    "q": "How long does a septic system last?",
+    "a": "With regular pumping and care, many systems last decades; drain fields are often the first part to fail."
+   }
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "types",
+  "type": "guide",
+  "slug": "septic-system-types",
+  "crumb": "Types of septic systems",
+  "priority": "0.7",
+  "title": "Types of Septic Systems: Comparison, Costs & Which You Need",
+  "description": "Compare the main types of septic systems: conventional, chamber, drip, sand filter, aerobic and mound. Where each works, what it costs and the upkeep.",
+  "h1": "Types of septic systems compared",
+  "og_title": "Types of septic systems",
+  "og_lines": [
+   "Conventional to aerobic & mound",
+   "Costs side by side",
+   "Which one your lot needs"
+  ],
+  "card": "Conventional, chamber, drip, sand filter, aerobic and mound compared.",
+  "answer": "<p>The most common type is a <strong>conventional</strong> system (tank plus gravel trenches), usually the cheapest at about <strong>$3,600 to $12,400</strong>. When soil is shallow, wet or too slow, sites need a <strong>chamber, drip, sand filter, aerobic or mound</strong> system, which typically cost <strong>$5,000 to $20,000</strong> and need more maintenance.</p>",
+  "related": [
+   "alt",
+   "install",
+   "howitworks",
+   "perc"
+  ],
+  "sources": [
+   {
+    "name": "U.S. EPA — Types of Septic Systems",
+    "url": "https://www.epa.gov/septic/types-septic-systems"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   },
+   {
+    "name": "HomeAdvisor — Septic System Installation Cost",
+    "url": "https://www.homeadvisor.com/cost/plumbing/install-a-septic-tank/"
+   },
+   {
+    "name": "Angi — Alternative Septic Systems",
+    "url": "https://www.angi.com/articles/alternative-septic-systems.htm"
+   },
+   {
+    "name": "HomeGuide — Engineered Septic System Cost",
+    "url": "https://homeguide.com/costs/engineered-septic-system-cost"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is the best type of septic system?",
+    "a": "The one your soil allows at the lowest lifetime cost. Where a conventional system fits, it is usually the cheapest to build and to own."
+   },
+   {
+    "q": "What is the cheapest septic system?",
+    "a": "A conventional gravity system with a gravel or chamber drain field, roughly $3,600 to $12,400 for a three-bedroom home."
+   },
+   {
+    "q": "Which septic systems need electricity?",
+    "a": "Aerobic units, drip systems, sand filters and mounds use pumps or blowers. Conventional gravity systems don't."
+   }
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "calculators",
+  "type": "hub",
+  "slug": "calculators",
+  "crumb": "Calculators",
+  "priority": "0.8",
+  "title": "Septic Calculators: Tank Size, Drain Field, Cost & Pumping",
+  "description": "All our free septic calculators in one place: tank size by state, drain field size, installation cost, pumping frequency and cost, inspection and perc test.",
+  "h1": "Septic system calculators",
+  "og_title": "Septic calculators",
+  "og_lines": [
+   "Tank & drain field size",
+   "Installation & pumping cost",
+   "Free, with sources"
+  ],
+  "card": "Every septic calculator on the site, in one place.",
+  "answer": "<p>Pick a calculator below. Size tools use real state rules; cost tools use national price surveys adjusted for your home, system and region, with the sources shown on each page.</p>",
+  "related": [],
+  "sources": [],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "states",
+  "type": "hub",
+  "slug": "states",
+  "crumb": "Septic rules by state",
+  "priority": "0.9",
+  "title": "Septic Tank Requirements by State (2026): Rules & Contacts",
+  "description": "Septic tank requirements by state: minimum tank sizes from the actual codes, who issues permits, and the state septic program contact for all 50 states.",
+  "h1": "Septic tank requirements by state",
+  "og_title": "Septic rules by state",
+  "og_lines": [
+   "Minimum tank sizes by state",
+   "Official rules, cited",
+   "Contacts for all 50 states"
+  ],
+  "card": "Minimum tank sizes and septic contacts for every state.",
+  "answer": "<p>Most states require about <strong>1,000 gallons</strong> for a three-bedroom home, but the rules range from 750 gallons in Texas (with water-saving fixtures) to 1,500 gallons in Ohio. County health departments issue permits almost everywhere; Michigan has no statewide septic code at all.</p>",
+  "related": [],
+  "sources": [
+   {
+    "name": "U.S. EPA — State Septic System Program Contacts",
+    "url": "https://www.epa.gov/septic/state-septic-system-program-contacts"
+   },
+   {
+    "name": "30 Tex. Admin. Code § 285.91 — Septic tank sizing tables",
+    "url": "https://www.law.cornell.edu/regulations/texas/30-Tex-Admin-Code-SS-285-91"
+   },
+   {
+    "name": "Ohio Admin. Code 3701-29-12 — Tanks",
+    "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-29-12"
+   },
+   {
+    "name": "15A NCAC 18E — Wastewater treatment and dispersal (North Carolina)",
+    "url": "https://ehs.dph.ncdhhs.gov/oswp/docs/15A-NCAC-18E.pdf"
+   },
+   {
+    "name": "10 NYCRR Appendix 75-A.6 — Septic tanks (New York)",
+    "url": "https://regs.health.ny.gov/node/45071"
+   },
+   {
+    "name": "Washington WAC 246-272A-0232 — Septic tank sizing",
+    "url": "https://app.leg.wa.gov/wac/default.aspx?cite=246-272A-0232"
+   },
+   {
+    "name": "Fla. Admin. Code R. 62-6.008 — System size determinations (drain field loading rates)",
+    "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-62-6-008"
+   }
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
  },
  {
   "key": "about",
@@ -743,7 +1079,10 @@
    "install",
    "pumping",
    "size"
-  ]
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "sources": []
  },
  {
   "key": "contact",
@@ -751,7 +1090,10 @@
   "slug": "contact",
   "h1": "Contact",
   "title": "Contact | Septic Owner Guide",
-  "description": "Contact Septic Owner Guide."
+  "description": "Contact Septic Owner Guide.",
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "sources": []
  },
  {
   "key": "privacy",
@@ -759,7 +1101,10 @@
   "slug": "privacy-policy",
   "h1": "Privacy policy",
   "title": "Privacy Policy | Septic Owner Guide",
-  "description": "Privacy policy for septicownerguide.com."
+  "description": "Privacy policy for septicownerguide.com.",
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "sources": []
  },
  {
   "key": "terms",
@@ -767,7 +1112,10 @@
   "slug": "terms",
   "h1": "Terms of use",
   "title": "Terms of Use | Septic Owner Guide",
-  "description": "Terms of use for septicownerguide.com."
+  "description": "Terms of use for septicownerguide.com.",
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "sources": []
  },
  {
   "key": "disclaimer",
@@ -775,6 +1123,1088 @@
   "slug": "disclaimer",
   "h1": "Disclaimer",
   "title": "Disclaimer | Septic Owner Guide",
-  "description": "Disclaimer for septicownerguide.com cost estimates and calculators."
+  "description": "Disclaimer for septicownerguide.com cost estimates and calculators.",
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "sources": []
+ },
+ {
+  "key": "st-north-carolina",
+  "type": "state",
+  "slug": "states/north-carolina",
+  "crumb": "North Carolina",
+  "priority": "0.7",
+  "title": "North Carolina Septic Tank Requirements & Costs (2026)",
+  "description": "North Carolina septic rules in plain English: minimum tank size by bedrooms under 15A NCAC 18E .0801, who issues permits, contacts and typical system costs.",
+  "h1": "North Carolina septic tank requirements and costs",
+  "og_title": "North Carolina septic rules",
+  "og_lines": [
+   "3-bedroom tank: 1,000 gallons",
+   "15A NCAC 18E .0801",
+   "Costs & official contacts"
+  ],
+  "card": "Minimum tank sizes, permits and costs in North Carolina.",
+  "state_code": "NC",
+  "region": "south",
+  "st": {
+   "code": "NC",
+   "name": "North Carolina",
+   "agency": "NC Department of Health and Human Services, On-Site Water Protection Branch",
+   "phone": "(919) 270-9665",
+   "rule": "15A NCAC 18E .0801",
+   "min3": "1,000 gallons",
+   "issued_by": "your county or district health department",
+   "answer": "North Carolina requires at least a <strong>1,000-gallon</strong> septic tank for homes with up to <strong>four bedrooms</strong> and <strong>1,250 gallons</strong> for five (15A NCAC 18E .0801). Larger homes are sized from the daily design flow. Your local health department issues the permits.",
+   "tank": [
+    [
+     "1–4",
+     "1,000 gal"
+    ],
+    [
+     "5",
+     "1,250 gal"
+    ],
+    [
+     "6 or more",
+     "Calculated from design flow (Table XV)"
+    ]
+   ],
+   "facts": [
+    {
+     "text": "The current rules, 15A NCAC Subchapter 18E, replaced the older 15A NCAC 18A .1900 rules. Septic tanks for homes with five bedrooms or fewer use Table XIV; bigger homes and businesses use the flow formulas in Table XV.",
+     "n": 1
+    },
+    {
+     "text": "Permits follow a sequence: an Improvement Permit (site approval), a Construction Authorization before work starts, and an Operation Permit once the system passes inspection.",
+     "n": 1
+    },
+    {
+     "text": "On-site systems matter here: the state's fiscal analysis of the rules notes that about half of North Carolina homes rely on soil-based on-site wastewater systems.",
+     "n": 2
+    }
+   ],
+   "region_label": "Southern",
+   "cost_lo": "$3,100",
+   "cost_hi": "$10,500"
+  },
+  "faqs": [
+   {
+    "q": "What size septic tank do I need in North Carolina?",
+    "a": "1,000 gallons for one to four bedrooms and 1,250 gallons for five bedrooms, under 15A NCAC 18E .0801. Six or more bedrooms are sized by design flow."
+   },
+   {
+    "q": "Who issues septic permits in North Carolina?",
+    "a": "Local (county or district) health departments, under rules set by the NC Department of Health and Human Services."
+   }
+  ],
+  "sources": [
+   {
+    "name": "15A NCAC 18E — Wastewater Treatment and Dispersal Systems (NC DHHS)",
+    "url": "https://ehs.dph.ncdhhs.gov/oswp/docs/15A-NCAC-18E.pdf"
+   },
+   {
+    "name": "NC OSBM — Fiscal note for 15A NCAC 18E",
+    "url": "https://osbm.nc.gov/media/2774/open"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   }
+  ],
+  "related": [
+   "size",
+   "install",
+   "dfsize",
+   "perc"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "st-florida",
+  "type": "state",
+  "slug": "states/florida",
+  "crumb": "Florida",
+  "priority": "0.7",
+  "title": "Florida Septic Tank Requirements & Costs (2026)",
+  "description": "Florida septic rules in plain English: minimum tank size by bedrooms under Fla. Admin. Code R. 62-6.008, who issues permits, contacts and typical system costs.",
+  "h1": "Florida septic tank requirements and costs",
+  "og_title": "Florida septic rules",
+  "og_lines": [
+   "3-bedroom tank: 900 gallons",
+   "Fla. Admin. Code R. 62-6.008",
+   "Costs & official contacts"
+  ],
+  "card": "Minimum tank sizes, permits and costs in Florida.",
+  "state_code": "FL",
+  "region": "south",
+  "st": {
+   "code": "FL",
+   "name": "Florida",
+   "agency": "Florida Department of Environmental Protection, Onsite Sewage Program",
+   "phone": "(850) 245-8402",
+   "rule": "Fla. Admin. Code R. 62-6.008",
+   "min3": "900 gallons",
+   "issued_by": "the Florida DEP Onsite Sewage Program (through local offices)",
+   "answer": "In Florida a typical <strong>three-bedroom</strong> home (up to 2,250 sq ft) needs at least a <strong>900-gallon</strong> septic tank, and a four-bedroom home <strong>1,050 gallons</strong>. Sizing uses both bedrooms and building area, tanks must have multiple chambers, and an outlet filter is required (Rule 62-6.008).",
+   "tank": [
+    [
+     "1 (≤750 sq ft)",
+     "900 gal"
+    ],
+    [
+     "2 (751–1,200 sq ft)",
+     "900 gal"
+    ],
+    [
+     "3 (1,201–2,250 sq ft)",
+     "900 gal"
+    ],
+    [
+     "4 (2,251–3,300 sq ft)",
+     "1,050 gal"
+    ],
+    [
+     "5",
+     "1,200 gal"
+    ]
+   ],
+   "facts": [
+    {
+     "text": "Florida sizes systems by estimated daily flow from both bedrooms and building area: 100, 200, 300 and 400 gallons a day for one to four bedrooms, plus 60 gallons for each extra bedroom or 750 sq ft. If bedrooms and floor area point to different rows, the larger flow applies.",
+     "n": 1
+    },
+    {
+     "text": "Tanks must be multi-chambered (or single tanks placed in series), and an approved outlet filter is required on every system.",
+     "n": 2
+    },
+    {
+     "text": "Drain field loading rates fall with tighter soils: about 0.80 gallons per sq ft per day in sand, 0.65 in loamy soils and 0.35 in clay loams, while soils slower than 30 minutes per inch are unsuitable for a standard system.",
+     "n": 1
+    }
+   ],
+   "region_label": "Southern",
+   "cost_lo": "$3,100",
+   "cost_hi": "$10,500"
+  },
+  "faqs": [
+   {
+    "q": "What size septic tank do I need in Florida?",
+    "a": "900 gallons for most homes up to three bedrooms and 2,250 sq ft, 1,050 gallons for a four-bedroom home up to 3,300 sq ft, and 1,200 gallons once the estimated flow passes 400 gallons a day."
+   },
+   {
+    "q": "Does Florida require an effluent filter?",
+    "a": "Yes. Rule 62-6.008 requires an approved outlet filter in the last tank or compartment before the drain field."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Fla. Admin. Code R. 62-6.008 — System size determinations",
+    "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-62-6-008"
+   },
+   {
+    "name": "Fla. Admin. Code R. 62-6.013 — Construction materials and standards for tanks",
+    "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-62-6-013"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   }
+  ],
+  "related": [
+   "size",
+   "install",
+   "dfsize",
+   "perc"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "st-pennsylvania",
+  "type": "state",
+  "slug": "states/pennsylvania",
+  "crumb": "Pennsylvania",
+  "priority": "0.7",
+  "title": "Pennsylvania Septic Tank Requirements & Costs (2026)",
+  "description": "Pennsylvania septic rules in plain English: minimum tank size by bedrooms under 25 Pa. Code § 73.31, who issues permits, contacts and typical system costs.",
+  "h1": "Pennsylvania septic tank requirements and costs",
+  "og_title": "Pennsylvania septic rules",
+  "og_lines": [
+   "3-bedroom tank: 900 gallons",
+   "25 Pa. Code § 73.31",
+   "Costs & official contacts"
+  ],
+  "card": "Minimum tank sizes, permits and costs in Pennsylvania.",
+  "state_code": "PA",
+  "region": "northeast",
+  "st": {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "agency": "Pennsylvania DEP, Bureau of Clean Water",
+   "phone": "(717) 772-5157",
+   "rule": "25 Pa. Code § 73.31",
+   "min3": "900 gallons",
+   "issued_by": "a local Sewage Enforcement Officer (SEO)",
+   "answer": "Pennsylvania's minimum septic tank is <strong>900 gallons</strong> for any installation (25 Pa. Code § 73.31). A single-family home is designed for at least <strong>400 gallons a day</strong>, plus 100 gallons for each bedroom over three, which pushes four-bedroom homes to about <strong>1,250 gallons</strong>.",
+   "tank": [
+    [
+     "1–3",
+     "900 gal"
+    ],
+    [
+     "4",
+     "1,250 gal"
+    ],
+    [
+     "5",
+     "1,400 gal"
+    ],
+    [
+     "6",
+     "1,550 gal"
+    ]
+   ],
+   "facts": [
+    {
+     "text": "The minimum liquid capacity for any septic tank is 900 gallons, and single-family homes are sized from a design flow of at least 400 gallons a day.",
+     "n": 1
+    },
+    {
+     "text": "Design flow rises by 100 gallons a day for every bedroom above three.",
+     "n": 2
+    }
+   ],
+   "region_label": "Northeastern",
+   "cost_lo": "$4,300",
+   "cost_hi": "$14,900"
+  },
+  "faqs": [
+   {
+    "q": "What is the minimum septic tank size in Pennsylvania?",
+    "a": "900 gallons for any installation, which covers a home with up to three bedrooms. Larger homes need bigger tanks because design flow rises by 100 gallons a day per extra bedroom."
+   },
+   {
+    "q": "Who approves septic systems in Pennsylvania?",
+    "a": "A Sewage Enforcement Officer working for your township or local agency, under DEP rules in 25 Pa. Code Chapter 73."
+   }
+  ],
+  "sources": [
+   {
+    "name": "25 Pa. Code § 73.31 — Standards for septic tanks",
+    "url": "https://www.law.cornell.edu/regulations/pennsylvania/25-Pa-Code-SS-73-31"
+   },
+   {
+    "name": "25 Pa. Code § 73.17 — Sewage flows",
+    "url": "https://www.law.cornell.edu/regulations/pennsylvania/25-Pa-Code-SS-73-17"
+   },
+   {
+    "name": "Penn State Extension — Septic Tank Pumping (tank size table)",
+    "url": "https://extension.psu.edu/septic-tank-pumping"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   }
+  ],
+  "related": [
+   "size",
+   "install",
+   "dfsize",
+   "perc"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "st-michigan",
+  "type": "state",
+  "slug": "states/michigan",
+  "crumb": "Michigan",
+  "priority": "0.7",
+  "title": "Michigan Septic Tank Requirements & Costs (2026)",
+  "description": "Michigan septic rules in plain English: minimum tank size by bedrooms, who issues permits, the state contact and typical system costs.",
+  "h1": "Michigan septic tank requirements and costs",
+  "og_title": "Michigan septic rules",
+  "og_lines": [
+   "3-bedroom tank: set by your local health department",
+   "county and district sanitary codes",
+   "Costs & official contacts"
+  ],
+  "card": "Minimum tank sizes, permits and costs in Michigan.",
+  "state_code": "MI",
+  "region": "midwest",
+  "st": {
+   "code": "MI",
+   "name": "Michigan",
+   "agency": "Michigan EGLE, Onsite Wastewater Management Unit",
+   "phone": "(906) 458-3812",
+   "rule": "county and district sanitary codes",
+   "min3": "set by your local health department",
+   "issued_by": "your county or district health department",
+   "answer": "Michigan is the <strong>only state without a statewide septic code</strong>. Tank sizes, setbacks and inspection rules come from county and district health department sanitary codes, so requirements differ across the state. A few counties also require an inspection when a home is sold.",
+   "tank": null,
+   "facts": [
+    {
+     "text": "Michigan remains the only U.S. state without a statewide sanitary code for septic systems; a 2026 Senate bill would direct EGLE to write one within three years, but similar bills have failed for decades.",
+     "n": 1
+    },
+    {
+     "text": "The state has roughly 1.4 million septic systems, many of them old, and local officials decide how to manage them.",
+     "n": 2
+    },
+    {
+     "text": "About a dozen counties run point-of-sale (time-of-sale) programs that require an inspection before a home changes hands.",
+     "n": 3
+    },
+    {
+     "text": "Outside those programs there is typically no statewide requirement to evaluate existing systems; they are usually only reviewed at permitting or during major additions.",
+     "n": 4
+    }
+   ],
+   "region_label": "Midwestern",
+   "cost_lo": "$3,600",
+   "cost_hi": "$12,400"
+  },
+  "faqs": [
+   {
+    "q": "What size septic tank do I need in Michigan?",
+    "a": "It depends on your county or district health department's sanitary code. Ask the local office before you buy a tank; our calculator shows the rule many other states use as a starting point."
+   },
+   {
+    "q": "Do I need a septic inspection to sell a house in Michigan?",
+    "a": "Only in counties with a time-of-sale or point-of-sale ordinance. Check with your county health department, and many buyers order one anyway."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Michigan Public — New bill hopes to end Michigan's status as only state without statewide septic code (Jan 2026)",
+    "url": "https://www.michiganpublic.org/environment-climate-change/2026-01-30/new-bill-hopes-to-end-michigans-status-as-only-state-without-statewide-septic-system-code"
+   },
+   {
+    "name": "Bridge Michigan — Septic inspections and the missing state code",
+    "url": "https://bridgemi.com/?p=3738"
+   },
+   {
+    "name": "Michigan Association of Counties — 2024 issue brief: statewide septic code",
+    "url": "https://micounties.org/wp-content/uploads/2024-Issue-Brief-Septic-Code.pdf"
+   },
+   {
+    "name": "MSU Extension — Time of sale septic inspections can protect water quality",
+    "url": "https://www.canr.msu.edu/news/got_water_time_of_sale_septic_inspections_can_protect_water_quality_part_1"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   }
+  ],
+  "related": [
+   "size",
+   "install",
+   "dfsize",
+   "perc"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "st-texas",
+  "type": "state",
+  "slug": "states/texas",
+  "crumb": "Texas",
+  "priority": "0.7",
+  "title": "Texas Septic Tank Requirements & Costs (2026)",
+  "description": "Texas septic rules in plain English: minimum tank size by bedrooms under 30 TAC § 285.91, who issues permits, contacts and typical system costs.",
+  "h1": "Texas septic tank requirements and costs",
+  "og_title": "Texas septic rules",
+  "og_lines": [
+   "3-bedroom tank: 750 gallons",
+   "30 TAC § 285.91",
+   "Costs & official contacts"
+  ],
+  "card": "Minimum tank sizes, permits and costs in Texas.",
+  "state_code": "TX",
+  "region": "south",
+  "st": {
+   "code": "TX",
+   "name": "Texas",
+   "agency": "Texas Commission on Environmental Quality (TCEQ)",
+   "phone": "(512) 239-6696",
+   "rule": "30 TAC § 285.91",
+   "min3": "750 gallons (1,000 without water-saving fixtures)",
+   "issued_by": "TCEQ or a local authorized agent (county, city or river authority)",
+   "answer": "Texas sizes septic tanks from the home's wastewater usage rate. A <strong>three-bedroom</strong> home under 2,500 sq ft is rated at <strong>240 gallons a day</strong> with water-saving fixtures, which calls for a <strong>750-gallon</strong> tank; without them it is 300 gallons a day and a <strong>1,000-gallon</strong> tank (30 TAC § 285.91).",
+   "tank": [
+    [
+     "1–2 (under 1,500 sq ft)",
+     "750 gal"
+    ],
+    [
+     "3 (under 2,500 sq ft)",
+     "750 gal (1,000 without water-saving fixtures)"
+    ],
+    [
+     "4 (under 3,500 sq ft)",
+     "1,000 gal"
+    ],
+    [
+     "5 or more",
+     "Calculated from usage rate (Table II)"
+    ]
+   ],
+   "facts": [
+    {
+     "text": "Table III assigns usage rates by bedrooms and living area: with water-saving devices 180, 240, 300, 360 and 420 gallons a day for one-or-two through six bedrooms (225 to 525 without), plus 60 more for each extra 1,500 sq ft above 5,500.",
+     "n": 1
+    },
+    {
+     "text": "Table II sets the tank: 750 gallons when usage is 250 gallons a day or less, and 1,000 gallons from 251 to 350 gallons a day.",
+     "n": 2
+    },
+    {
+     "text": "Tanks need a liquid depth of at least 30 inches, and in a two-compartment tank one half to two thirds of the volume must be in the first compartment.",
+     "n": 3
+    },
+    {
+     "text": "Texas rules include maintenance-contract and reporting requirements for aerobic and other advanced systems (Table XII).",
+     "n": 2
+    }
+   ],
+   "region_label": "Southern",
+   "cost_lo": "$3,100",
+   "cost_hi": "$10,500"
+  },
+  "faqs": [
+   {
+    "q": "What size septic tank do I need in Texas?",
+    "a": "Most homes up to three bedrooms and 2,500 sq ft need 750 gallons when fitted with water-saving fixtures, or 1,000 gallons without them. A four-bedroom home under 3,500 sq ft needs 1,000 gallons."
+   },
+   {
+    "q": "Who issues septic permits in Texas?",
+    "a": "TCEQ or its authorized agent for your area, which is often the county, a city or a river authority."
+   }
+  ],
+  "sources": [
+   {
+    "name": "30 TAC § 285.91(3) — Table III, wastewater usage rate (Texas Register)",
+    "url": "https://texreg.sos.state.tx.us/fids/200804579-4.html"
+   },
+   {
+    "name": "30 Tex. Admin. Code § 285.91 — Tables (septic tank sizing, maintenance contracts)",
+    "url": "https://www.law.cornell.edu/regulations/texas/30-Tex-Admin-Code-SS-285-91"
+   },
+   {
+    "name": "30 Tex. Admin. Code § 285.32 — Criteria for sewage treatment systems",
+    "url": "https://law.cornell.edu/regulations/texas/30-Tex-Admin-Code-SS-285-32"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   }
+  ],
+  "related": [
+   "size",
+   "install",
+   "dfsize",
+   "perc"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "st-georgia",
+  "type": "state",
+  "slug": "states/georgia",
+  "crumb": "Georgia",
+  "priority": "0.7",
+  "title": "Georgia Septic Tank Requirements & Costs (2026)",
+  "description": "Georgia septic rules in plain English: minimum tank size by bedrooms, who issues permits, the state contact and typical system costs.",
+  "h1": "Georgia septic tank requirements and costs",
+  "og_title": "Georgia septic rules",
+  "og_lines": [
+   "3-bedroom tank: 1,000 gallons",
+   "Georgia DPH on-site sewage rules (",
+   "Costs & official contacts"
+  ],
+  "card": "Minimum tank sizes, permits and costs in Georgia.",
+  "state_code": "GA",
+  "region": "south",
+  "st": {
+   "code": "GA",
+   "name": "Georgia",
+   "agency": "Georgia Department of Public Health, Environmental Health (Land Use Program)",
+   "phone": "(404) 657-6534",
+   "rule": "Georgia DPH on-site sewage rules (Chapter 511-3-1) and manual",
+   "min3": "1,000 gallons",
+   "issued_by": "your county environmental health office",
+   "answer": "Georgia requires a <strong>1,000-gallon</strong> minimum septic tank for homes with <strong>one to four bedrooms</strong>, plus <strong>250 gallons</strong> for each additional bedroom (Georgia DPH manual).",
+   "tank": [
+    [
+     "1–4",
+     "1,000 gal"
+    ],
+    [
+     "5",
+     "1,250 gal"
+    ],
+    [
+     "6",
+     "1,500 gal"
+    ]
+   ],
+   "facts": [
+    {
+     "text": "The Department of Public Health manual sets a 1,000-gallon minimum for one to four bedrooms and adds 250 gallons for each bedroom beyond four.",
+     "n": 1
+    },
+    {
+     "text": "Permits, site evaluations and inspections are handled by county environmental health offices under DPH rules.",
+     "n": 1
+    }
+   ],
+   "region_label": "Southern",
+   "cost_lo": "$3,100",
+   "cost_hi": "$10,500"
+  },
+  "faqs": [
+   {
+    "q": "What size septic tank do I need in Georgia?",
+    "a": "1,000 gallons for up to four bedrooms, then 250 gallons more per extra bedroom: 1,250 for five and 1,500 for six."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Georgia DPH — Manual for On-site Sewage Management Systems",
+    "url": "https://dph.georgia.gov/environmental-health/onsite-sewage-management"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   }
+  ],
+  "related": [
+   "size",
+   "install",
+   "dfsize",
+   "perc"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "st-new-york",
+  "type": "state",
+  "slug": "states/new-york",
+  "crumb": "New York",
+  "priority": "0.7",
+  "title": "New York Septic Tank Requirements & Costs (2026)",
+  "description": "New York septic rules in plain English: minimum tank size by bedrooms under 10 NYCRR Appendix 75-A, who issues permits, contacts and typical system costs.",
+  "h1": "New York septic tank requirements and costs",
+  "og_title": "New York septic rules",
+  "og_lines": [
+   "3-bedroom tank: 1,000 gallons",
+   "10 NYCRR Appendix 75-A",
+   "Costs & official contacts"
+  ],
+  "card": "Minimum tank sizes, permits and costs in New York.",
+  "state_code": "NY",
+  "region": "northeast",
+  "st": {
+   "code": "NY",
+   "name": "New York",
+   "agency": "New York State Department of Health, Bureau of Water Supply Protection",
+   "phone": "(518) 402-7650",
+   "rule": "10 NYCRR Appendix 75-A",
+   "min3": "1,000 gallons",
+   "issued_by": "your county or local health department",
+   "answer": "New York requires at least a <strong>1,000-gallon</strong> septic tank for one to three bedrooms, <strong>1,250</strong> for four, <strong>1,500</strong> for five and <strong>1,750</strong> for six (10 NYCRR Appendix 75-A). A garbage grinder or an expansion attic each counts as an extra bedroom.",
+   "tank": [
+    [
+     "1–3",
+     "1,000 gal (27 sq ft surface)"
+    ],
+    [
+     "4",
+     "1,250 gal (34 sq ft)"
+    ],
+    [
+     "5",
+     "1,500 gal (40 sq ft)"
+    ],
+    [
+     "6",
+     "1,750 gal (47 sq ft)"
+    ],
+    [
+     "Each bedroom over 6",
+     "+250 gal and +7 sq ft"
+    ]
+   ],
+   "facts": [
+    {
+     "text": "Tank capacity is based on bedrooms, and both an expansion attic and a garbage grinder count as one additional bedroom.",
+     "n": 1
+    },
+    {
+     "text": "Beyond six bedrooms, add 250 gallons and seven square feet of liquid surface area per bedroom.",
+     "n": 1
+    },
+    {
+     "text": "Minimum separation distances include 50 feet from a well to the septic tank and 100 feet from a well to the absorption area; county codes and watershed rules can be stricter.",
+     "n": 2
+    }
+   ],
+   "region_label": "Northeastern",
+   "cost_lo": "$4,300",
+   "cost_hi": "$14,900"
+  },
+  "faqs": [
+   {
+    "q": "What size septic tank do I need in New York?",
+    "a": "1,000 gallons for up to three bedrooms, 1,250 for four, 1,500 for five and 1,750 for six. Add one bedroom if you have a garbage grinder."
+   },
+   {
+    "q": "Does a garbage disposal change septic tank size in New York?",
+    "a": "Yes. Appendix 75-A treats a garbage grinder as one additional bedroom when sizing the tank."
+   }
+  ],
+  "sources": [
+   {
+    "name": "10 NYCRR Appendix 75-A.6 — Septic tanks (NYS Department of Health)",
+    "url": "https://regs.health.ny.gov/node/45071"
+   },
+   {
+    "name": "Cornell Cooperative Extension — Building or remodeling a home with a septic system (Table 3 summary)",
+    "url": "https://www.css.cornell.edu/cwmi/waterquality/septic/CCEWQ-YourSepticSystem-BuildingRemodeling.pdf"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   }
+  ],
+  "related": [
+   "size",
+   "install",
+   "dfsize",
+   "perc"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "st-ohio",
+  "type": "state",
+  "slug": "states/ohio",
+  "crumb": "Ohio",
+  "priority": "0.7",
+  "title": "Ohio Septic Tank Requirements & Costs (2026)",
+  "description": "Ohio septic rules in plain English: minimum tank size by bedrooms under Ohio Admin. Code 3701-29-12, who issues permits, contacts and typical system costs.",
+  "h1": "Ohio septic tank requirements and costs",
+  "og_title": "Ohio septic rules",
+  "og_lines": [
+   "3-bedroom tank: 1,500 gallons",
+   "Ohio Admin. Code 3701-29-12",
+   "Costs & official contacts"
+  ],
+  "card": "Minimum tank sizes, permits and costs in Ohio.",
+  "state_code": "OH",
+  "region": "midwest",
+  "st": {
+   "code": "OH",
+   "name": "Ohio",
+   "agency": "Ohio Department of Health, Bureau of Environmental Health",
+   "phone": "(614) 644-0258",
+   "rule": "Ohio Admin. Code 3701-29-12",
+   "min3": "1,500 gallons",
+   "issued_by": "your local board of health",
+   "answer": "Ohio has some of the largest minimum tanks in the country: <strong>1,000 gallons</strong> for one or two bedrooms, <strong>1,500 gallons</strong> for three and <strong>2,000 gallons</strong> for four or five, with two tanks or compartments required from three bedrooms up (OAC 3701-29-12).",
+   "tank": [
+    [
+     "1–2",
+     "1,000 gal"
+    ],
+    [
+     "3",
+     "1,500 gal (two compartments)"
+    ],
+    [
+     "4–5",
+     "2,000 gal (two compartments)"
+    ],
+    [
+     "6 or more",
+     "2,500 gal plus 250 gal per bedroom, per the rule"
+    ]
+   ],
+   "facts": [
+    {
+     "text": "Minimum liquid capacities are 1,000 gallons for one to two bedrooms, 1,500 for three, 2,000 for four to five and 2,500 plus additional capacity for six or more.",
+     "n": 1
+    },
+    {
+     "text": "Homes with three or more bedrooms need the capacity split between two tanks or two compartments.",
+     "n": 1
+    }
+   ],
+   "region_label": "Midwestern",
+   "cost_lo": "$3,600",
+   "cost_hi": "$12,400"
+  },
+  "faqs": [
+   {
+    "q": "What size septic tank do I need in Ohio?",
+    "a": "1,500 gallons for a three-bedroom home and 2,000 gallons for four or five bedrooms. One- and two-bedroom homes need 1,000 gallons."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Ohio Admin. Code 3701-29-12 — Tanks, pumps and controls",
+    "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-29-12"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   }
+  ],
+  "related": [
+   "size",
+   "install",
+   "dfsize",
+   "perc"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "st-virginia",
+  "type": "state",
+  "slug": "states/virginia",
+  "crumb": "Virginia",
+  "priority": "0.7",
+  "title": "Virginia Septic Tank Requirements & Costs (2026)",
+  "description": "Virginia septic rules in plain English: minimum tank size by bedrooms under 12VAC5-610-815, who issues permits, contacts and typical system costs.",
+  "h1": "Virginia septic tank requirements and costs",
+  "og_title": "Virginia septic rules",
+  "og_lines": [
+   "3-bedroom tank: 900 gallons",
+   "12VAC5-610-815",
+   "Costs & official contacts"
+  ],
+  "card": "Minimum tank sizes, permits and costs in Virginia.",
+  "state_code": "VA",
+  "region": "south",
+  "st": {
+   "code": "VA",
+   "name": "Virginia",
+   "agency": "Virginia Department of Health, Division of Water and Wastewater Services",
+   "phone": "(804) 785-2135",
+   "rule": "12VAC5-610-815",
+   "min3": "900 gallons",
+   "issued_by": "your local health department (VDH)",
+   "answer": "Virginia's table calls for a <strong>750-gallon</strong> tank for one or two bedrooms, <strong>900 gallons</strong> for three, <strong>1,200</strong> for four and <strong>1,500</strong> for five, and no tank may be smaller than 750 gallons (12VAC5-610-815).",
+   "tank": [
+    [
+     "1–2",
+     "750 gal"
+    ],
+    [
+     "3",
+     "900 gal"
+    ],
+    [
+     "4",
+     "1,200 gal"
+    ],
+    [
+     "5",
+     "1,500 gal"
+    ]
+   ],
+   "facts": [
+    {
+     "text": "Tanks must provide at least 48 hours of detention based on daily design flow, and no septic tank may be smaller than 750 gallons.",
+     "n": 1
+    },
+    {
+     "text": "Table 5.2 lists approximate volumes by bedroom count, from 750 gallons for one or two bedrooms to 1,500 gallons for five.",
+     "n": 1
+    }
+   ],
+   "region_label": "Southern",
+   "cost_lo": "$3,100",
+   "cost_hi": "$10,500"
+  },
+  "faqs": [
+   {
+    "q": "What size septic tank do I need in Virginia?",
+    "a": "900 gallons for a three-bedroom home and 1,200 gallons for four bedrooms under 12VAC5-610-815."
+   }
+  ],
+  "sources": [
+   {
+    "name": "12VAC5-610-815 — Septic tank design (Virginia)",
+    "url": "https://law.lis.virginia.gov/admincode/title12/agency5/chapter610/section815/"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   }
+  ],
+  "related": [
+   "size",
+   "install",
+   "dfsize",
+   "perc"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "st-tennessee",
+  "type": "state",
+  "slug": "states/tennessee",
+  "crumb": "Tennessee",
+  "priority": "0.7",
+  "title": "Tennessee Septic Tank Requirements & Costs (2026)",
+  "description": "Tennessee septic rules in plain English: minimum tank size by bedrooms, who issues permits, the state contact and typical system costs.",
+  "h1": "Tennessee septic tank requirements and costs",
+  "og_title": "Tennessee septic rules",
+  "og_lines": [
+   "3-bedroom tank: 900 gallons",
+   "Tenn. Comp. R. & Regs. 0400-48-01-",
+   "Costs & official contacts"
+  ],
+  "card": "Minimum tank sizes, permits and costs in Tennessee.",
+  "state_code": "TN",
+  "region": "south",
+  "st": {
+   "code": "TN",
+   "name": "Tennessee",
+   "agency": "Tennessee Department of Environment and Conservation",
+   "phone": "(615) 898-6504",
+   "rule": "Tenn. Comp. R. & Regs. 0400-48-01-.08",
+   "min3": "900 gallons",
+   "issued_by": "the Tennessee Department of Environment and Conservation (TDEC)",
+   "answer": "Tennessee requires a <strong>750-gallon</strong> septic tank for up to two bedrooms, <strong>900 gallons</strong> for three and <strong>1,000 gallons</strong> for four (Rule 0400-48-01-.08). Larger flows are sized at 1.5 days of sewage flow.",
+   "tank": [
+    [
+     "1–2",
+     "750 gal"
+    ],
+    [
+     "3",
+     "900 gal"
+    ],
+    [
+     "4",
+     "1,000 gal"
+    ],
+    [
+     "5 or more",
+     "1.5 days of design flow"
+    ]
+   ],
+   "facts": [
+    {
+     "text": "Residential tanks are 750 gallons for two bedrooms or fewer, 900 gallons for three and 1,000 gallons for four.",
+     "n": 1
+    },
+    {
+     "text": "For flows between 500 and 1,500 gallons a day, the tank must hold at least one and a half days of sewage flow.",
+     "n": 1
+    }
+   ],
+   "region_label": "Southern",
+   "cost_lo": "$3,100",
+   "cost_hi": "$10,500"
+  },
+  "faqs": [
+   {
+    "q": "What size septic tank do I need in Tennessee?",
+    "a": "900 gallons for a three-bedroom home and 1,000 gallons for four bedrooms."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Tenn. Comp. R. & Regs. 0400-48-01-.08 — Septic tank capacity",
+    "url": "https://regulations.justia.com/states/tennessee/title-0400/subtitle-0400-48/chapter-0400-48-01/section-0400-48-01-08"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   }
+  ],
+  "related": [
+   "size",
+   "install",
+   "dfsize",
+   "perc"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "st-south-carolina",
+  "type": "state",
+  "slug": "states/south-carolina",
+  "crumb": "South Carolina",
+  "priority": "0.7",
+  "title": "South Carolina Septic Tank Requirements & Costs (2026)",
+  "description": "South Carolina septic rules in plain English: minimum tank size by bedrooms, who issues permits, the state contact and typical system costs.",
+  "h1": "South Carolina septic tank requirements and costs",
+  "og_title": "South Carolina septic rules",
+  "og_lines": [
+   "3-bedroom tank: 1,000 gallons",
+   "S.C. Code Regs. 61-56.201",
+   "Costs & official contacts"
+  ],
+  "card": "Minimum tank sizes, permits and costs in South Carolina.",
+  "state_code": "SC",
+  "region": "south",
+  "st": {
+   "code": "SC",
+   "name": "South Carolina",
+   "agency": "South Carolina Department of Environmental Services",
+   "phone": "(803) 896-4134",
+   "rule": "S.C. Code Regs. 61-56.201",
+   "min3": "1,000 gallons",
+   "issued_by": "the SC Department of Environmental Services",
+   "answer": "South Carolina does not allow any septic tank smaller than <strong>1,000 gallons</strong>, which covers homes with up to <strong>four bedrooms</strong>; add <strong>250 gallons</strong> for each bedroom over four (R.61-56.201).",
+   "tank": [
+    [
+     "1–4",
+     "1,000 gal"
+    ],
+    [
+     "5",
+     "1,250 gal"
+    ],
+    [
+     "6",
+     "1,500 gal"
+    ]
+   ],
+   "facts": [
+    {
+     "text": "No septic tank may have a net liquid capacity under 1,000 gallons; that size serves homes of four bedrooms or fewer, with 250 gallons more per extra bedroom.",
+     "n": 1
+    },
+    {
+     "text": "For drain field design, the state multiplies 120 gallons of wastewater a day by the number of bedrooms, so a typical three-bedroom home is designed for about 360 gallons a day.",
+     "n": 2
+    }
+   ],
+   "region_label": "Southern",
+   "cost_lo": "$3,100",
+   "cost_hi": "$10,500"
+  },
+  "faqs": [
+   {
+    "q": "What size septic tank do I need in South Carolina?",
+    "a": "1,000 gallons for one to four bedrooms; 1,250 for five and 1,500 for six."
+   }
+  ],
+  "sources": [
+   {
+    "name": "S.C. Code Regs. 61-56.201 — Primary treatment (septic tanks)",
+    "url": "https://www.law.cornell.edu/regulations/south-carolina/R-61-56.201"
+   },
+   {
+    "name": "SC Department of Environmental Services — Septic site inspections",
+    "url": "https://www.des.sc.gov/permits-regulations/septic-tanks/homeowner-resources/site-inspections"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   }
+  ],
+  "related": [
+   "size",
+   "install",
+   "dfsize",
+   "perc"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+ },
+ {
+  "key": "st-washington",
+  "type": "state",
+  "slug": "states/washington",
+  "crumb": "Washington",
+  "priority": "0.7",
+  "title": "Washington Septic Tank Requirements & Costs (2026)",
+  "description": "Washington septic rules in plain English: minimum tank size by bedrooms under WAC 246-272A-0232, who issues permits, contacts and typical system costs.",
+  "h1": "Washington septic tank requirements and costs",
+  "og_title": "Washington septic rules",
+  "og_lines": [
+   "3-bedroom tank: 1,000 gallons",
+   "WAC 246-272A-0232",
+   "Costs & official contacts"
+  ],
+  "card": "Minimum tank sizes, permits and costs in Washington.",
+  "state_code": "WA",
+  "region": "west",
+  "st": {
+   "code": "WA",
+   "name": "Washington",
+   "agency": "Washington State Department of Health",
+   "phone": "(360) 236-3346",
+   "rule": "WAC 246-272A-0232",
+   "min3": "1,000 gallons",
+   "issued_by": "your local health jurisdiction",
+   "answer": "Washington requires at least a <strong>1,000-gallon</strong> septic tank for homes with up to <strong>four bedrooms</strong>, plus <strong>250 gallons</strong> per additional bedroom. The rule took effect April 1, 2025; before that, three-bedroom homes could use 900 gallons (WAC 246-272A-0232).",
+   "tank": [
+    [
+     "1–4",
+     "1,000 gal"
+    ],
+    [
+     "5",
+     "1,250 gal"
+    ],
+    [
+     "6",
+     "1,500 gal"
+    ]
+   ],
+   "facts": [
+    {
+     "text": "Since April 1, 2025, Table VII requires 1,000 gallons for four bedrooms or fewer and 250 more for each additional bedroom.",
+     "n": 1
+    },
+    {
+     "text": "The previous version allowed 900 gallons for three bedrooms or fewer, so older permits and online tables may show the outdated figure.",
+     "n": 1
+    }
+   ],
+   "region_label": "Western",
+   "cost_lo": "$4,000",
+   "cost_hi": "$13,600"
+  },
+  "faqs": [
+   {
+    "q": "What size septic tank do I need in Washington State?",
+    "a": "1,000 gallons for up to four bedrooms under the rule in effect since April 1, 2025, and 250 gallons more for each extra bedroom."
+   }
+  ],
+  "sources": [
+   {
+    "name": "WAC 246-272A-0232 — Septic tank sizing (Washington)",
+    "url": "https://lawfilesext.leg.wa.gov/Law/WAC/WAC%20246%20%20TITLE/WAC%20246%20-272A%20CHAPTER/WAC%20246%20-272A-0232.htm"
+   },
+   {
+    "name": "Angi — How Much Does a Septic System Cost?",
+    "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   }
+  ],
+  "related": [
+   "size",
+   "install",
+   "dfsize",
+   "perc"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
  }
 ]

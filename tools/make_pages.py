@@ -41,10 +41,26 @@ S = {
  "sd": {"name": "South Dakota ARSD 74:53:01:25 — Minimum capacities for septic tanks", "url": "https://sdlegislature.gov/Rules/Administrative/74:53:01:25"},
  "ga": {"name": "Georgia DPH — On-site Sewage Manual (septic tank capacity)", "url": "https://dph.georgia.gov/environmental-health/onsite-sewage-management"},
  "osu_life": {"name": "Ohio State University Extension — AEX-740 (system life and maintenance)", "url": "https://ohioline.osu.edu/factsheet/aex-740-0"},
+ "epa_contacts": {"name": "U.S. EPA — State Septic System Program Contacts", "url": "https://www.epa.gov/septic/state-septic-system-program-contacts"},
+ "epa_works": {"name": "U.S. EPA — How Your Septic System Works", "url": "https://www.epa.gov/septic/how-your-septic-system-works"},
+ "epa_types": {"name": "U.S. EPA — Types of Septic Systems", "url": "https://www.epa.gov/septic/types-septic-systems"},
+ "unl_df": {"name": "University of Nebraska–Lincoln Water — Drainfield Size & Design", "url": "https://water.unl.edu/article/wastewater/drainfield-size-design"},
+ "fl_008": {"name": "Fla. Admin. Code R. 62-6.008 — System size determinations (drain field loading rates)", "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-62-6-008"},
+ "az": {"name": "Ariz. Admin. Code R18-9-A314 — Septic tank design", "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R18-9-A314"},
+ "ca": {"name": "California Plumbing Code, Appendix H — Table H 201.1(1) capacity of septic tanks", "url": "https://gocodebook.com/library/us/ca/ca-plumbing-code/e/2022/appendix-h-private-sewage-disposal-systems"},
+ "co": {"name": "Colorado Regulation 43, 5 CCR 1002-43.9 — Table 9-1", "url": "https://regulations.justia.com/states/colorado/1000/1002/rule-5-ccr-1002-43/section-5-ccr-1002-43-9"},
+ "il": {"name": "77 Ill. Adm. Code 905, Illustration F — Minimum septic tank volumes", "url": "https://www.ilga.gov/commission/jcar/admincode/077/07700905zz9996afR.html"},
+ "md": {"name": "COMAR 26.04.02.05 — Septic tank capacity (Maryland)", "url": "https://dsd.maryland.gov/regulations/Pages/26.04.02.05.aspx"},
+ "ny": {"name": "10 NYCRR Appendix 75-A.6 — Septic tanks (New York)", "url": "https://regs.health.ny.gov/node/45071"},
+ "nc": {"name": "15A NCAC 18E — Wastewater treatment and dispersal (North Carolina)", "url": "https://ehs.dph.ncdhhs.gov/oswp/docs/15A-NCAC-18E.pdf"},
+ "oh": {"name": "Ohio Admin. Code 3701-29-12 — Tanks", "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701-29-12"},
+ "sc": {"name": "S.C. Code Regs. 61-56.201 — Septic tanks", "url": "https://www.law.cornell.edu/regulations/south-carolina/R-61-56.201"},
+ "tx": {"name": "30 Tex. Admin. Code § 285.91 — Septic tank sizing tables", "url": "https://www.law.cornell.edu/regulations/texas/30-Tex-Admin-Code-SS-285-91"},
+ "va": {"name": "12VAC5-610-815 — Septic tank design (Virginia)", "url": "https://law.lis.virginia.gov/admincode/title12/agency5/chapter610/section815/"},
 }
 def src(*k): return [S[x] for x in k]
 P = [
- dict(key="home", type="guide", slug="", priority="1.0",
+ dict(key="home", type="home", slug="", priority="1.0",
   title="Septic System Costs, Sizing & Maintenance Guide (2026)",
   description="Free septic cost calculators and guides: installation, pumping, inspection, drain field and tank size, with sourced 2026 price ranges for US homeowners.",
   h1="Septic system costs, sizing and maintenance", og_title="Septic costs, made clear",
@@ -84,7 +100,7 @@ P = [
    {"q": "How often should I pump my septic tank?", "a": "The EPA says household tanks are typically pumped every three to five years. Larger households or smaller tanks need it more often; use our pumping frequency calculator."},
    {"q": "Is septic pumping the same as cleaning?", "a": "Not quite. Pumping removes liquid, scum and most sludge. Cleaning usually means a more thorough job that breaks up and removes hardened sludge, and it costs more."},
    {"q": "Why is my septic pumping quote higher than average?", "a": "Common reasons are a buried lid that must be dug up, a large or two-compartment tank, a long drive from the disposal site, an emergency call-out, or a tank that hasn't been pumped in many years."}]),
- dict(key="frequency", type="guide", slug="how-often-to-pump-septic-tank", crumb="How often to pump", priority="0.8",
+ dict(key="frequency", type="guide", slug="how-often-to-pump-septic-tank", crumb="How often to pump", priority="0.8", section=["Calculators", "/calculators/"],
   title="How Often to Pump a Septic Tank: Calculator & Table",
   description="How often should you pump your septic tank? Use our calculator and the extension-service table by tank size and household size, plus EPA guidance.",
   h1="How often should you pump a septic tank?", og_title="How often to pump a septic tank",
@@ -98,17 +114,17 @@ P = [
    {"q": "Can you pump a septic tank too often?", "a": "Pumping more often than needed doesn't harm the system, but it costs money. Measuring the sludge layer at each inspection tells you whether you can safely stretch the interval."},
    {"q": "What happens if you never pump your septic tank?", "a": "Sludge builds up until solids flow out into the drain field and clog the soil. That usually means backups and a drain field replacement that can cost $3,000 to $15,000 or more."},
    {"q": "Does a garbage disposal mean more pumping?", "a": "Yes. The standard tables assume no disposal. Food waste adds solids, so pump sooner and have the sludge level checked."}]),
- dict(key="size", type="guide", slug="septic-tank-size-calculator", crumb="Septic tank size calculator", priority="0.8",
+ dict(key="size", type="guide", slug="septic-tank-size-calculator", crumb="Septic tank size calculator", priority="0.8", section=["Calculators", "/calculators/"],
   title="Septic Tank Size Calculator: Size by Bedrooms & State",
-  description="What size septic tank do you need? Calculate the minimum by bedrooms using real state codes (GA, MN, MS, NE, NV, NH, PA, SD, TN, WA) and common rules.",
+  description="What size septic tank do you need? Calculate the minimum by bedrooms with the actual rules of 22 state codes, from Arizona to Washington, plus the common rule.",
   h1="Septic tank size calculator", og_title="Septic tank size calculator",
   og_lines=["1,000 gal for up to 3 bedrooms", "+250 gal per extra bedroom", "State rules included"],
   card="Minimum tank size by bedrooms, with real state rules.",
-  answer="<p>Most codes require a <strong>1,000-gallon</strong> septic tank for a home with up to <strong>three bedrooms</strong>, plus about <strong>250 gallons</strong> for each extra bedroom. Some states differ: New Hampshire starts at 1,250 gallons, while Tennessee and Washington allow 900 gallons for three bedrooms.</p>",
+  answer="<p>Most codes require a <strong>1,000-gallon</strong> septic tank for a home with up to <strong>three bedrooms</strong>, plus about <strong>250 gallons</strong> for each extra bedroom. Some states differ: New Hampshire starts at 1,250 gallons, while Tennessee allows 900 gallons for three bedrooms.</p>",
   calc="size", related=["install", "frequency", "pumping", "replacement"],
-  sources=src("unl", "psu_pump", "wa", "tn", "nv", "mn", "nh", "ms", "sd", "ga", "angi_sys"),
+  sources=src("unl", "psu_pump", "wa", "tn", "nv", "mn", "nh", "ms", "sd", "ga", "az", "ca", "co", "fl_008", "il", "md", "ny", "nc", "oh", "sc", "tx", "va", "angi_sys"),
   faqs=[
-   {"q": "What size septic tank do I need for a 3-bedroom house?", "a": "Usually 1,000 gallons. A few states allow 900 gallons (Tennessee, Washington, Pennsylvania's table) and New Hampshire requires 1,250 gallons."},
+   {"q": "What size septic tank do I need for a 3-bedroom house?", "a": "Usually 1,000 gallons. A few states allow 900 gallons (Tennessee, Virginia, Pennsylvania's table) and New Hampshire requires 1,250 gallons."},
    {"q": "What size septic tank for a 4-bedroom house?", "a": "Commonly 1,250 gallons, though codes range from 1,000 gallons (Tennessee, Washington, Georgia) to 1,500 gallons (Minnesota)."},
    {"q": "Is septic tank size based on bathrooms or people?", "a": "Neither. Codes use bedrooms, because bedrooms indicate how many people a house can hold over its lifetime."},
    {"q": "Is a bigger septic tank better?", "a": "Within reason, yes. A larger tank gives more settling time and longer between pump-outs, and the extra cost is usually small compared with the whole system."}]),
@@ -182,6 +198,63 @@ P = [
    {"q": "How long do mound septic systems last?", "a": "Angi reports 20 to 40 years with good maintenance, including regular tank pumping and pump checks."},
    {"q": "Do aerobic systems need a maintenance contract?", "a": "Many states require one, and the EPA says systems with mechanical parts generally need inspection once a year."},
    {"q": "Is a mound or aerobic system cheaper to run?", "a": "Mounds usually cost less to run because the dosing pump runs intermittently, while an aerator runs continuously and needs annual service. Installation cost depends on your site."}]),
+
+ dict(key="dfsize", type="guide", slug="drain-field-size-calculator", crumb="Drain field size calculator", priority="0.8", section=["Calculators", "/calculators/"],
+  title="Drain Field Size Calculator: Leach Field Size by Perc Rate",
+  description="How big a drain field do you need? Calculate leach field square footage and trench length from bedrooms and perc rate, with the state table behind it.",
+  h1="Drain field size calculator", og_title="Drain field size calculator",
+  og_lines=["Sq ft by bedrooms & perc rate", "Trench length in feet", "State loading tables"],
+  card="Leach field square footage from bedrooms and soil perc rate.",
+  answer="<p>A three-bedroom home typically needs about <strong>500 to 1,050 sq ft</strong> of drain field trench, depending on the soil. Under Nebraska's table that is 165 sq ft per bedroom in fast soil (5–10 minutes per inch) and up to <strong>350 sq ft per bedroom</strong> in slow soil (51–60 minutes per inch).</p>",
+  calc="dfsize", related=["drainfield", "perc", "size", "install"],
+  sources=src("unl_df", "fl_008", "hg_drain", "epa_works"),
+  faqs=[
+   {"q": "How big is a drain field for a 3-bedroom house?", "a": "Usually 500 to 1,050 sq ft of trench bottom. Fast sandy soil needs the least; slow clay loam the most. At 25 minutes per inch, Nebraska's table gives 750 sq ft."},
+   {"q": "How many feet of leach line do I need?", "a": "Divide the trench area by the trench width. 750 sq ft in 3-ft-wide trenches is 250 linear feet; in 2-ft trenches, 375 feet."},
+   {"q": "Can I make a drain field smaller?", "a": "Sometimes. Some states allow a smaller field with gravelless chambers or with pretreated effluent from an aerobic unit. Your designer and county decide."},
+   {"q": "What if my perc test is too slow?", "a": "Soils slower than about 60 minutes per inch usually can't take a standard field. You may need a mound, drip or aerobic system designed by an engineer."}]),
+ dict(key="howitworks", type="guide", slug="how-does-a-septic-system-work", crumb="How a septic system works", priority="0.7",
+  title="How Does a Septic System Work? Diagram & Plain Answers",
+  description="How a septic system works, step by step: what happens in the tank, how the drain field and soil treat wastewater, and how to keep it working. With diagrams.",
+  h1="How does a septic system work?", og_title="How a septic system works",
+  og_lines=["Tank separates the solids", "Drain field & soil treat the rest", "Diagrams included"],
+  card="The tank, the drain field and the soil, explained with diagrams.",
+  answer="<p>Wastewater flows into a buried <strong>septic tank</strong>, where solids sink as sludge and grease floats as scum. The clearer liquid in the middle, called effluent, flows out to a <strong>drain field</strong> of trenches, and the <strong>soil</strong> filters and treats it before it reaches groundwater (EPA).</p>",
+  related=["types", "frequency", "size", "drainfield"],
+  sources=src("epa_works", "epa", "epa_types", "unl"),
+  faqs=[
+   {"q": "Where does the waste go in a septic tank?", "a": "Heavy solids settle to the bottom as sludge and are partly digested by bacteria; grease floats as scum. Both stay in the tank until it is pumped. Only the liquid goes to the drain field."},
+   {"q": "Does a septic tank need electricity?", "a": "A conventional gravity system doesn't. Systems with pumps, mounds, drip lines or aerobic units do."},
+   {"q": "How long does a septic system last?", "a": "With regular pumping and care, many systems last decades; drain fields are often the first part to fail."}]),
+ dict(key="types", type="guide", slug="septic-system-types", crumb="Types of septic systems", priority="0.7",
+  title="Types of Septic Systems: Comparison, Costs & Which You Need",
+  description="Compare the main types of septic systems: conventional, chamber, drip, sand filter, aerobic and mound. Where each works, what it costs and the upkeep.",
+  h1="Types of septic systems compared", og_title="Types of septic systems",
+  og_lines=["Conventional to aerobic & mound", "Costs side by side", "Which one your lot needs"],
+  card="Conventional, chamber, drip, sand filter, aerobic and mound compared.",
+  answer="<p>The most common type is a <strong>conventional</strong> system (tank plus gravel trenches), usually the cheapest at about <strong>$3,600 to $12,400</strong>. When soil is shallow, wet or too slow, sites need a <strong>chamber, drip, sand filter, aerobic or mound</strong> system, which typically cost <strong>$5,000 to $20,000</strong> and need more maintenance.</p>",
+  related=["alt", "install", "howitworks", "perc"],
+  sources=src("epa_types", "angi_sys", "ha_install", "angi_alt", "hg_eng"),
+  faqs=[
+   {"q": "What is the best type of septic system?", "a": "The one your soil allows at the lowest lifetime cost. Where a conventional system fits, it is usually the cheapest to build and to own."},
+   {"q": "What is the cheapest septic system?", "a": "A conventional gravity system with a gravel or chamber drain field, roughly $3,600 to $12,400 for a three-bedroom home."},
+   {"q": "Which septic systems need electricity?", "a": "Aerobic units, drip systems, sand filters and mounds use pumps or blowers. Conventional gravity systems don't."}]),
+ dict(key="calculators", type="hub", slug="calculators", crumb="Calculators", priority="0.8",
+  title="Septic Calculators: Tank Size, Drain Field, Cost & Pumping",
+  description="All our free septic calculators in one place: tank size by state, drain field size, installation cost, pumping frequency and cost, inspection and perc test.",
+  h1="Septic system calculators", og_title="Septic calculators",
+  og_lines=["Tank & drain field size", "Installation & pumping cost", "Free, with sources"],
+  card="Every septic calculator on the site, in one place.",
+  answer="<p>Pick a calculator below. Size tools use real state rules; cost tools use national price surveys adjusted for your home, system and region, with the sources shown on each page.</p>",
+  related=[], sources=[]),
+ dict(key="states", type="hub", slug="states", crumb="Septic rules by state", priority="0.9",
+  title="Septic Tank Requirements by State (2026): Rules & Contacts",
+  description="Septic tank requirements by state: minimum tank sizes from the actual codes, who issues permits, and the state septic program contact for all 50 states.",
+  h1="Septic tank requirements by state", og_title="Septic rules by state",
+  og_lines=["Minimum tank sizes by state", "Official rules, cited", "Contacts for all 50 states"],
+  card="Minimum tank sizes and septic contacts for every state.",
+  answer="<p>Most states require about <strong>1,000 gallons</strong> for a three-bedroom home, but the rules range from 750 gallons in Texas (with water-saving fixtures) to 1,500 gallons in Ohio. County health departments issue permits almost everywhere; Michigan has no statewide septic code at all.</p>",
+  related=[], sources=src("epa_contacts", "tx", "oh", "nc", "ny", "wa", "fl_008")),
  dict(key="about", type="legal", slug="about", h1="About Septic Owner Guide & our methodology", crumb="About",
   title="About & Methodology | Septic Owner Guide", description="How Septic Owner Guide researches septic costs and rules: sources, calculator assumptions and update policy.", priority="0.4", related=["install", "pumping", "size"]),
  dict(key="contact", type="legal", slug="contact", h1="Contact", title="Contact | Septic Owner Guide", description="Contact Septic Owner Guide."),
@@ -189,5 +262,39 @@ P = [
  dict(key="terms", type="legal", slug="terms", h1="Terms of use", title="Terms of Use | Septic Owner Guide", description="Terms of use for septicownerguide.com."),
  dict(key="disclaimer", type="legal", slug="disclaimer", h1="Disclaimer", title="Disclaimer | Septic Owner Guide", description="Disclaimer for septicownerguide.com cost estimates and calculators."),
 ]
+UPDATED = {"install", "size", "drainfield", "alt", "pumping", "home", "dfsize", "howitworks", "types", "calculators", "states"}
+NEW = {"dfsize", "howitworks", "types", "calculators", "states"}
+for p in P:
+    p["published"] = "2026-12-14" if p["key"] in NEW else "2026-12-11"
+    p["updated"] = "2026-12-14" if p["key"] in UPDATED else "2026-12-11"
+    p["sources"] = [dict(x) for x in p.get("sources", [])]
+
+# ---- State pages (data/states.py) ----
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"))
+import states as SD
+REGION_LABEL = {"south": "Southern", "midwest": "Midwestern", "west": "Western", "northeast": "Northeastern", "high": "high-cost metro"}
+REGION_K = {"south": 0.85, "midwest": 1, "west": 1.1, "northeast": 1.2, "high": 1.3}
+def money(x): return "${:,}".format(int(round(x / 100.0) * 100))
+for st in SD.STATES:
+    name, agency, phone = SD.AGENCIES[st["code"]]
+    k = REGION_K[st["region"]]
+    srcs = [dict(SD.STATE_SRC[x]) for x in st["sources"]] + [dict(S["angi_sys"])]
+    keys = st["sources"] + ["angi_sys"]
+    facts = [{"text": t, "n": keys.index(key) + 1} for t, key in st["facts"]]
+    title = f"{name} Septic Tank Requirements & Costs (2026)"
+    if len(title) > 62: title = f"{name} Septic Requirements & Costs (2026)"
+    desc = f"{name} septic rules in plain English: minimum tank size by bedrooms under {st['rule']}, who issues permits, contacts and typical system costs."
+    if len(desc) > 160: desc = f"{name} septic rules in plain English: minimum tank size by bedrooms, who issues permits, the state contact and typical system costs."
+    P.append(dict(key="st-" + st["slug"], type="state", slug="states/" + st["slug"], crumb=name, priority="0.7",
+      title=title, description=desc, h1=f"{name} septic tank requirements and costs",
+      og_title=f"{name} septic rules", og_lines=[f"3-bedroom tank: {st['min3'].split(' (')[0]}", st["rule"][:34], "Costs & official contacts"],
+      card=f"Minimum tank sizes, permits and costs in {name}.",
+      state_code=st["code"], region=st["region"],
+      st=dict(code=st["code"], name=name, agency=agency, phone=phone, rule=st["rule"], min3=st["min3"], issued_by=st["issued_by"],
+              answer=st["answer"], tank=st["tank"], facts=facts, region_label=REGION_LABEL[st["region"]],
+              cost_lo=money(3600 * k), cost_hi=money(12400 * k)),
+      faqs=[{"q": q, "a": a} for q, a in st["faqs"]], sources=srcs, related=["size", "install", "dfsize", "perc"],
+      published="2026-12-14", updated="2026-12-14"))
 json.dump(P, open("pages.json", "w"), indent=1, ensure_ascii=False)
 print(len(P))

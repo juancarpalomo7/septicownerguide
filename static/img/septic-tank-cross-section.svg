@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<title id="t">Septic tank cross-section</title>
+<desc id="d">Two-compartment septic tank showing the inlet baffle, floating scum layer, clear effluent zone, settled sludge layer, the dividing wall, the outlet tee with an effluent filter, and risers with lids to finished grade.</desc>
+<rect width="1200" height="560" fill="#fbf9f4"/>
+<rect y="120" width="1200" height="440" fill="#d8c09a"/>
+<path d="M0 120 H1200 V128 H0z" fill="#6f9b5e"/>
+<text x="40" y="52" font-size="24" font-weight="700" fill="#1b2421">Inside a septic tank</text>
+<text x="40" y="82" font-size="15" fill="#56605c">Solids separate into three layers. Only the clear middle layer should leave the tank.</text>
+<!-- risers -->
+<rect x="330" y="104" width="70" height="80" fill="#cfc6b3" stroke="#1b2421" stroke-width="3"/>
+<rect x="322" y="96" width="86" height="12" rx="3" fill="#2f5d50"/>
+<rect x="770" y="104" width="70" height="80" fill="#cfc6b3" stroke="#1b2421" stroke-width="3"/>
+<rect x="762" y="96" width="86" height="12" rx="3" fill="#2f5d50"/>
+<!-- tank body -->
+<rect x="220" y="180" width="760" height="300" rx="14" fill="#efece4" stroke="#1b2421" stroke-width="4"/>
+<!-- layers -->
+<rect x="224" y="236" width="752" height="40" fill="#d9c79a"/>
+<rect x="224" y="276" width="752" height="124" fill="#cfe0d6"/>
+<rect x="224" y="400" width="752" height="76" fill="#7a6243"/>
+<!-- divider wall -->
+<rect x="700" y="184" width="10" height="292" fill="#56605c"/>
+<rect x="700" y="300" width="10" height="40" fill="#cfe0d6"/>
+<!-- pipes -->
+<rect x="80" y="214" width="150" height="20" fill="#56605c"/>
+<rect x="970" y="226" width="160" height="20" fill="#56605c"/>
+<!-- inlet baffle -->
+<path d="M250 200 V320" stroke="#1b2421" stroke-width="5"/>
+<!-- outlet tee + filter -->
+<rect x="900" y="200" width="34" height="140" rx="6" fill="#fff" stroke="#1b2421" stroke-width="3"/>
+<g stroke="#2f5d50" stroke-width="2"><line x1="906" y1="250" x2="928" y2="250"/><line x1="906" y1="262" x2="928" y2="262"/><line x1="906" y1="274" x2="928" y2="274"/><line x1="906" y1="286" x2="928" y2="286"/><line x1="906" y1="298" x2="928" y2="298"/><line x1="906" y1="310" x2="928" y2="310"/></g>
+<!-- flow arrows -->
+<g fill="none" stroke="#b07a2a" stroke-width="3"><path d="M110 206 h80"/><path d="M190 200 l12 6 l-12 6"/><path d="M1010 218 h80"/><path d="M1090 212 l12 6 l-12 6"/></g>
+<!-- labels -->
+<g font-size="16" fill="#1b2421">
+<text x="70" y="200" font-weight="600">Inlet from house</text>
+<text x="1000" y="275" font-weight="600">Outlet to drain field</text>
+<text x="300" y="262">Scum (grease, oils, light solids)</text>
+<text x="300" y="345">Clear effluent zone</text>
+<text x="300" y="446" fill="#fff">Sludge (heavy solids that settle)</text>
+<text x="726" y="345">2nd compartment</text>
+<text x="236" y="512" font-size="14" fill="#3d2f1c">Inlet baffle slows incoming water so solids can settle</text>
+<text x="744" y="512" font-size="14" fill="#3d2f1c">Outlet tee with effluent filter</text>
+<line x1="860" y1="500" x2="912" y2="344" stroke="#3d2f1c" stroke-width="1.5"/>
+<text x="430" y="160" font-size="14" fill="#3d2f1c">Risers and lids at grade make pumping easy</text>
+</g>
+<text x="40" y="545" font-size="13" fill="#3d2f1c">Illustration: SepticOwnerGuide.com · not to scale</text>
+</svg>

@@ -15,5 +15,5 @@
 <div class="wrap narrow">{% include "_ad.html" %}</div>
 <div class="wrap narrow prose">{{ body | safe }}</div>
 {% if p.faqs %}<div class="wrap narrow"><section class="faq"><h2>Frequently asked questions</h2>{% for f in p.faqs %}<details><summary>{{ f.q }}</summary><div class="faq-a">{{ f.a | safe }}</div></details>{% endfor %}</section></div>{% endif %}
-<div class="wrap narrow"><section class="sources" id="sources"><h2>Sources</h2><ol>{% for s in p.sources %}<li><a href="{{ s.url }}" rel="nofollow noopener" target="_blank">{{ s.name }}</a>{% if s.note %} — {{ s.note }}{% endif %}</li>{% endfor %}</ol></section></div>
+<div class="wrap narrow"><section class="sources" id="sources"><h2>Sources</h2><ol>{% for s in p.sources %}<li><a href="{{ s.url }}"{% if not s.official %} rel="nofollow"{% endif %} target="_blank">{{ s.name }}</a>{% if s.note %} — {{ s.note }}{% endif %}</li>{% endfor %}</ol></section></div>
 {% endblock %}

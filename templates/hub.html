@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="wrap narrow">
+  <header class="page-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › {{ p.crumb or p.h1 }}</nav>
+    <h1>{{ p.h1 }}</h1>
+    {% include "_byline.html" %}
+  </header>
+  {% if p.answer %}<div class="answer-box" role="note"><p class="answer-label">Quick answer</p>{{ p.answer | safe }}</div>{% endif %}
+</div>
+{% if p.key == "calculators" %}
+<div class="wrap">
+  <div class="cards cards-3">{% for c in calc_pages %}<a class="card" href="{{ c.url }}"><strong>{{ c.calc_title }}</strong><span>{{ c.card }}</span></a>{% endfor %}</div>
+</div>
+{% endif %}
+{% if p.key == "states" %}
+<div class="wrap narrow prose">
+  <div class="table-wrap"><table class="states-table">
+    <caption>State septic programs (U.S. EPA contact list) and the minimum tank for a 3-bedroom home where we have verified the state rule</caption>
+    <thead><tr><th>State</th><th>State program</th><th>Phone</th><th>3-bedroom tank</th></tr></thead>
+    <tbody>{% for a in all_states %}<tr><td>{% if a.url %}<a href="{{ a.url }}"><strong>{{ a.name }}</strong></a>{% else %}{{ a.name }}{% endif %}</td><td>{{ a.agency }}</td><td class="nowrap">{% if a.phone %}{{ a.phone }}{% else %}—{% endif %}</td><td>{{ a.min3 or "—" }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+</div>
+{% endif %}
+<div class="wrap narrow">{% include "_ad.html" %}</div>
+<div class="wrap narrow prose">{{ body | safe }}</div>
+{% if p.faqs %}<div class="wrap narrow"><section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>{% for f in p.faqs %}<details><summary>{{ f.q }}</summary><div class="faq-a">{{ f.a | safe }}</div></details>{% endfor %}</section></div>{% endif %}
+{% if p.sources %}<div class="wrap narrow"><section class="sources" id="sources"><h2>Sources</h2><ol>{% for s in p.sources %}<li><a href="{{ s.url }}"{% if not s.official %} rel="nofollow"{% endif %} target="_blank">{{ s.name }}</a></li>{% endfor %}</ol></section></div>{% endif %}
+{% endblock %}

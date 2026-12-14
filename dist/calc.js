@@ -26,7 +26,7 @@
     var lo = s.lo * k, hi = s.hi * k, perc = val(f, 'perc'), plo = 0, phi = 0;
     if (perc) { plo = 750; phi = 1900; }
     var mid = Math.sqrt(lo * hi);
-    out(f, '<p>Estimated total for a ' + s.name.toLowerCase() + ':</p>' +
+    out(f, '<p>Estimated total for ' + (/^[aeiou]/i.test(s.name) ? 'an ' : 'a ') + s.name.charAt(0).toLowerCase() + s.name.slice(1) + ':</p>' +
       '<p class="calc-big">' + usd(lo + plo) + ' – ' + usd(hi + phi) + '</p>' +
       '<p>A typical quote for this setup lands around <strong>' + usd(mid + (plo + phi) / 2) + '</strong>.</p>' +
       '<ul><li>System, tank and drain field installed: ' + usd(lo) + ' – ' + usd(hi) + '</li>' +
@@ -39,35 +39,67 @@
   /* ---------- Tank size by bedrooms and state ---------- */
   var RULES = {
     typical: { name: 'Typical rule used by many codes', f: function (b) { return b <= 3 ? 1000 : 1000 + 250 * (b - 3); }, disp: 0.2 },
+    AZ: { name: 'Arizona (fixture count within the bedroom limit)', f: function (b) { return b <= 3 ? 1000 : b === 4 ? 1250 : null; } },
+    CA: { name: 'California Plumbing Code (local agencies may differ)', f: function (b) { return b <= 2 ? 750 : b === 3 ? 1000 : b === 4 ? 1200 : b <= 6 ? 1500 : null; } },
+    CO: { name: 'Colorado', f: function (b) { return b <= 3 ? 1000 : 1250 + 250 * (b - 4); } },
+    FL: { name: 'Florida (typical floor area for the bedroom count)', f: function (b) { return b <= 3 ? 900 : b === 4 ? 1050 : b === 5 ? 1200 : null; } },
     GA: { name: 'Georgia', f: function (b) { return b <= 4 ? 1000 : 1000 + 250 * (b - 4); } },
+    IL: { name: 'Illinois', f: function (b) { return b <= 2 ? 750 : b <= 7 ? [1000, 1250, 1500, 1750, 2000][b - 3] : null; }, dispTable: { 1: 1125, 2: 1125, 3: 1500, 4: 2000, 5: 2200, 6: 2600, 7: 3000 } },
+    MD: { name: 'Maryland', f: function (b) { return b <= 3 ? 1000 : 1250 + 250 * (b - 4); } },
     MN: { name: 'Minnesota', f: function (b) { return b <= 3 ? 1000 : b <= 5 ? 1500 : b <= 7 ? 2000 : b <= 9 ? 2500 : 2500 + 250 * (b - 9); } },
     MS: { name: 'Mississippi (no effluent filter)', f: function (b) { return b <= 2 ? 750 : b === 3 ? 900 : b === 4 ? 1200 : b === 5 ? 1500 : b === 6 ? 1800 : 1800 + 260 * (b - 6); } },
     NE: { name: 'Nebraska (UNL guidance)', f: function (b) { return b <= 3 ? 1000 : 1250 + 250 * (b - 4); }, whirl: 250 },
     NV: { name: 'Nevada', f: function (b) { return b <= 3 ? 1000 : b === 4 ? 1200 : b <= 6 ? 1500 : 1500 + 150 * (b - 6); } },
     NH: { name: 'New Hampshire', f: function (b) { return b <= 4 ? 1250 : 1250 + 250 * (b - 4); } },
+    NY: { name: 'New York', f: function (b) { return b <= 3 ? 1000 : 1000 + 250 * (b - 3); }, dispBed: true },
+    NC: { name: 'North Carolina', f: function (b) { return b <= 4 ? 1000 : b === 5 ? 1250 : null; } },
+    OH: { name: 'Ohio', f: function (b) { return b <= 2 ? 1000 : b === 3 ? 1500 : b <= 5 ? 2000 : b === 6 ? 2500 : null; } },
     PA: { name: 'Pennsylvania (Penn State table)', f: function (b) { return b <= 3 ? 900 : b === 4 ? 1250 : b === 5 ? 1400 : 1400 + 150 * (b - 5); } },
+    SC: { name: 'South Carolina', f: function (b) { return b <= 4 ? 1000 : 1000 + 250 * (b - 4); } },
     SD: { name: 'South Dakota', f: function (b) { return b <= 3 ? 1000 : 1000 + 250 * (b - 3); }, disp: 0.2 },
-    TN: { name: 'Tennessee', f: function (b) { return b <= 2 ? 750 : b === 3 ? 900 : 1000 + 250 * (b - 4); } },
-    WA: { name: 'Washington', f: function (b) { return b <= 3 ? 900 : 1000 + 250 * (b - 4); } }
+    TN: { name: 'Tennessee', f: function (b) { return b <= 2 ? 750 : b === 3 ? 900 : b === 4 ? 1000 : null; } },
+    TX: { name: 'Texas (water-saving fixtures)', f: function (b) { return b <= 3 ? 750 : b === 4 ? 1000 : null; } },
+    VA: { name: 'Virginia', f: function (b) { return b <= 2 ? 750 : b === 3 ? 900 : b === 4 ? 1200 : b === 5 ? 1500 : null; } },
+    WA: { name: 'Washington', f: function (b) { return b <= 4 ? 1000 : 1000 + 250 * (b - 4); } }
   };
-  var STD = [750, 1000, 1250, 1500, 2000, 2500, 3000];
+  var STD = [750, 900, 1000, 1250, 1500, 2000, 2500, 3000];
+  var STATE_PAGES = { NC: 'north-carolina', FL: 'florida', PA: 'pennsylvania', MI: 'michigan', TX: 'texas', GA: 'georgia', NY: 'new-york', OH: 'ohio', VA: 'virginia', TN: 'tennessee', SC: 'south-carolina', WA: 'washington' };
   function size(f) {
-    var r = RULES[val(f, 'state')], b = parseInt(val(f, 'beds'), 10), v = r.f(b), notes = [];
-    if (val(f, 'disposal')) {
-      if (r.disp) { v = v * (1 + r.disp); notes.push('Garbage disposal: +20% capacity' + (val(f, 'state') === 'SD' ? ' (South Dakota rule).' : ' (South Dakota requires this; many other codes ask for more capacity too).')); }
-      else notes.push('Garbage disposal: this code adds capacity or requires an effluent filter in some cases. Ask your county; plan one size up.');
+    var code = val(f, 'state'), r = RULES[code] || RULES.typical, b = parseInt(val(f, 'beds'), 10), notes = [];
+    var bb = b;
+    if (val(f, 'disposal') && r.dispBed) { bb = b + 1; notes.push('Garbage grinder: this code counts it as one extra bedroom.'); }
+    var v = r.f(bb);
+    if (v === null) {
+      out(f, '<p>For ' + b + ' bedroom' + (b > 1 ? 's' : '') + ' under the ' + r.name.split(' (')[0] + ' rule:</p>' +
+        '<p class="calc-big">Sized by design flow</p><p class="calc-note">At this size the rule switches to a design-flow formula or a longer table that depends on fixtures or floor area. Your septic designer or county health department calculates it for the permit.</p>');
+      return;
+    }
+    if (val(f, 'disposal') && !r.dispBed) {
+      if (r.dispTable && r.dispTable[b]) { v = r.dispTable[b]; notes.push('Garbage grinder: this code has a separate, larger column for homes with one.'); }
+      else if (r.disp) { v = v * (1 + r.disp); notes.push('Garbage disposal: +20% capacity' + (code === 'SD' ? ' (South Dakota rule).' : ' (South Dakota requires this; many other codes ask for more capacity too).')); }
+      else notes.push('Garbage disposal: many codes add capacity or require an effluent filter. Ask your county; plan one size up.');
     }
     if (val(f, 'whirlpool')) {
       if (r.whirl) { v += r.whirl; notes.push('Whirlpool tub: +250 gallons (Nebraska guidance).'); }
       else notes.push('Large soaking or whirlpool tubs often require extra capacity. Check with your county.');
     }
     var buy = STD.filter(function (s) { return s >= v; })[0] || Math.ceil(v / 250) * 250;
-    out(f, '<p>Minimum liquid capacity for ' + b + ' bedroom' + (b > 1 ? 's' : '') + ' (' + r.name + '):</p>' +
+    var link = f.getAttribute('data-state-links') && STATE_PAGES[code] ? '<p>See the full <a href="/states/' + STATE_PAGES[code] + '/">' + r.name.split(' (')[0] + ' septic requirements</a>.</p>' : '';
+    out(f, '<p>Minimum liquid capacity for ' + b + ' bedroom' + (b > 1 ? 's' : '') + ' — ' + r.name + ':</p>' +
       '<p class="calc-big">' + gal(v) + '</p><p>Common tank size to buy: <strong>' + gal(buy) + '</strong></p>' +
-      (notes.length ? '<ul><li>' + notes.join('</li><li>') + '</li></ul>' : '') +
+      (notes.length ? '<ul><li>' + notes.join('</li><li>') + '</li></ul>' : '') + link +
       '<p class="calc-note">Minimums from state codes and extension guidance (see sources). Your county health department has the final say and may require more, two compartments or an effluent filter.</p>');
   }
 
+  /* ---------- Drain field size (Nebraska Title 124 table, UNL Water) ---------- */
+  var PERC_SQFT = { a: { r: '5–10', s: 165 }, b: { r: '11–20', s: 210 }, c: { r: '21–30', s: 250 }, d: { r: '31–40', s: 275 }, e: { r: '41–50', s: 330 }, f: { r: '51–60', s: 350 } };
+  function dfsize(f) {
+    var p = PERC_SQFT[val(f, 'perc')], b = parseInt(val(f, 'beds'), 10), w = num(f, 'width'), area = p.s * b;
+    out(f, '<p>Trench bottom area for ' + b + ' bedroom' + (b > 1 ? 's' : '') + ' at ' + p.r + ' minutes per inch:</p>' +
+      '<p class="calc-big">' + area.toLocaleString('en-US') + ' sq ft</p>' +
+      '<p>That is about <strong>' + Math.ceil(area / w).toLocaleString('en-US') + ' linear feet</strong> of ' + w + '-ft-wide trench.</p>' +
+      '<p class="calc-note">Uses ' + p.s + ' sq ft per bedroom from the Nebraska Title 124 table (UNL Water). Other states use different loading rates; your soil evaluation and county code set the final size. Soils faster than 5 or slower than 60 minutes per inch need a liner or an engineered system.</p>');
+  }
   /* ---------- Pumping frequency (Mancl 1984 table, Ohio State / Oregon State) ---------- */
   var SIZES = [500, 750, 1000, 1500, 2000, 2500];
   var FREQ = {
@@ -145,7 +177,7 @@
       '<p class="calc-note">Hole-count pricing from Fixr; full-service range ($750–$1,900) from HomeAdvisor. Some counties perform the test themselves for a set fee.</p>');
   }
 
-  var RUN = { install: install, size: size, frequency: frequency, pumping: pumping, drainfield: drainfield, inspection: inspection, perc: perc };
+  var RUN = { dfsize: dfsize, install: install, size: size, frequency: frequency, pumping: pumping, drainfield: drainfield, inspection: inspection, perc: perc };
   function init() {
     document.querySelectorAll('form.calc[data-calc]').forEach(function (f) {
       var fn = RUN[f.getAttribute('data-calc')];

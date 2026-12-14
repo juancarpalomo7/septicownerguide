@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block content %}
+<article>
+<div class="wrap narrow">
+  <header class="page-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/states/">Septic rules by state</a> › {{ st.name }}</nav>
+    <h1>{{ p.h1 }}</h1>
+    {% include "_byline.html" %}
+  </header>
+  <div class="answer-box" role="note"><p class="answer-label">Quick answer</p><p>{{ st.answer | safe }}</p></div>
+  <dl class="keyfacts">
+    <div><dt>Who regulates</dt><dd>{{ st.agency }}{% if st.phone %} · <a href="tel:{{ st.phone | replace('(', '') | replace(')', '') | replace(' ', '-') }}">{{ st.phone }}</a>{% endif %}</dd></div>
+    <div><dt>Main rule</dt><dd>{{ st.rule }}</dd></div>
+    <div><dt>Tank for 3 bedrooms</dt><dd>{{ st.min3 }}</dd></div>
+    <div><dt>Permits from</dt><dd>{{ st.issued_by | capitalize_first }}</dd></div>
+    <div><dt>Typical new system</dt><dd>{{ st.cost_lo }} – {{ st.cost_hi }} <span class="small">(our estimate, conventional, 3 bedrooms)</span></dd></div>
+  </dl>
+</div>
+<div class="wrap narrow prose">
+  <h2 id="tank">Minimum septic tank size in {{ st.name }}</h2>
+  {% if st.tank %}
+  <div class="table-wrap"><table>
+    <caption>Minimum septic tank capacity by bedrooms ({{ st.rule }})</caption>
+    <thead><tr><th>Bedrooms</th><th>Minimum tank</th></tr></thead>
+    <tbody>{% for r in st.tank %}<tr><td>{{ r[0] }}</td><td>{{ r[1] }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <p>These are legal minimums. Your county can require more, and going one size up usually costs little and lengthens the time between pump-outs.</p>
+  {% else %}
+  <p>{{ st.name }} has no single statewide table. Your county or district health department's sanitary code sets the minimum tank size, so call the local office before you buy or replace a tank. The calculator below shows the rule many other states use as a starting point.</p>
+  {% endif %}
+</div>
+<div class="wrap narrow">{% include "calcs/size.html" %}</div>
+<div class="wrap narrow">{% include "_ad.html" %}</div>
+<div class="wrap narrow prose">
+  <h2 id="rules">What the {{ st.name }} rules say</h2>
+  <ul class="facts">{% for f in st.facts %}<li>{{ f.text }} <a class="cite" href="#src-{{ f.n }}">[{{ f.n }}]</a></li>{% endfor %}</ul>
+  <figure class="figure"><img src="/img/septic-tank-cross-section.svg" width="1200" height="560" loading="lazy" alt="Septic tank cross-section showing scum, clear effluent and sludge layers, inlet baffle and outlet filter"><figcaption>What the minimum capacity holds: room for scum, sludge and at least a day of settling time.</figcaption></figure>
+  <h2 id="cost">What a septic system costs in {{ st.name }}</h2>
+  <p>A conventional system for a three-bedroom home in {{ st.name }} typically runs about <strong>{{ st.cost_lo }} to {{ st.cost_hi }}</strong> installed. That is our estimate: the national range from large cost surveys ($3,600 to $12,400, Angi) adjusted for {{ st.region_label }} labor and material costs. Aerobic and mound systems cost roughly twice as much, and a failed perc test can push a lot into that category.</p>
+  <p>For your own numbers, use the calculator below; it is preset to {{ st.name }}'s region. Get at least three written quotes from licensed installers.</p>
+</div>
+<div class="wrap narrow">{% include "calcs/install.html" %}</div>
+<div class="wrap narrow">
+  {% include "_ad.html" %}
+  <section class="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">{{ st.name }} septic FAQs</h2>
+    {% for f in p.faqs %}<details><summary>{{ f.q }}</summary><div class="faq-a">{{ f.a | safe }}</div></details>{% endfor %}
+  </section>
+  <section class="sources" id="sources" aria-labelledby="src-h">
+    <h2 id="src-h">Sources</h2>
+    <p class="small">Rules are quoted from official state codes and agency pages, checked {{ p.updated_human }}. Requirements change and counties can be stricter: confirm with your local health department before you buy or build.</p>
+    <ol>{% for s in p.sources %}<li id="src-{{ loop.index }}"><a href="{{ s.url }}"{% if not s.official %} rel="nofollow"{% endif %} target="_blank">{{ s.name }}</a></li>{% endfor %}</ol>
+  </section>
+  <nav class="related" aria-label="Other states">
+    <h2>Septic rules in other states</h2>
+    <div class="state-links">{% for o in other_states %}<a href="{{ o.url }}">{{ o.name }}</a>{% endfor %}<a href="/states/">All 50 states →</a></div>
+  </nav>
+  {% if related %}
+  <nav class="related" aria-label="Related guides">
+    <h2>Related guides</h2>
+    <div class="cards">{% for r in related %}<a class="card" href="{{ r.url }}"><strong>{{ r.crumb or r.h1 }}</strong><span>{{ r.card }}</span></a>{% endfor %}</div>
+  </nav>
+  {% endif %}
+</div>
+</article>
+{% endblock %}

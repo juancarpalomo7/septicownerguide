@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<title id="t">How a septic system works</title>
+<desc id="d">Cutaway diagram: wastewater flows from the house through the building sewer into a two-compartment septic tank, then to a distribution box and perforated pipes in gravel trenches of the drain field, where soil treats the effluent before it reaches groundwater.</desc>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef5f1"/><stop offset="1" stop-color="#fbf9f4"/></linearGradient>
+<pattern id="gravel" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#cfc6b3"/><circle cx="4" cy="4" r="2.4" fill="#a89c83"/><circle cx="11" cy="9" r="2" fill="#b8ad96"/><circle cx="5" cy="12" r="1.6" fill="#9a8e76"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b07a2a"/></marker>
+</defs>
+<rect width="1200" height="600" fill="url(#sky)"/>
+<!-- ground layers -->
+<rect y="230" width="1200" height="120" fill="#c9a77c"/>
+<rect y="350" width="1200" height="130" fill="#b58e60"/>
+<rect y="480" width="1200" height="120" fill="#8fb3c4"/>
+<path d="M0 230 Q300 222 600 230 T1200 228 V236 H0z" fill="#6f9b5e"/>
+<text x="1188" y="262" text-anchor="end" font-size="15" fill="#4a3a24">Topsoil</text>
+<text x="20" y="460" font-size="15" fill="#3d2f1c">Unsaturated soil (treatment zone)</text>
+<text x="1188" y="508" text-anchor="end" font-size="15" fill="#21414d">Groundwater</text>
+<!-- house -->
+<g>
+<rect x="40" y="120" width="190" height="112" fill="#fff" stroke="#1b2421" stroke-width="3"/>
+<path d="M28 124 L135 50 L242 124z" fill="#2f5d50" stroke="#1b2421" stroke-width="3" stroke-linejoin="round"/>
+<rect x="70" y="150" width="44" height="40" fill="#e8f0ec" stroke="#1b2421" stroke-width="2"/>
+<rect x="160" y="168" width="40" height="64" fill="#f6ecd9" stroke="#1b2421" stroke-width="2"/>
+</g>
+<!-- building sewer -->
+<path d="M200 232 L200 280 L330 292" fill="none" stroke="#56605c" stroke-width="10" stroke-linecap="round"/>
+<path d="M210 262 L320 274" stroke="#b07a2a" stroke-width="3" fill="none" marker-end="url(#ar)"/>
+<!-- tank -->
+<g>
+<rect x="330" y="255" width="250" height="140" rx="10" fill="#e9e6dc" stroke="#1b2421" stroke-width="3"/>
+<rect x="333" y="300" width="244" height="58" fill="#cfe0d6"/>
+<rect x="333" y="282" width="244" height="18" fill="#d9c79a"/>
+<rect x="333" y="358" width="244" height="34" fill="#7a6243"/>
+<line x1="490" y1="262" x2="490" y2="380" stroke="#1b2421" stroke-width="3"/>
+<rect x="372" y="218" width="40" height="38" fill="#cfc6b3" stroke="#1b2421" stroke-width="2"/>
+<rect x="505" y="218" width="40" height="38" fill="#cfc6b3" stroke="#1b2421" stroke-width="2"/>
+<line x1="352" y1="270" x2="352" y2="330" stroke="#1b2421" stroke-width="3"/>
+<line x1="560" y1="270" x2="560" y2="330" stroke="#1b2421" stroke-width="3"/>
+</g>
+<!-- outlet to dbox -->
+<path d="M580 292 L690 300" stroke="#56605c" stroke-width="10" stroke-linecap="round" fill="none"/>
+<path d="M590 282 L680 288" stroke="#b07a2a" stroke-width="3" fill="none" marker-end="url(#ar)"/>
+<rect x="690" y="282" width="52" height="40" fill="#e9e6dc" stroke="#1b2421" stroke-width="3"/>
+<!-- trenches -->
+<g>
+<rect x="770" y="296" width="380" height="54" fill="url(#gravel)" stroke="#6b5a3e" stroke-width="2"/>
+<line x1="742" y1="306" x2="1150" y2="306" stroke="#56605c" stroke-width="9"/>
+<g fill="#fbf9f4"><circle cx="800" cy="306" r="2.2"/><circle cx="850" cy="306" r="2.2"/><circle cx="900" cy="306" r="2.2"/><circle cx="950" cy="306" r="2.2"/><circle cx="1000" cy="306" r="2.2"/><circle cx="1050" cy="306" r="2.2"/><circle cx="1100" cy="306" r="2.2"/></g>
+<g stroke="#2f5d50" stroke-width="2.5" fill="none" marker-end="url(#ar)" opacity=".9">
+<path d="M820 352 l0 40"/><path d="M900 352 l0 48"/><path d="M980 352 l0 40"/><path d="M1060 352 l0 48"/>
+</g>
+</g>
+<!-- labels -->
+<g font-size="17" fill="#1b2421" font-weight="600">
+<circle cx="120" cy="300" r="16" fill="#b07a2a"/><text x="120" y="306" text-anchor="middle" fill="#fff">1</text>
+<text x="146" y="306">House drain</text>
+<circle cx="400" cy="444" r="16" fill="#b07a2a"/><text x="400" y="450" text-anchor="middle" fill="#fff">2</text>
+<text x="424" y="450" font-weight="600">Septic tank</text>
+<circle cx="716" cy="252" r="16" fill="#b07a2a"/><text x="716" y="258" text-anchor="middle" fill="#fff">3</text>
+<text x="650" y="215">Distribution box</text>
+<circle cx="960" cy="270" r="16" fill="#b07a2a"/><text x="960" y="276" text-anchor="middle" fill="#fff">4</text>
+<text x="985" y="276">Drain field trenches</text>
+</g>
+<g font-size="14" fill="#1b2421">
+<text x="590" y="370">Scum</text><line x1="586" y1="366" x2="560" y2="291" stroke="#1b2421" stroke-width="1"/>
+<text x="336" y="418" fill="#1b2421">Sludge settles · clear effluent flows on</text>
+</g>
+<rect x="24" y="24" width="420" height="20" fill="none"/>
+<text x="40" y="36" font-size="22" font-weight="700" fill="#1b2421">How a septic system works</text>
+<text x="40" y="580" font-size="13" fill="#21414d">Illustration: SepticOwnerGuide.com · not to scale. Required separation to groundwater is set by state code.</text>
+</svg>
