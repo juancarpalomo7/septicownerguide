@@ -18,3 +18,10 @@
 - Added: /septic-tank-sizes/ (+ tank volume calculator), /what-is-a-perc-test/, /septic-system-maintenance/, /signs-of-septic-system-failure/ (troubleshooting), /buying-a-house-with-a-septic-system/, /septic-system-faq/. Drain field page: "how deep" section. Retitled how-it-works (parts), failure (troubleshooting), frequency (pumping schedule), install H1 (tank & system).
 - Author: Juancar Palomo (Person schema, byline, About bio, sameAs juancarpalomo.com).
 - Redesign v2: teal gradient hero with calculator card, sticky header + CTA, calculator grid, guide cards with OG thumbnails, 50-state grid, page-hero bands, new OG images.
+
+## 2026-12-14 (c) — PRIMERA EJECUCIÓN YA HECHA (no repetir)
+- Zona Cloudflare activa; Email Routing activo (hello@ → juancarpalomo7@gmail.com); Search Console verificado (sc-domain:septicownerguide.com); sitemap enviado.
+- Indexación pedida el 14/12: /, /septic-tank-installation-cost/, /septic-tank-sizes/, /what-is-a-perc-test/, /signs-of-septic-system-failure/, /states/, /states/texas/, /drain-field-size-calculator/. /how-does-a-septic-system-work/ ya estaba indexada.
+- Pendiente de pedir (por prioridad): /septic-system-maintenance/, /septic-tank-size-calculator/, /septic-tank-pumping-cost/, /septic-tank-replacement-cost/, /drain-field-replacement-cost/, /septic-inspection-cost/, /buying-a-house-with-a-septic-system/, /how-often-to-pump-septic-tank/, resto de estados.
+- Plan de enlaces (doc): https://claude.ai/artifact/7SoBBvDLS3VVZbcDa9W8vV — de momento NO hacer outreach sin aprobación de Juancar.
+
