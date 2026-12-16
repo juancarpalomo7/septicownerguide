@@ -607,7 +607,7 @@
   "crumb": "Septic replacement cost",
   "priority": "0.8",
   "title": "Septic Tank Replacement Cost (2026): Tank, Field & Repairs",
-  "description": "Septic tank replacement costs about $2,400–$5,500 for the tank alone, or $5,000–$12,000 with a drain field. Compare repairs and what a failed system needs.",
+  "description": "Replacing a septic tank costs about $2,400–$5,500, or $5,000–$12,000 with a drain field. See 2026 repair prices and what removing the old tank costs.",
   "h1": "Septic tank replacement cost in 2026",
   "og_title": "Septic replacement cost",
   "og_lines": [
@@ -638,8 +638,16 @@
     "url": "https://www.homeguide.com/costs/septic-tank-repair-cost"
    },
    {
+    "name": "HomeAdvisor — Septic Tank Repair Cost (includes tank removal)",
+    "url": "https://www.homeadvisor.com/cost/additions-and-remodels/repair-a-septic-tank/"
+   },
+   {
     "name": "Fixr — Septic Tank Repair Cost",
     "url": "https://www.fixr.com/costs/septic-tank-repair"
+   },
+   {
+    "name": "City of Olympia, WA — Septic to Sewer (abandonment cost and steps)",
+    "url": "https://www.olympiawa.gov/services/water_utilities/wastewater/septic_to_sewer.php"
    },
    {
     "name": "CostToBuildHouse — Septic Tank Installation Cost (RSMeans-based regional notes)",
@@ -664,6 +672,14 @@
     "a": "Repair almost always is. Typical repairs cost $600 to $3,000, while a full tank and field replacement usually costs $5,000 to $12,000 or more."
    },
    {
+    "q": "How much does it cost to remove an old septic tank?",
+    "a": "Most old tanks are abandoned in place rather than dug out: pumped, the lid broken and the tank filled with sand or gravel. The City of Olympia, WA puts that at $2,000 to $3,500 plus a permit. Digging the tank out completely costs more; HomeAdvisor puts tank removal at $3,000 to $10,000."
+   },
+   {
+    "q": "How much does septic repair cost?",
+    "a": "Most repairs cost about $600 to $3,000, with national averages around $1,800 to $1,900. Small fixes such as a lid, riser or pump repair are a few hundred dollars; line or drain field repairs can reach $5,000 or more."
+   },
+   {
     "q": "How long do septic tanks last?",
     "a": "Ohio State Extension estimates around 20 years for a well-maintained system; concrete tanks often last longer, while steel tanks typically fail sooner."
    },
@@ -673,7 +689,7 @@
    }
   ],
   "published": "2026-12-11",
-  "updated": "2026-12-11"
+  "updated": "2026-12-16"
  },
  {
   "key": "perc",
@@ -820,7 +836,7 @@
    "Calculators",
    "/calculators/"
   ],
-  "title": "Drain Field Size Calculator: Leach Field Size by Perc Rate",
+  "title": "Drain Field Size Calculator & Leach Field Size Chart (2026)",
   "description": "How big a drain field do you need? Calculate leach field square footage and trench length from bedrooms and perc rate, with the state table behind it.",
   "h1": "Drain field size calculator",
   "og_title": "Drain field size calculator",
@@ -891,7 +907,7 @@
    }
   ],
   "published": "2026-12-14",
-  "updated": "2026-12-14"
+  "updated": "2026-12-16"
  },
  {
   "key": "howitworks",
@@ -1143,7 +1159,7 @@
    }
   ],
   "published": "2026-12-14",
-  "updated": "2026-12-14"
+  "updated": "2026-12-16"
  },
  {
   "key": "buying",

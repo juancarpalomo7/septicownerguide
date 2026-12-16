@@ -1,5 +1,20 @@
 # SEO-LOG septicownerguide.com
 
+## 2026-12-16 — Semana 1 (revisión semanal)
+- GSC rendimiento 28 días (datos hasta 14/12, sitio con 2 días): 0 clics, 11 impresiones, CTR 0 %, posición media 33,8.
+- Consultas: "cost to replace septic tank", "septic repair cost", "how much does it cost to remove septic tank", "leach field size chart" (1 impr. cada una).
+- Páginas con impresiones: replacement 3, pumping 2, size calculator 2, home/how-it-works/failure/states/texas/dfsize 1.
+- Indexación: informe de Páginas aún "procesando"; sitemap leído 15/12, Correcto, 38 URLs. Inspección URL: las 36 URLs de contenido (guías, hubs y 12 estados) "La URL está en Google". Legales no revisadas.
+- Indexación pedida hoy: ninguna (todo estaba ya indexado; no gastar cupo compartido). Pendiente: pedir reindexación de /septic-tank-replacement-cost/, /drain-field-size-calculator/ y /signs-of-septic-system-failure/ tras los cambios de hoy si el cupo lo permite (no se pidió hoy para ahorrar cupo; Google recrawlea por lastmod del sitemap).
+- Cambios:
+  1. /septic-tank-replacement-cost/: nueva sección "Cost to remove or abandon an old septic tank" (abandono 2.000–3.500 $ + permiso 357 $, City of Olympia WA; retirada completa 3.000–10.000 $, HomeAdvisor) → consulta "cost to remove septic tank" sin respuesta en la web.
+  2. Misma página: tabla de reparaciones ampliada (tapa, riser, deflector, caja de distribución, líneas; HomeGuide) + medias HomeAdvisor 1.828 $ / HomeGuide 1.900 $ → consulta "septic repair cost". 2 FAQs nuevas (retirada, coste de reparación). Description reescrita (149 car.) incluyendo reparación y retirada.
+  3. /drain-field-size-calculator/: title "Drain Field Size Calculator & Leach Field Size Chart (2026)" (59 car.) y H2/caption "Leach field size chart" → consulta "leach field size chart".
+  4. /signs-of-septic-system-failure/: enlace interno a la tabla de reparaciones (#repairs).
+  5. dateModified/lastmod 2026-12-16 en las 3 páginas tocadas.
+- Decidido NO crear página "septic repair cost" todavía: 1 impresión y riesgo de canibalizar la de sustitución. Reevaluar si la consulta supera ~50 impresiones/28 días.
+- Vigilar: impresiones de replacement por "remove/abandon septic tank" y "septic repair cost"; posición de dfsize por "leach field size chart"; informe de Páginas cuando termine de procesar.
+
 ## 2026-12-14 — Launch
 - 10 guides with calculators: installation, pumping, pumping frequency, tank size (10 state rules), inspection, drain field, replacement, perc test, aerobic/mound; + about/legal.
 - Target cluster (DataForSEO, US, Dec 2026): septic tank installation cost 60,500/mo ($8.17 CPC); pumping cost 8,100 ($13.01); replacement 6,600 ($9.67); system cost 5,400; inspection 3,600+2,400 ($14–27); drain field replacement 1,900; size calculator 2,400 ($12.89); perc test 1,300.

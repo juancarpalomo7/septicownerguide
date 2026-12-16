@@ -20,6 +20,8 @@ S = {
  "hg_drain": {"name": "HomeGuide — Drain / Leach Field Replacement Cost", "url": "https://homeguide.com/costs/drain-leach-field-replacement-cost"},
  "hg_dc": {"name": "HomeGuide — Septic Tank Replacement Cost (drain field work table)", "url": "https://homeguide.com/costs/septic-tank-replacement-cost-washington-dc"},
  "hg_repair": {"name": "HomeGuide — Septic Tank Repair Cost", "url": "https://www.homeguide.com/costs/septic-tank-repair-cost"},
+ "ha_repair": {"name": "HomeAdvisor — Septic Tank Repair Cost (includes tank removal)", "url": "https://www.homeadvisor.com/cost/additions-and-remodels/repair-a-septic-tank/"},
+ "olympia": {"name": "City of Olympia, WA — Septic to Sewer (abandonment cost and steps)", "url": "https://www.olympiawa.gov/services/water_utilities/wastewater/septic_to_sewer.php"},
  "fixr_repair": {"name": "Fixr — Septic Tank Repair Cost", "url": "https://www.fixr.com/costs/septic-tank-repair"},
  "hg_eng": {"name": "HomeGuide — Engineered Septic System Cost", "url": "https://homeguide.com/costs/engineered-septic-system-cost"},
  "angi_alt": {"name": "Angi — Alternative Septic Systems", "url": "https://www.angi.com/articles/alternative-septic-systems.htm"},
@@ -173,16 +175,18 @@ P = [
    {"q": "Does homeowners insurance cover drain field replacement?", "a": "Usually not when the cause is age, wear or lack of maintenance. Sudden damage from a covered event may be covered; check your policy."}]),
  dict(key="replacement", type="guide", slug="septic-tank-replacement-cost", crumb="Septic replacement cost", priority="0.8",
   title="Septic Tank Replacement Cost (2026): Tank, Field & Repairs",
-  description="Septic tank replacement costs about $2,400–$5,500 for the tank alone, or $5,000–$12,000 with a drain field. Compare repairs and what a failed system needs.",
+  description="Replacing a septic tank costs about $2,400–$5,500, or $5,000–$12,000 with a drain field. See 2026 repair prices and what removing the old tank costs.",
   h1="Septic tank replacement cost in 2026", og_title="Septic replacement cost",
   og_lines=["Tank only: $2,400 – $5,500", "Tank + field: $5,000 – $12,000", "Repairs from $250"],
   card="Tank-only vs. full-system replacement, and common repairs.",
   answer="<p>Replacing just the septic tank usually costs about <strong>$2,400 to $5,500</strong> installed. Replacing the tank and drain field together typically costs <strong>$5,000 to $12,000</strong>, and can reach <strong>$20,000</strong> or more when a code upgrade to an engineered system is required.</p>",
   calc="install", related=["drainfield", "install", "inspection", "alt"],
-  sources=src("ha_install", "angi_drain", "hg_repair", "fixr_repair", "ctbh", "osu_life", "angi_sys"),
+  sources=src("ha_install", "angi_drain", "hg_repair", "ha_repair", "fixr_repair", "olympia", "ctbh", "osu_life", "angi_sys"),
   faqs=[
    {"q": "How do I know if my septic tank needs replacing?", "a": "Signs include cracks, a collapsed or rusted tank, groundwater leaking in, or baffles that can't be repaired. Most backups are caused by an overdue pump-out or a failing drain field instead, so get an inspection first."},
    {"q": "Is it cheaper to repair or replace a septic system?", "a": "Repair almost always is. Typical repairs cost $600 to $3,000, while a full tank and field replacement usually costs $5,000 to $12,000 or more."},
+   {"q": "How much does it cost to remove an old septic tank?", "a": "Most old tanks are abandoned in place rather than dug out: pumped, the lid broken and the tank filled with sand or gravel. The City of Olympia, WA puts that at $2,000 to $3,500 plus a permit. Digging the tank out completely costs more; HomeAdvisor puts tank removal at $3,000 to $10,000."},
+   {"q": "How much does septic repair cost?", "a": "Most repairs cost about $600 to $3,000, with national averages around $1,800 to $1,900. Small fixes such as a lid, riser or pump repair are a few hundred dollars; line or drain field repairs can reach $5,000 or more."},
    {"q": "How long do septic tanks last?", "a": "Ohio State Extension estimates around 20 years for a well-maintained system; concrete tanks often last longer, while steel tanks typically fail sooner."},
    {"q": "Do I need a permit to replace a septic tank?", "a": "Yes, in nearly all counties. Replacement usually requires a permit, a design and an inspection, and may trigger current code requirements."}]),
  dict(key="perc", type="guide", slug="perc-test-cost", crumb="Perc test cost", priority="0.7",
@@ -215,7 +219,7 @@ P = [
    {"q": "Is a mound or aerobic system cheaper to run?", "a": "Mounds usually cost less to run because the dosing pump runs intermittently, while an aerator runs continuously and needs annual service. Installation cost depends on your site."}]),
 
  dict(key="dfsize", type="guide", slug="drain-field-size-calculator", crumb="Drain field size calculator", priority="0.8", section=["Calculators", "/calculators/"],
-  title="Drain Field Size Calculator: Leach Field Size by Perc Rate",
+  title="Drain Field Size Calculator & Leach Field Size Chart (2026)",
   description="How big a drain field do you need? Calculate leach field square footage and trench length from bedrooms and perc rate, with the state table behind it.",
   h1="Drain field size calculator", og_title="Drain field size calculator",
   og_lines=["Sq ft by bedrooms & perc rate", "Trench length in feet", "State loading tables"],
@@ -357,10 +361,12 @@ P = [
  dict(key="disclaimer", type="legal", slug="disclaimer", h1="Disclaimer", title="Disclaimer | Septic Owner Guide", description="Disclaimer for septicownerguide.com cost estimates and calculators."),
 ]
 UPDATED = {"tanksizes", "perctest", "frequency", "maintenance", "failure", "buying", "faq", "about", "install", "size", "drainfield", "alt", "pumping", "home", "dfsize", "howitworks", "types", "calculators", "states"}
+UPDATED_1216 = {"replacement", "dfsize", "failure"}
 NEW = {"tanksizes", "perctest", "maintenance", "failure", "buying", "faq", "dfsize", "howitworks", "types", "calculators", "states"}
 for p in P:
     p["published"] = "2026-12-14" if p["key"] in NEW else "2026-12-11"
     p["updated"] = "2026-12-14" if p["key"] in UPDATED else "2026-12-11"
+    if p["key"] in UPDATED_1216: p["updated"] = "2026-12-16"
     p["sources"] = [dict(x) for x in p.get("sources", [])]
 
 # ---- State pages (data/states.py) ----
