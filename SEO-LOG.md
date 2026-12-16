@@ -5,7 +5,7 @@
 - Consultas: "cost to replace septic tank", "septic repair cost", "how much does it cost to remove septic tank", "leach field size chart" (1 impr. cada una).
 - Páginas con impresiones: replacement 3, pumping 2, size calculator 2, home/how-it-works/failure/states/texas/dfsize 1.
 - Indexación: informe de Páginas aún "procesando"; sitemap leído 15/12, Correcto, 38 URLs. Inspección URL: las 36 URLs de contenido (guías, hubs y 12 estados) "La URL está en Google". Legales no revisadas.
-- Indexación pedida hoy: ninguna (todo estaba ya indexado; no gastar cupo compartido). Pendiente: pedir reindexación de /septic-tank-replacement-cost/, /drain-field-size-calculator/ y /signs-of-septic-system-failure/ tras los cambios de hoy si el cupo lo permite (no se pidió hoy para ahorrar cupo; Google recrawlea por lastmod del sitemap).
+- Indexación pedida hoy (tras desplegar cambios): /septic-tank-replacement-cost/, /drain-field-size-calculator/. Pendiente: nada crítico; /signs-of-septic-system-failure/ solo cambió un enlace (se recrawleará por lastmod).
 - Cambios:
   1. /septic-tank-replacement-cost/: nueva sección "Cost to remove or abandon an old septic tank" (abandono 2.000–3.500 $ + permiso 357 $, City of Olympia WA; retirada completa 3.000–10.000 $, HomeAdvisor) → consulta "cost to remove septic tank" sin respuesta en la web.
   2. Misma página: tabla de reparaciones ampliada (tapa, riser, deflector, caja de distribución, líneas; HomeGuide) + medias HomeAdvisor 1.828 $ / HomeGuide 1.900 $ → consulta "septic repair cost". 2 FAQs nuevas (retirada, coste de reparación). Description reescrita (149 car.) incluyendo reparación y retirada.
