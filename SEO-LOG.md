@@ -13,6 +13,7 @@
   3. /septic-tank-size-calculator/: secciones H3 "Septic tank size for a 3-bedroom house" y "...4-bedroom house" con tablas por estado (datos ya verificados de las 12 páginas de estado, enlazadas); FAQs 3/4 dormitorios actualizadas (TX 750, FL/PA/TN/VA 900, OH 1.500/2.000); title "Septic Tank Size Calculator by Bedrooms & State (2026)" y description nueva (151). Motivo: ~97 impr. de consultas por dormitorios en pos. ~74.
   4. /states/florida/: 2 hechos + FAQ sobre tanques aprobados (Regla 62-6.013: hormigón, fibra o polietileno, aprobados antes de venta, nº de aprobación en la pared; listas de Florida DEP) y title "Florida Septic Tank Requirements & Approved Tanks (2026)". Motivo: 63 impr. de consultas de Florida, "florida approved septic tank" sin respuesta.
   5. dateModified/lastmod 2026-12-23 en las 4 páginas.
+- Indexación pedida hoy (tras desplegar): /septic-tank-replacement-cost/, /septic-tank-size-calculator/, /states/florida/, /septic-tank-pumping-cost/. /how-often-to-pump-septic-tank/ inspeccionada: indexada (el problema es posición, no indexación). Pendiente: nada.
 - Decidido NO crear página "septic pump replacement cost" aún (28 impr. < 50): se cubre con sección. Reevaluar si supera ~50 impr./28 días.
 - Vigilar: posición de replacement por "septic tank replacement" y "septic pump replacement cost"; consultas por dormitorios en size calculator; Florida; install (pos. 95); /how-often-to-pump-septic-tank/ (2 impr.: comprobar que sigue indexada).
 
