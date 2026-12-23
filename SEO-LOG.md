@@ -1,5 +1,21 @@
 # SEO-LOG septicownerguide.com
 
+## 2026-12-23 — Semana 2 (revisión semanal)
+- GSC rendimiento 28 días (datos hasta 21/12): 12 clics, 2.070 impresiones, CTR 0,6 %, posición media 52,1 (semana 1: 0 clics, 11 impr., pos. 33,8). 490 consultas.
+- Clics por página: /states/ 2, /states/michigan/ 2, /states/south-carolina/ 2, drain field replacement 1, NY 1, types 1, maintenance 1, calculators 1, Tennessee 1 → las páginas de estado son las que mejor posicionan (pos. 9–40) y traen los clics.
+- Impresiones por página: replacement 337 (pos. 67), pumping 241 (54), size calculator 160 (67), tank sizes 157 (79), Florida 101 (40), drain field replacement 82 (57), how it works 79, NC 73 (27), aerobic/mound 68, NY 65, types 59, perc 59, dfsize 55 (24), states hub 51 (25), install 41 (pos. 95 — la keyword de más volumen sigue sin posicionar), how-often-to-pump solo 2.
+- Consultas top: "septic tank replacement" 187 (pos. 68), "septic tank pumping cost" 50 (71), "septic tank requirements" 29 (67), "septic pumping cost" 28 (67), "septic pump replacement cost" 21 (72) + "septic tank pump repair cost" 7, "septic tanks florida" 15 (54) + "florida approved septic tank" 12 (63), consultas de tamaño por dormitorios ~97 impr. (pos. ~74). "aerated wastewater treatment system cost/price" 28 impr. (término australiano: ignorado).
+- En top 10: "septic tank size calculator" pos. 4 (5 impr.), "septic drainfield size calculator" 6, "what is the new law on septic tanks" 9,7, "septic tank sizing calculator" 9.
+- Indexación: 39 indexadas, 3 sin indexar sin importancia (/cdn-cgi/l/email-protection 404 de Cloudflare; http://www. como duplicada y una redirección — http://www redirige bien a https://septicownerguide.com/).
+- Cambios (desplegados hoy):
+  1. /septic-tank-replacement-cost/: nueva sección "Septic pump replacement cost" (#pump) con tabla (reparación 250–400 $, sustitución 500–1.300 $ HomeGuide / 1.000 $+ Angi y HomeAdvisor, flotadores 100–300 $, alarma 250–400 $, cuadro 300–500 $), FAQ nueva, description reescrita (146 car.) con "septic pump". Motivo: 28 impr. de "septic pump replacement/repair cost" y página con más impresiones.
+  2. /septic-tank-pumping-cost/: párrafo que distingue vaciar el tanque de sustituir la bomba, con enlace a #pump (intención mezclada en las consultas).
+  3. /septic-tank-size-calculator/: secciones H3 "Septic tank size for a 3-bedroom house" y "...4-bedroom house" con tablas por estado (datos ya verificados de las 12 páginas de estado, enlazadas); FAQs 3/4 dormitorios actualizadas (TX 750, FL/PA/TN/VA 900, OH 1.500/2.000); title "Septic Tank Size Calculator by Bedrooms & State (2026)" y description nueva (151). Motivo: ~97 impr. de consultas por dormitorios en pos. ~74.
+  4. /states/florida/: 2 hechos + FAQ sobre tanques aprobados (Regla 62-6.013: hormigón, fibra o polietileno, aprobados antes de venta, nº de aprobación en la pared; listas de Florida DEP) y title "Florida Septic Tank Requirements & Approved Tanks (2026)". Motivo: 63 impr. de consultas de Florida, "florida approved septic tank" sin respuesta.
+  5. dateModified/lastmod 2026-12-23 en las 4 páginas.
+- Decidido NO crear página "septic pump replacement cost" aún (28 impr. < 50): se cubre con sección. Reevaluar si supera ~50 impr./28 días.
+- Vigilar: posición de replacement por "septic tank replacement" y "septic pump replacement cost"; consultas por dormitorios en size calculator; Florida; install (pos. 95); /how-often-to-pump-septic-tank/ (2 impr.: comprobar que sigue indexada).
+
 ## 2026-12-16 — Semana 1 (revisión semanal)
 - GSC rendimiento 28 días (datos hasta 14/12, sitio con 2 días): 0 clics, 11 impresiones, CTR 0 %, posición media 33,8.
 - Consultas: "cost to replace septic tank", "septic repair cost", "how much does it cost to remove septic tank", "leach field size chart" (1 impr. cada una).

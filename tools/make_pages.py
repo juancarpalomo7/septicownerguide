@@ -22,6 +22,7 @@ S = {
  "hg_repair": {"name": "HomeGuide — Septic Tank Repair Cost", "url": "https://www.homeguide.com/costs/septic-tank-repair-cost"},
  "ha_repair": {"name": "HomeAdvisor — Septic Tank Repair Cost (includes tank removal)", "url": "https://www.homeadvisor.com/cost/additions-and-remodels/repair-a-septic-tank/"},
  "olympia": {"name": "City of Olympia, WA — Septic to Sewer (abandonment cost and steps)", "url": "https://www.olympiawa.gov/services/water_utilities/wastewater/septic_to_sewer.php"},
+ "angi_repair": {"name": "Angi — How Much Does Septic Tank Repair Cost?", "url": "https://www.angi.com/articles/how-much-does-repairing-septic-tank-cost.htm"},
  "fixr_repair": {"name": "Fixr — Septic Tank Repair Cost", "url": "https://www.fixr.com/costs/septic-tank-repair"},
  "hg_eng": {"name": "HomeGuide — Engineered Septic System Cost", "url": "https://homeguide.com/costs/engineered-septic-system-cost"},
  "angi_alt": {"name": "Angi — Alternative Septic Systems", "url": "https://www.angi.com/articles/alternative-septic-systems.htm"},
@@ -132,8 +133,8 @@ P = [
    {"q": "What happens if you never pump your septic tank?", "a": "Sludge builds up until solids flow out into the drain field and clog the soil. That usually means backups and a drain field replacement that can cost $3,000 to $15,000 or more."},
    {"q": "Does a garbage disposal mean more pumping?", "a": "Yes. The standard tables assume no disposal. Food waste adds solids, so pump sooner and have the sludge level checked."}]),
  dict(key="size", type="guide", slug="septic-tank-size-calculator", crumb="Septic tank size calculator", priority="0.8", section=["Calculators", "/calculators/"],
-  title="Septic Tank Size Calculator: Size by Bedrooms & State",
-  description="What size septic tank do you need? Calculate the minimum by bedrooms with the actual rules of 22 state codes, from Arizona to Washington, plus the common rule.",
+  title="Septic Tank Size Calculator by Bedrooms & State (2026)",
+  description="What size septic tank does a 3- or 4-bedroom house need? Calculate the minimum by bedrooms with the actual rules of 22 state codes and the common rule.",
   h1="Septic tank size calculator", og_title="Septic tank size calculator",
   og_lines=["1,000 gal for up to 3 bedrooms", "+250 gal per extra bedroom", "State rules included"],
   card="Minimum tank size by bedrooms, with real state rules.",
@@ -141,8 +142,8 @@ P = [
   calc="size", related=["tanksizes", "install", "frequency", "pumping"],
   sources=src("unl", "psu_pump", "wa", "tn", "nv", "mn", "nh", "ms", "sd", "ga", "az", "ca", "co", "fl_008", "il", "md", "ny", "nc", "oh", "sc", "tx", "va", "angi_sys"),
   faqs=[
-   {"q": "What size septic tank do I need for a 3-bedroom house?", "a": "Usually 1,000 gallons. A few states allow 900 gallons (Tennessee, Virginia, Pennsylvania's table) and New Hampshire requires 1,250 gallons."},
-   {"q": "What size septic tank for a 4-bedroom house?", "a": "Commonly 1,250 gallons, though codes range from 1,000 gallons (Tennessee, Washington, Georgia) to 1,500 gallons (Minnesota)."},
+   {"q": "What size septic tank do I need for a 3-bedroom house?", "a": "Usually 1,000 gallons. State minimums range from 750 gallons in Texas (with water-saving fixtures) and 900 gallons in Florida, Pennsylvania, Tennessee and Virginia, up to 1,250 gallons in New Hampshire and 1,500 gallons in Ohio."},
+   {"q": "What size septic tank for a 4-bedroom house?", "a": "Commonly 1,250 gallons, though codes range from 1,000 gallons (Georgia, North Carolina, South Carolina, Tennessee, Texas, Washington) to 1,500 gallons in Minnesota and 2,000 gallons in Ohio."},
    {"q": "Is septic tank size based on bathrooms or people?", "a": "Neither. Codes use bedrooms, because bedrooms indicate how many people a house can hold over its lifetime."},
    {"q": "Is a bigger septic tank better?", "a": "Within reason, yes. A larger tank gives more settling time and longer between pump-outs, and the extra cost is usually small compared with the whole system."}]),
  dict(key="inspection", type="guide", slug="septic-inspection-cost", crumb="Septic inspection cost", priority="0.8",
@@ -175,18 +176,19 @@ P = [
    {"q": "Does homeowners insurance cover drain field replacement?", "a": "Usually not when the cause is age, wear or lack of maintenance. Sudden damage from a covered event may be covered; check your policy."}]),
  dict(key="replacement", type="guide", slug="septic-tank-replacement-cost", crumb="Septic replacement cost", priority="0.8",
   title="Septic Tank Replacement Cost (2026): Tank, Field & Repairs",
-  description="Replacing a septic tank costs about $2,400–$5,500, or $5,000–$12,000 with a drain field. See 2026 repair prices and what removing the old tank costs.",
+  description="Septic tank replacement costs about $2,400–$5,500, or $5,000–$12,000 with a drain field. See 2026 repair, septic pump and old tank removal prices.",
   h1="Septic tank replacement cost in 2026", og_title="Septic replacement cost",
   og_lines=["Tank only: $2,400 – $5,500", "Tank + field: $5,000 – $12,000", "Repairs from $250"],
   card="Tank-only vs. full-system replacement, and common repairs.",
   answer="<p>Replacing just the septic tank usually costs about <strong>$2,400 to $5,500</strong> installed. Replacing the tank and drain field together typically costs <strong>$5,000 to $12,000</strong>, and can reach <strong>$20,000</strong> or more when a code upgrade to an engineered system is required.</p>",
   calc="install", related=["drainfield", "install", "inspection", "alt"],
-  sources=src("ha_install", "angi_drain", "hg_repair", "ha_repair", "fixr_repair", "olympia", "ctbh", "osu_life", "angi_sys"),
+  sources=src("ha_install", "angi_drain", "hg_repair", "ha_repair", "angi_repair", "fixr_repair", "olympia", "ctbh", "osu_life", "angi_sys", "epa_types"),
   faqs=[
    {"q": "How do I know if my septic tank needs replacing?", "a": "Signs include cracks, a collapsed or rusted tank, groundwater leaking in, or baffles that can't be repaired. Most backups are caused by an overdue pump-out or a failing drain field instead, so get an inspection first."},
    {"q": "Is it cheaper to repair or replace a septic system?", "a": "Repair almost always is. Typical repairs cost $600 to $3,000, while a full tank and field replacement usually costs $5,000 to $12,000 or more."},
    {"q": "How much does it cost to remove an old septic tank?", "a": "Most old tanks are abandoned in place rather than dug out: pumped, the lid broken and the tank filled with sand or gravel. The City of Olympia, WA puts that at $2,000 to $3,500 plus a permit. Digging the tank out completely costs more; HomeAdvisor puts tank removal at $3,000 to $10,000."},
    {"q": "How much does septic repair cost?", "a": "Most repairs cost about $600 to $3,000, with national averages around $1,800 to $1,900. Small fixes such as a lid, riser or pump repair are a few hundred dollars; line or drain field repairs can reach $5,000 or more."},
+   {"q": "How much does it cost to replace a septic pump?", "a": "About $500 to $1,300 according to HomeGuide, while Angi and HomeAdvisor say a full pump replacement runs $1,000 or more. Repairing the pump costs about $250 to $400, and a failed float switch ($100 to $300) can set off the alarm without the pump itself being dead. Only systems with a pump tank, such as mound, drip and many aerobic systems, have one."},
    {"q": "How long do septic tanks last?", "a": "Ohio State Extension estimates around 20 years for a well-maintained system; concrete tanks often last longer, while steel tanks typically fail sooner."},
    {"q": "Do I need a permit to replace a septic tank?", "a": "Yes, in nearly all counties. Replacement usually requires a permit, a design and an inspection, and may trigger current code requirements."}]),
  dict(key="perc", type="guide", slug="perc-test-cost", crumb="Perc test cost", priority="0.7",
@@ -361,12 +363,14 @@ P = [
  dict(key="disclaimer", type="legal", slug="disclaimer", h1="Disclaimer", title="Disclaimer | Septic Owner Guide", description="Disclaimer for septicownerguide.com cost estimates and calculators."),
 ]
 UPDATED = {"tanksizes", "perctest", "frequency", "maintenance", "failure", "buying", "faq", "about", "install", "size", "drainfield", "alt", "pumping", "home", "dfsize", "howitworks", "types", "calculators", "states"}
-UPDATED_1216 = {"replacement", "dfsize", "failure"}
+UPDATED_1216 = {"dfsize", "failure"}
+UPDATED_1223 = {"replacement", "size", "pumping"}
 NEW = {"tanksizes", "perctest", "maintenance", "failure", "buying", "faq", "dfsize", "howitworks", "types", "calculators", "states"}
 for p in P:
     p["published"] = "2026-12-14" if p["key"] in NEW else "2026-12-11"
     p["updated"] = "2026-12-14" if p["key"] in UPDATED else "2026-12-11"
     if p["key"] in UPDATED_1216: p["updated"] = "2026-12-16"
+    if p["key"] in UPDATED_1223: p["updated"] = "2026-12-23"
     p["sources"] = [dict(x) for x in p.get("sources", [])]
 
 # ---- State pages (data/states.py) ----
@@ -384,6 +388,7 @@ for st in SD.STATES:
     facts = [{"text": t, "n": keys.index(key) + 1} for t, key in st["facts"]]
     title = f"{name} Septic Tank Requirements & Costs (2026)"
     if len(title) > 62: title = f"{name} Septic Requirements & Costs (2026)"
+    if st["slug"] == "florida": title = "Florida Septic Tank Requirements & Approved Tanks (2026)"
     desc = f"{name} septic rules in plain English: minimum tank size by bedrooms under {st['rule']}, who issues permits, contacts and typical system costs."
     if len(desc) > 160: desc = f"{name} septic rules in plain English: minimum tank size by bedrooms, who issues permits, the state contact and typical system costs."
     P.append(dict(key="st-" + st["slug"], type="state", slug="states/" + st["slug"], crumb=name, priority="0.7",
@@ -395,6 +400,6 @@ for st in SD.STATES:
               answer=st["answer"], tank=st["tank"], facts=facts, region_label=REGION_LABEL[st["region"]],
               cost_lo=money(3600 * k), cost_hi=money(12400 * k)),
       faqs=[{"q": q, "a": a} for q, a in st["faqs"]], sources=srcs, related=["size", "install", "dfsize", "perc"],
-      published="2026-12-14", updated="2026-12-14"))
+      published="2026-12-14", updated="2026-12-23" if st["slug"] == "florida" else "2026-12-14"))
 json.dump(P, open("pages.json", "w"), indent=1, ensure_ascii=False)
 print(len(P))

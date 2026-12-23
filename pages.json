@@ -234,7 +234,7 @@
    }
   ],
   "published": "2026-12-11",
-  "updated": "2026-12-14"
+  "updated": "2026-12-23"
  },
  {
   "key": "frequency",
@@ -321,8 +321,8 @@
    "Calculators",
    "/calculators/"
   ],
-  "title": "Septic Tank Size Calculator: Size by Bedrooms & State",
-  "description": "What size septic tank do you need? Calculate the minimum by bedrooms with the actual rules of 22 state codes, from Arizona to Washington, plus the common rule.",
+  "title": "Septic Tank Size Calculator by Bedrooms & State (2026)",
+  "description": "What size septic tank does a 3- or 4-bedroom house need? Calculate the minimum by bedrooms with the actual rules of 22 state codes and the common rule.",
   "h1": "Septic tank size calculator",
   "og_title": "Septic tank size calculator",
   "og_lines": [
@@ -436,11 +436,11 @@
   "faqs": [
    {
     "q": "What size septic tank do I need for a 3-bedroom house?",
-    "a": "Usually 1,000 gallons. A few states allow 900 gallons (Tennessee, Virginia, Pennsylvania's table) and New Hampshire requires 1,250 gallons."
+    "a": "Usually 1,000 gallons. State minimums range from 750 gallons in Texas (with water-saving fixtures) and 900 gallons in Florida, Pennsylvania, Tennessee and Virginia, up to 1,250 gallons in New Hampshire and 1,500 gallons in Ohio."
    },
    {
     "q": "What size septic tank for a 4-bedroom house?",
-    "a": "Commonly 1,250 gallons, though codes range from 1,000 gallons (Tennessee, Washington, Georgia) to 1,500 gallons (Minnesota)."
+    "a": "Commonly 1,250 gallons, though codes range from 1,000 gallons (Georgia, North Carolina, South Carolina, Tennessee, Texas, Washington) to 1,500 gallons in Minnesota and 2,000 gallons in Ohio."
    },
    {
     "q": "Is septic tank size based on bathrooms or people?",
@@ -452,7 +452,7 @@
    }
   ],
   "published": "2026-12-11",
-  "updated": "2026-12-14"
+  "updated": "2026-12-23"
  },
  {
   "key": "inspection",
@@ -607,7 +607,7 @@
   "crumb": "Septic replacement cost",
   "priority": "0.8",
   "title": "Septic Tank Replacement Cost (2026): Tank, Field & Repairs",
-  "description": "Replacing a septic tank costs about $2,400–$5,500, or $5,000–$12,000 with a drain field. See 2026 repair prices and what removing the old tank costs.",
+  "description": "Septic tank replacement costs about $2,400–$5,500, or $5,000–$12,000 with a drain field. See 2026 repair, septic pump and old tank removal prices.",
   "h1": "Septic tank replacement cost in 2026",
   "og_title": "Septic replacement cost",
   "og_lines": [
@@ -642,6 +642,10 @@
     "url": "https://www.homeadvisor.com/cost/additions-and-remodels/repair-a-septic-tank/"
    },
    {
+    "name": "Angi — How Much Does Septic Tank Repair Cost?",
+    "url": "https://www.angi.com/articles/how-much-does-repairing-septic-tank-cost.htm"
+   },
+   {
     "name": "Fixr — Septic Tank Repair Cost",
     "url": "https://www.fixr.com/costs/septic-tank-repair"
    },
@@ -660,6 +664,10 @@
    {
     "name": "Angi — How Much Does a Septic System Cost?",
     "url": "https://www.angi.com/articles/what-does-it-cost-install-septic-system.htm"
+   },
+   {
+    "name": "U.S. EPA — Types of Septic Systems",
+    "url": "https://www.epa.gov/septic/types-septic-systems"
    }
   ],
   "faqs": [
@@ -680,6 +688,10 @@
     "a": "Most repairs cost about $600 to $3,000, with national averages around $1,800 to $1,900. Small fixes such as a lid, riser or pump repair are a few hundred dollars; line or drain field repairs can reach $5,000 or more."
    },
    {
+    "q": "How much does it cost to replace a septic pump?",
+    "a": "About $500 to $1,300 according to HomeGuide, while Angi and HomeAdvisor say a full pump replacement runs $1,000 or more. Repairing the pump costs about $250 to $400, and a failed float switch ($100 to $300) can set off the alarm without the pump itself being dead. Only systems with a pump tank, such as mound, drip and many aerobic systems, have one."
+   },
+   {
     "q": "How long do septic tanks last?",
     "a": "Ohio State Extension estimates around 20 years for a well-maintained system; concrete tanks often last longer, while steel tanks typically fail sooner."
    },
@@ -689,7 +701,7 @@
    }
   ],
   "published": "2026-12-11",
-  "updated": "2026-12-16"
+  "updated": "2026-12-23"
  },
  {
   "key": "perc",
@@ -1665,7 +1677,7 @@
   "slug": "states/florida",
   "crumb": "Florida",
   "priority": "0.7",
-  "title": "Florida Septic Tank Requirements & Costs (2026)",
+  "title": "Florida Septic Tank Requirements & Approved Tanks (2026)",
   "description": "Florida septic rules in plain English: minimum tank size by bedrooms under Fla. Admin. Code R. 62-6.008, who issues permits, contacts and typical system costs.",
   "h1": "Florida septic tank requirements and costs",
   "og_title": "Florida septic rules",
@@ -1718,6 +1730,14 @@
      "n": 2
     },
     {
+     "text": "Only approved tanks can be sold or installed: every tank must be concrete, fiberglass or polyethylene, approved by the Department before it is offered for sale, and carry its approval number and capacity cast, stamped or decaled on the wall.",
+     "n": 2
+    },
+    {
+     "text": "The Florida DEP Onsite Sewage Program publishes the lists of approved septic tank designs, outlet filters, tanks rated for vehicle traffic, aerobic treatment units and nitrogen-reducing systems.",
+     "n": 3
+    },
+    {
      "text": "Drain field loading rates fall with tighter soils: about 0.80 gallons per sq ft per day in sand, 0.65 in loamy soils and 0.35 in clay loams, while soils slower than 30 minutes per inch are unsuitable for a standard system.",
      "n": 1
     }
@@ -1734,6 +1754,10 @@
    {
     "q": "Does Florida require an effluent filter?",
     "a": "Yes. Rule 62-6.008 requires an approved outlet filter in the last tank or compartment before the drain field."
+   },
+   {
+    "q": "What is a Florida-approved septic tank?",
+    "a": "A concrete, fiberglass or polyethylene tank whose design the state has approved before sale (Rule 62-6.013). The approval number and the tank's capacity must be cast, stamped or decaled on the tank wall, and the Florida DEP Onsite Sewage Program publishes the list of approved tank designs and outlet filters."
    }
   ],
   "sources": [
@@ -1744,6 +1768,10 @@
    {
     "name": "Fla. Admin. Code R. 62-6.013 — Construction materials and standards for tanks",
     "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-62-6-013"
+   },
+   {
+    "name": "Florida DEP — Onsite Sewage Product Listings and Approval Requirements (approved tank list)",
+    "url": "https://floridadep.gov/water/onsite-sewage/content/product-listings-and-approval-requirements"
    },
    {
     "name": "Angi — How Much Does a Septic System Cost?",
@@ -1757,7 +1785,7 @@
    "perc"
   ],
   "published": "2026-12-14",
-  "updated": "2026-12-14"
+  "updated": "2026-12-23"
  },
  {
   "key": "st-pennsylvania",
