@@ -24,6 +24,14 @@ S = {
  "olympia": {"name": "City of Olympia, WA — Septic to Sewer (abandonment cost and steps)", "url": "https://www.olympiawa.gov/services/water_utilities/wastewater/septic_to_sewer.php"},
  "angi_repair": {"name": "Angi — How Much Does Septic Tank Repair Cost?", "url": "https://www.angi.com/articles/how-much-does-repairing-septic-tank-cost.htm"},
  "fixr_repair": {"name": "Fixr — Septic Tank Repair Cost", "url": "https://www.fixr.com/costs/septic-tank-repair"},
+ "hg_ejector": {"name": "HomeGuide — Ejector Pump Cost", "url": "https://homeguide.com/costs/ejector-pump-cost"},
+ "wa_pressure": {"name": "Washington State Dept. of Health & WSU Extension — Pressure Distribution System (DOH 337-087)", "url": "https://doh.wa.gov/sites/default/files/legacy/Documents/Pubs/337-087.pdf"},
+ "tamu_pump": {"name": "Texas A&M AgriLife Extension — Onsite Wastewater Treatment Systems: Pump Tank (L-5346)", "url": "https://ossf.tamu.edu/files/2023/01/L-5346-9.08-Pump-Tank.pdf"},
+ "vdh_pump": {"name": "Virginia Department of Health — Pump Systems", "url": "https://www.vdh.virginia.gov/environmental-health/onsite-sewage-water-services/how-systems-work/pump-systems/"},
+ "nto_chart": {"name": "NTO Tank — Septic Tank Sizes Chart (Norwesco and Ace Roto-Mold specifications)", "url": "https://ntotank.com/blog/septic-tank-sizes-chart-common-tank-capacities-and-measurements"},
+ "spec_jensen1200": {"name": "Jensen Precast — JS 1200 septic tank specifications", "url": "https://www.jensenprecast.com/products/septic-tank-js-1200-gal-24e-24e-pedestrian-rated/"},
+ "spec_jensen1500": {"name": "Jensen Precast — JS 1500 septic tank specifications", "url": "https://jensenprecast.com/products/septic-tank-js-1500-gal-24e-24e-pedestrian-rated"},
+ "spec_darwin1500": {"name": "Precast Systems Inc. (Darwin, MN) — 1500-gallon tank spec sheet", "url": "https://irp.cdn-website.com/37d721de/files/uploaded/1500-31ada5ae.pdf"},
  "hg_eng": {"name": "HomeGuide — Engineered Septic System Cost", "url": "https://homeguide.com/costs/engineered-septic-system-cost"},
  "angi_alt": {"name": "Angi — Alternative Septic Systems", "url": "https://www.angi.com/articles/alternative-septic-systems.htm"},
  "pricer": {"name": "ThePricer — Aerobic and Anaerobic Septic System Costs (2026)", "url": "https://www.thepricer.org/aerobic-and-anaerobic-septic-system-costs/"},
@@ -110,13 +118,14 @@ P = [
   h1="Septic tank pumping cost in 2026", og_title="Septic pumping cost",
   og_lines=["Most homes: $290 – $560", "About $0.23–$0.40 per gallon", "Every 3–5 years (EPA)"],
   card="What pumping costs by tank size and what adds to the bill.",
-  answer="<p>Pumping a typical residential septic tank costs about <strong>$290 to $560</strong>, and national averages are around <strong>$420 to $490</strong>. Pumpers charge roughly <strong>$0.23 to $0.40 per gallon</strong>, so a 1,000-gallon tank is usually $230 to $400 before extras such as digging up a buried lid.</p>",
+  answer="<p>Pumping (draining) a typical residential septic tank costs about <strong>$290 to $560</strong>, and national averages are around <strong>$420 to $490</strong>. Pumpers charge roughly <strong>$0.23 to $0.40 per gallon</strong>, so a 1,000-gallon tank is usually $230 to $400 before extras such as digging up a buried lid.</p>",
   calc="pumping", related=["frequency", "inspection", "drainfield", "size"],
   sources=src("ha_pump", "angi_pump", "toh_pump", "homeyou_pump", "homeyou_clean", "epa", "hg_drain"),
   faqs=[
    {"q": "How much does it cost to pump a 1,000-gallon septic tank?", "a": "At typical rates of $0.23 to $0.40 per gallon, about $230 to $400. Many companies charge closer to the national average of $420 to $490 once travel, disposal fees and access are included."},
    {"q": "How often should I pump my septic tank?", "a": "The EPA says household tanks are typically pumped every three to five years. Larger households or smaller tanks need it more often; use our pumping frequency calculator."},
    {"q": "Is septic pumping the same as cleaning?", "a": "Not quite. Pumping removes liquid, scum and most sludge. Cleaning usually means a more thorough job that breaks up and removes hardened sludge, and it costs more."},
+   {"q": "How much does emergency septic pumping cost?", "a": "This Old House says weekend and after-hours septic service typically runs 50% to 100% above standard rates. On a typical $290 to $560 pump-out, that works out to roughly $435 to $1,120. If the tank isn't overflowing, cutting water use and booking a weekday visit saves money."},
    {"q": "Why is my septic pumping quote higher than average?", "a": "Common reasons are a buried lid that must be dug up, a large or two-compartment tank, a long drive from the disposal site, an emergency call-out, or a tank that hasn't been pumped in many years."}]),
  dict(key="frequency", type="guide", slug="how-often-to-pump-septic-tank", crumb="How often to pump", priority="0.8", section=["Calculators", "/calculators/"],
   title="How Often to Pump a Septic Tank: Pumping Schedule Calculator",
@@ -176,7 +185,7 @@ P = [
    {"q": "Does homeowners insurance cover drain field replacement?", "a": "Usually not when the cause is age, wear or lack of maintenance. Sudden damage from a covered event may be covered; check your policy."}]),
  dict(key="replacement", type="guide", slug="septic-tank-replacement-cost", crumb="Septic replacement cost", priority="0.8",
   title="Septic Tank Replacement Cost (2026): Tank, Field & Repairs",
-  description="Septic tank replacement costs about $2,400–$5,500, or $5,000–$12,000 with a drain field. See 2026 repair, septic pump and old tank removal prices.",
+  description="Septic tank replacement costs about $2,400–$5,500, or $5,000–$12,000 with a drain field. See 2026 repair prices and what old tank removal costs.",
   h1="Septic tank replacement cost in 2026", og_title="Septic replacement cost",
   og_lines=["Tank only: $2,400 – $5,500", "Tank + field: $5,000 – $12,000", "Repairs from $250"],
   card="Tank-only vs. full-system replacement, and common repairs.",
@@ -188,9 +197,24 @@ P = [
    {"q": "Is it cheaper to repair or replace a septic system?", "a": "Repair almost always is. Typical repairs cost $600 to $3,000, while a full tank and field replacement usually costs $5,000 to $12,000 or more."},
    {"q": "How much does it cost to remove an old septic tank?", "a": "Most old tanks are abandoned in place rather than dug out: pumped, the lid broken and the tank filled with sand or gravel. The City of Olympia, WA puts that at $2,000 to $3,500 plus a permit. Digging the tank out completely costs more; HomeAdvisor puts tank removal at $3,000 to $10,000."},
    {"q": "How much does septic repair cost?", "a": "Most repairs cost about $600 to $3,000, with national averages around $1,800 to $1,900. Small fixes such as a lid, riser or pump repair are a few hundred dollars; line or drain field repairs can reach $5,000 or more."},
-   {"q": "How much does it cost to replace a septic pump?", "a": "About $500 to $1,300 according to HomeGuide, while Angi and HomeAdvisor say a full pump replacement runs $1,000 or more. Repairing the pump costs about $250 to $400, and a failed float switch ($100 to $300) can set off the alarm without the pump itself being dead. Only systems with a pump tank, such as mound, drip and many aerobic systems, have one."},
+   {"q": "How much does it cost to replace a septic pump?", "a": "About $500 to $1,300 according to HomeGuide, while Angi and HomeAdvisor say a full pump replacement runs $1,000 or more. Repairing the pump costs about $250 to $400. See our <a href=\"/septic-pump-replacement-cost/\">septic pump replacement cost</a> guide for floats, alarms and ejector pumps."},
    {"q": "How long do septic tanks last?", "a": "Ohio State Extension estimates around 20 years for a well-maintained system; concrete tanks often last longer, while steel tanks typically fail sooner."},
    {"q": "Do I need a permit to replace a septic tank?", "a": "Yes, in nearly all counties. Replacement usually requires a permit, a design and an inspection, and may trigger current code requirements."}]),
+ dict(key="pump", type="guide", slug="septic-pump-replacement-cost", crumb="Septic pump replacement cost", priority="0.7",
+  title="Septic Pump Replacement Cost (2026): Repair, Floats & Alarm",
+  description="Septic pump replacement costs about $500–$1,300, or $1,000+ per Angi. Compare 2026 repair, float, alarm and ejector pump prices and what to check first.",
+  h1="Septic pump replacement cost in 2026", og_title="Septic pump replacement cost",
+  og_lines=["Pump swap: $500 – $1,300+", "Repair: $250 – $400", "Floats: $100 – $500"],
+  card="Effluent pump, float, alarm and ejector pump prices, and alarm checks.",
+  answer="<p>Replacing a septic (effluent) pump typically costs <strong>$500 to $1,300</strong> installed according to HomeGuide, while Angi and HomeAdvisor say <strong>$1,000 or more</strong>. Repairing a pump costs about <strong>$250 to $400</strong>. When the alarm sounds, a tripped breaker or stuck float is often the cause: new floats cost about <strong>$100 to $500</strong>.</p>",
+  related=["replacement", "alt", "failure", "pumping"],
+  sources=src("hg_repair", "angi_repair", "ha_repair", "fixr_repair", "hg_ejector", "wa_pressure", "tamu_pump", "vdh_pump", "toh_pump"),
+  faqs=[
+   {"q": "How much does a septic pump cost to replace?", "a": "About $500 to $1,300 installed (HomeGuide); Angi and HomeAdvisor say $1,000 or more. Fixr's lower range of $250 to $500 is best treated as the floor."},
+   {"q": "Why is my septic alarm going off?", "a": "The water in the pump chamber rose above the level where the pump should have started. Common causes are a tripped breaker, an unplugged cord, a stuck or tangled float, a failed pump or heavy water use. Silence the alarm, cut water use and call your service provider if it returns."},
+   {"q": "How long can I use water after the septic alarm goes off?", "a": "Not long. Texas A&M AgriLife sizes the reserve above the alarm at about a third of a day's design flow, around 80 gallons for a three-bedroom house. Avoid laundry, dishwashers and long showers until it is fixed."},
+   {"q": "Does every septic system have a pump?", "a": "No. Conventional gravity systems have none. Pumps are found in mound, drip, low-pressure and uphill drain field systems, many aerobic systems, and homes with a basement bathroom on a sewage ejector pump."},
+   {"q": "Can I replace a septic pump myself?", "a": "Washington's health department says pump service and electrical repairs must be done by a licensed professional, and nobody should enter a pump chamber because of the toxic gases. The new pump must also match the old one's flow and pressure."}]),
  dict(key="perc", type="guide", slug="perc-test-cost", crumb="Perc test cost", priority="0.7",
   title="Perc Test Cost (2026): Prices by Lot Size & What to Expect",
   description="A perc test costs about $750–$1,900 with an engineer's report, or $150–$900 for basic testing by lot size. Learn how it works and what failing means.",
@@ -313,23 +337,25 @@ P = [
   sources=src("epa", "epa_faq", "angi_sys", "ha_pump", "homeserve", "hg_drain", "ha_perc", "unl_df")),
 
  dict(key="tanksizes", type="guide", slug="septic-tank-sizes", crumb="Septic tank sizes & dimensions", priority="0.8", section=["Calculators", "/calculators/"],
-  title="Septic Tank Sizes & Dimensions: Gallons, Bedrooms & Measuring",
-  description="Standard septic tank sizes from 750 to 2,000 gallons, which size fits how many bedrooms, real tank dimensions and how to measure a tank's capacity yourself.",
+  title="Septic Tank Sizes & Dimensions Chart: Standard Sizes (2026)",
+  description="Standard septic tank sizes from 500 to 2,000 gallons with real dimensions (L × W × H), the average tank size by bedrooms and how to measure your own tank.",
   h1="Septic tank sizes and dimensions", og_title="Septic tank sizes & dimensions",
   og_lines=["750 – 2,000 gallon tanks", "1,000 gal ≈ 8 ft × 5.5 ft × 5 ft", "Volume calculator"],
   card="Standard tank sizes, real dimensions and how to measure capacity.",
   answer="<p>Most homes use a <strong>1,000-gallon</strong> septic tank (up to three bedrooms under the common rule), with <strong>1,250, 1,500 and 2,000 gallons</strong> for larger homes. A typical 1,000-gallon concrete tank measures roughly <strong>8 to 8.5 ft long, 5 to 6.5 ft wide and about 5 ft tall</strong>. Capacity = inside length × width × liquid depth (ft) × 7.48.</p>",
   calc="tankvol", related=["size", "install", "frequency", "replacement"],
-  sources=src("spec_ac", "spec_jensen", "spec_darwin", "spec_norwesco", "spec_ac_lb", "angi_tank", "az", "ny", "osu", "unl"),
+  sources=src("spec_ac", "spec_jensen", "spec_darwin", "spec_norwesco", "spec_ac_lb", "nto_chart", "spec_jensen1200", "spec_jensen1500", "spec_darwin1500", "angi_tank", "az", "ny", "osu", "unl"),
   faqs=[
    {"q": "How many gallons is a standard septic tank?", "a": "1,000 gallons is the most common residential size. Codes in many states require it for homes with up to three bedrooms."},
+   {"q": "What is the average septic tank size?", "a": "For a house, about 1,000 gallons, because that is the minimum many codes set for up to three bedrooms. Four-bedroom homes usually have 1,250 gallons and larger homes 1,500 gallons or more; older or small homes may have 750 gallons where the code allowed it."},
+   {"q": "What are standard septic tank dimensions?", "a": "A 1,000-gallon tank is roughly 8 to 8.5 ft long, 5 to 6.5 ft wide and 5 to 5.75 ft tall; a 1,500-gallon tank is about 9 to 11.5 ft long. Low-profile tanks are longer and only about 3.5 to 4.25 ft tall. Each manufacturer's mold differs, so check the spec sheet."},
    {"q": "A 1,000-gallon septic tank is for how many bedrooms?", "a": "Usually up to three bedrooms; Georgia, North Carolina, South Carolina and Washington allow it for up to four, while Ohio requires 1,500 gallons for three."},
    {"q": "What are the dimensions of a 1,000-gallon septic tank?", "a": "Published concrete tanks run about 98 to 102 inches long, 64 to 78 inches wide and 58 to 69 inches tall; low-profile tanks are longer and shorter."},
    {"q": "How do I find out what size my septic tank is?", "a": "Check the county permit or as-built drawing, old pumping receipts, or measure the inside: length × width × liquid depth in feet × 7.48."}]),
  dict(key="perctest", type="guide", slug="what-is-a-perc-test", crumb="What is a perc test", priority="0.7",
-  title="What Is a Perc Test? How Septic Soil Testing Works",
-  description="What a perc test is, how a percolation test for a septic system is done step by step, what the results in minutes per inch mean, and what happens if you fail.",
-  h1="What is a perc test?", og_title="What is a perc test?",
+  title="Perc Test (Percolation Test): What It Is & How It's Done",
+  description="A perc test (percolation test) times how fast soil absorbs water for a septic drain field. See how it's done step by step, what results mean and what fails.",
+  h1="What is a perc test (percolation test)?", og_title="What is a perc test?",
   og_lines=["Minutes per inch, explained", "Step-by-step procedure", "What a fail means"],
   card="How septic soil percolation testing works and what results mean.",
   answer="<p>A <strong>perc (percolation) test</strong> measures how fast water drains into the soil where a septic drain field would go, in <strong>minutes per inch</strong>. Holes are dug and presoaked, then the drop in water level is timed. Soil roughly between <strong>5 and 60 minutes per inch</strong> can take a conventional drain field; slower soil needs a bigger field or an engineered system.</p>",
@@ -365,12 +391,16 @@ P = [
 UPDATED = {"tanksizes", "perctest", "frequency", "maintenance", "failure", "buying", "faq", "about", "install", "size", "drainfield", "alt", "pumping", "home", "dfsize", "howitworks", "types", "calculators", "states"}
 UPDATED_1216 = {"dfsize", "failure"}
 UPDATED_1223 = {"replacement", "size", "pumping"}
+UPDATED_1230 = {"replacement", "pumping", "tanksizes", "perctest", "pump"}
+NEW_1230 = {"pump"}
 NEW = {"tanksizes", "perctest", "maintenance", "failure", "buying", "faq", "dfsize", "howitworks", "types", "calculators", "states"}
 for p in P:
     p["published"] = "2026-12-14" if p["key"] in NEW else "2026-12-11"
     p["updated"] = "2026-12-14" if p["key"] in UPDATED else "2026-12-11"
     if p["key"] in UPDATED_1216: p["updated"] = "2026-12-16"
     if p["key"] in UPDATED_1223: p["updated"] = "2026-12-23"
+    if p["key"] in UPDATED_1230: p["updated"] = "2026-12-30"
+    if p["key"] in NEW_1230: p["published"] = "2026-12-30"
     p["sources"] = [dict(x) for x in p.get("sources", [])]
 
 # ---- State pages (data/states.py) ----
